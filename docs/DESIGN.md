@@ -87,8 +87,7 @@ position = offset(quoteAnchor) / len(source.txt) # 0.0 … 1.0
 This is edition-independent, machine-verifiable, and **language-independent**. A
 Russian or Chinese edition supplies its own `source.txt` and its own anchors in
 its own language; the same code produces the same 0.0–1.0 spine. No schema
-change. This is what makes "any book, any country" tractable rather than
-aspirational.
+change.
 
 The build rejects any waypoint whose quote cannot be found, or which matches
 more than once (ambiguous, lengthen it). **You cannot merge a place the book
@@ -341,7 +340,7 @@ with a real solution, not a toggle.
 
 ## 5. Books
 
-**Pilot: *Mrs Dalloway*** (Woolf, 1925). Built. 15 waypoints verified. Clock-
+**Pilot: *Mrs Dalloway*** (Woolf, 1925). Built. 15 waypoints, all reviewed. Clock-
 ordered, compact London, free NLS historical layer, PD in the US and UK.
 Dalloway Day (third Wednesday of June, Virginia Woolf Society of Great Britain)
 is a real annual audience and a launch moment.
@@ -386,7 +385,7 @@ waypoint:
 | `character` | **human** | whose thread |
 | `note` | **human** | two sentences: why this place matters |
 
-For *Mrs Dalloway* this produced **57 candidates**, 46 awaiting triage. That
+For *Mrs Dalloway* this produced **57 candidates**. That
 queue is the contributor onboarding.
 
 ### 6.1 Why the machine is never trusted
@@ -400,12 +399,12 @@ discovery; never automate assertion.**
 
 ### 6.2 The path from a stranger to a merged waypoint
 
-> **Status (not yet built).** The in-app triage queue and the GitHub App that
+> **Status: not yet built.** The in-app triage queue and the GitHub App that
 > opens PRs (`infra/pr-bot`, §7.2) are the designed flow, not the shipped one.
 > Today contribution is git-based: edit `books/<slug>/waypoints.json` and open a
 > pull request by hand, as [CONTRIBUTING.md](../CONTRIBUTING.md) describes. CI
-> already gates that path; the queue and bot are what make it approachable for a
-> non-coding contributor, and they remain to be implemented.
+> already gates that path. The queue and bot are what make it approachable for
+> a non-coding contributor, and they remain to be built.
 
 The designed flow:
 
@@ -517,12 +516,12 @@ CARTO tiles are a development convenience and get removed.
 > (`apps/web/src/lib/mapstyle.ts`). The build-time static plates
 > (`packages/tools/src/plates.ts`) used CARTO raster tiles until Dec 2026, when
 > CARTO started requiring an API key and every "now" plate on the live site
-> became an "API KEY REQUIRED" placeholder (issue #20) — so the plates were
-> switched to keyless Esri World Street Map tiles as an interim fix. Both the
-> OpenFreeMap reader and the Esri plates are the "development convenience" this
-> section says to remove; migrating them to the single PMTiles file on R2 is
-> outstanding work. The public OSM raster endpoint is still never a production
-> default.
+> became an "API KEY REQUIRED" placeholder (issue #20). In Dec 2026 the plates
+> were switched to keyless Esri World Street Map tiles as an interim fix. Both
+> the OpenFreeMap reader and the Esri plates are the "development convenience"
+> this section says to remove; migrating them to the single PMTiles file on R2
+> is outstanding work. The public OSM raster endpoint is still never a
+> production default.
 
 ### 7.5 Motion
 

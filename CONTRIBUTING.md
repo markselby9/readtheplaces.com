@@ -1,7 +1,39 @@
 # Contributing
 
-There are two ways in, and they are genuinely separate. You do not need to be
-able to code to do the most valuable work here.
+There are two ways in. You do not need to be able to code to do the most valuable work here.
+
+---
+
+## Proposing a book
+
+A book starts as an issue, not a pull request. Open one from the
+[new-book template](https://github.com/markselby9/readtheplaces.com/issues/new?labels=data&title=New%20book%3A%20%3Ctitle%3E)
+and say:
+
+- the title and author;
+- the city, or cities, the novel is set in. A book that moves between cities is
+  fine; say so up front, so the setting is scoped honestly from the start;
+- whether the text is public domain, and where to find it (Standard Ebooks is
+  the usual source), or still in copyright, in which case it is mapped as a
+  cited book, locations only;
+- whether you have read it, and whether you will work the place queue yourself.
+
+Two proposals open now show the shape: Cruising (#16), a book set across
+several cities, and Watership Down (#19).
+
+Proposing does not commit you to doing the work, but say whether you will. A
+proposal with a named reader behind it gets picked up. One with no reader
+behind it waits until somebody adopts it.
+
+### What gets closed
+
+- A pasted story excerpt with no book, no place and no proposal attached is not
+  a contribution. It gets closed. See #18.
+- A proposal with no title, no author and no setting cannot be acted on. It
+  gets closed with a note saying what is missing.
+- Anything that reproduces text from a book still in copyright. Cited books
+  are locations only; the build rejects a quoted passage, and no review can
+  merge around that check.
 
 ---
 
@@ -88,7 +120,7 @@ Take a public-domain historical map of the city, georeference it on
 get an XYZ tile URL. Drop it into the book's `layers.historical` and a whole era
 appears under the modern city.
 
-No code. Real craft. Enormous payoff.
+No code, and a whole novel gains a second era.
 
 ### Books still in copyright
 
@@ -152,8 +184,8 @@ main ← PR ← your-branch
 ```
 
 Short-lived branches, one PR, squash merge. CI must pass. A merged waypoint goes
-live within a minute, which is the point: contributors should see their place
-appear.
+live with the next deploy, usually within a few minutes, which is the point:
+contributors should see their place appear.
 
 ### Commit messages
 
@@ -208,9 +240,11 @@ A validator that never says no is decoration.
 
 ## Reviewing
 
-Book maintainers own a book's queue. CI has already checked everything
-mechanical: the quote exists, it is unambiguous, the guess is explained, the
-coordinates are not transposed, the colour is legible.
+Mark Feng, the maintainer, reviews every proposal and pull request. Book
+maintainers own a book's queue: whoever brings a book owns its queue, unless
+they say otherwise. CI has already checked everything mechanical: the quote
+exists, it is unambiguous, the guess is explained, the coordinates are not
+transposed, the colour is legible.
 
 So a review only ever asks two questions:
 
@@ -220,11 +254,18 @@ So a review only ever asks two questions:
 That should take thirty seconds. If it is taking fifteen minutes, CI is missing a
 check. Open an issue about the check, not about the PR.
 
+A pull request that fails the build stays open while the author fixes it. If the
+author stops answering, it gets closed rather than merged. There is one
+maintainer, so review takes as long as it takes; the build result on the PR
+tells you straight away whether the data checks out, and that part never waits
+on a person.
+
 ---
 
 ## Licensing your contribution
 
 Code is MIT. Book data is CC BY-SA 4.0, share-alike, deliberately: the dataset
-should stay open even if someone builds a better interface than ours. By
-contributing you agree to license your work under those terms. See
+should stay open even if someone builds a better interface than ours. That means
+anyone reusing the data must credit it and share their version under the same
+terms. By contributing you agree to license your work under those terms. See
 [`LICENSE`](LICENSE).

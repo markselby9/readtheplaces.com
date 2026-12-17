@@ -137,7 +137,7 @@ someone who has read the book catches that.
 | Site | Astro 7. Every walk page is static and ships **zero JavaScript**. |
 | Reader | One Svelte 5 island, the only place MapLibre loads. |
 | Walk pages | **Static map images**, composited at build time. Browsers cap WebGL contexts at about sixteen, and fifteen stops across two eras needs thirty-one ([why](docs/DESIGN.md#44-the-walk-page-uses-no-webgl-and-this-is-not-a-preference)). |
-| Base map | OpenStreetMap. Free, keyless, global, forkable. |
+| Base map | [OpenFreeMap](https://openfreemap.org), serving OpenStreetMap data. Free, keyless, global, forkable. |
 | Historical | Per book, optional. Free [NLS](https://maps.nls.uk/) tiles for Britain, [Allmaps](https://allmaps.org) elsewhere. |
 | Street view | An outbound **link** to Google, never an embed ([why](docs/DESIGN.md#42-street-view-is-a-link-and-that-is-a-legal-requirement)). |
 | Type | Literata for the novel, Atkinson Hyperlegible for the apparatus. |
@@ -155,6 +155,10 @@ Start with [`CONTRIBUTING.md`](CONTRIBUTING.md), or take a
 [historical-map issue](.github/ISSUE_TEMPLATE/historical-map.md). Moscow,
 Shanghai and St Petersburg have no historical layer at all. Closing that gap
 needs no code and gives a whole novel a second era.
+
+A new book starts as an issue: what the book is, where it is set, and whether
+you have read it. The bar for a proposal, and what happens to drive-by
+submissions, is in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Licence
 
