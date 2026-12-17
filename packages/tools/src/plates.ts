@@ -41,6 +41,28 @@ if (slugs.length === 0) {
 
 let bytes = 0;
 
+// Plates are I/O-bound: ~0.6s of CPU per plate, ~4.7s wall-clock waiting on
+// tile CDNs in this environment. Rendering one plate at a time made one book
+// (30 plates) take 2m22s, which extrapolates to ~4.5h for all 2,280 waypoints.
+// Run a bounded pool instead: 8 in flight keeps the tile servers happy
+// (fetchTile already retries) while the CPU is mostly idle waiting on them.
+const CONCURRENCY = 8;
+
+async function runPool<T>(tasks: Array<() => Promise<T>>): Promise<T[]> {
+  const results: T[] = new Array(tasks.length);
+  let next = 0;
+  const workers = Array.from({ length: Math.min(CONCURRENCY, tasks.length) }, async () => {
+    while (next < tasks.length) {
+      const i = next++;
+      const task = tasks[i];
+      if (!task) break;
+      results[i] = await task();
+    }
+  });
+  await Promise.all(workers);
+  return results;
+}
+
 for (const slug of slugs) {
   const { book, waypoints } = loadBook(slug);
   const historical = book.layers?.historical;
@@ -56,11 +78,10 @@ for (const slug of slugs) {
     console.log('  no historical layer for this city, so no "then" plates');
   }
 
-  for (const wp of waypoints) {
+  const tasks = waypoints.flatMap((wp) => {
     const [lon, lat] = wp.coords;
     const pin = book.characters[wp.character]!.color;
-
-    for (const [era, template, ink] of eras) {
+    return eras.map(([era, template, ink]) => async () => {
       const buf = await renderPlate({
         // Measured on the built page: a plate displays at 399x249 CSS pixels, so
         // at DPR 2 it needs about 800x500. We were shipping 1280x800, which is
@@ -77,8 +98,10 @@ for (const slug of slugs) {
 
       writeFileSync(new URL(`${wp.id}-${era}.webp`, out), buf);
       bytes += buf.length;
-    }
-  }
+    });
+  });
+
+  await runPool(tasks);
 
   console.log(`  ${waypoints.length * eras.length} plates`);
 }

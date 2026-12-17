@@ -29,19 +29,22 @@
     "seed": "bun run scripts/seed-catalogue.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.3",
-    "@commitlint/cli": "21.2.1",
-    "@commitlint/config-conventional": "21.2.0",
-    "@playwright/test": "1.61.1",
-    "lefthook": "2.1.10",
-    "prettier": "3.6.2",
+    "@biomejs/biome": "2.6.11",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@playwright/test": "1.66.0",
+    "lefthook": "2.3.3",
+    "prettier": "3.10.3",
     "prettier-plugin-astro": "0.14.1",
     "prettier-plugin-svelte": "3.4.0",
     "typescript": "5.9.3",
     "vitest": "4.1.10",
-    "wrangler": "^4.110.0"
+    "wrangler": "^4.175.0"
   },
   "engines": {
     "bun": ">=1.2.0"
+  },
+  "overrides": {
+    "@astrojs/language-server": "2.16.12"
   }
 }

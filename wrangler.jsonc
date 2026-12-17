@@ -1,8 +1,9 @@
 {
   // Cloudflare Workers, serving static assets.
   //
-  // There is no Worker script. The site is 42 static pages and some images, and
-  // Cloudflare serves them straight from the edge. Workers Static Assets is the
+  // There is no Worker script. The site is hundreds of static pages (1,634 pages
+  // across 427 books at the Dec 2026 build) and some images, and Cloudflare
+  // serves them straight from the edge. Workers Static Assets is the
   // path Cloudflare now recommends over Pages, and it is what the readtheplaces
   // project on the dashboard is already using.
   //

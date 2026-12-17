@@ -58,7 +58,14 @@ export async function withRetry<T>(
 
 async function fetchTileOnce(url: string): Promise<Buffer | null> {
   try {
-    const res = await fetch(url, { headers: { 'User-Agent': 'readtheplaces-plates/1.0' } });
+    // No timeout used to mean one hung tile server stalled `bun run plates`
+    // forever (observed: 3 plates in 5 min for mrs-dalloway, no error, no
+    // progress). Abort so withRetry can retry, and a dead server fails the
+    // build with the missing-tiles error instead of hanging CI / a deploy.
+    const res = await fetch(url, {
+      headers: { 'User-Agent': 'readtheplaces-plates/1.0' },
+      signal: AbortSignal.timeout(15_000),
+    });
     if (!res.ok) return null;
     return Buffer.from(await res.arrayBuffer());
   } catch {
