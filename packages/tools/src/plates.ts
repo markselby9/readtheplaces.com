@@ -12,7 +12,17 @@ import { renderPlate } from './tiles.ts';
  * derived, and rebuilding it is one command.
  */
 
-const MODERN = 'https://a.basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png';
+// Esri World Street Map, keyless raster tiles. CARTO's basemaps now require
+// an API key: since at least Sep 2026 (issue #20) every CARTO tile returns a
+// 2 KB "API KEY REQUIRED" placeholder, so every live "now" plate is that
+// placeholder tiled across the page with only the pin on top. Verified
+// 17 Dec 2026 against the live site. Esri is the interim fix; the long-term
+// target is still the self-hosted PMTiles file on R2 (docs/DESIGN.md §7.4),
+// which removes any third-party tile dependency. Note the {z}/{y}/{x} order:
+// ArcGIS tile URLs put the row before the column. No {r}: Esri serves 256 px
+// tiles only, and sharp upscales them to the 1024x640 plate.
+const MODERN =
+  'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}';
 
 const BOOKS = new URL('../../../books/', import.meta.url);
 

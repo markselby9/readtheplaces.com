@@ -514,10 +514,15 @@ CARTO tiles are a development convenience and get removed.
 
 > **Status (differs from the above).** The self-hosted PMTiles/R2 target is not
 > yet in place. Today the live reader's modern basemap is served by OpenFreeMap
-> (`apps/web/src/lib/mapstyle.ts`), and the build-time static plates
-> (`packages/tools/src/plates.ts`) still composite CARTO raster tiles. Both are
-> the "development convenience" this section says to remove; migrating them to the
-> single PMTiles file on R2 is outstanding work.
+> (`apps/web/src/lib/mapstyle.ts`). The build-time static plates
+> (`packages/tools/src/plates.ts`) used CARTO raster tiles until Dec 2026, when
+> CARTO started requiring an API key and every "now" plate on the live site
+> became an "API KEY REQUIRED" placeholder (issue #20) — so the plates were
+> switched to keyless Esri World Street Map tiles as an interim fix. Both the
+> OpenFreeMap reader and the Esri plates are the "development convenience" this
+> section says to remove; migrating them to the single PMTiles file on R2 is
+> outstanding work. The public OSM raster endpoint is still never a production
+> default.
 
 ### 7.5 Motion
 
