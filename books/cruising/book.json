@@ -1,25 +1,34 @@
 {
-  "id": "cruising",
-  "title": "Cruising",
   "author": "S.A. Thorne",
+  "center": [-51.65, 38.85],
+  "characters": {
+    "chloe": {
+      "color": "#A4133C",
+      "name": "Chloe Hill"
+    }
+  },
+  "id": "cruising",
   "orderingKey": "chapter",
-  "sourcing": "cited",
-  "center": [-79.3839, 43.6535],
-  "zoom": 12.5,
-  "setting": {
-    "city": "Toronto",
-    "country": "CA",
-    "note": "A cruise-route novel that follows its characters from Toronto through Rome, Civitavecchia, Mount Etna and Amalfi to Los Angeles.",
-    "bbox": [-79.639, 43.58, -79.113, 43.855]
+  "palette": {
+    "accent": "#A4133C",
+    "note": "The magenta of the book's cover. A cited book's colour is not a quotation, because we store no text."
   },
   "published": 2025,
   "rights": {
+    "attribution": "Cruising, S.A. Thorne. Locations mapped by Read the Places; not affiliated with or endorsed by the author or publisher.",
     "originalWork": "In copyright. S.A. Thorne, 2025. Mapped as a cited work: no text stored, no passages reproduced.",
-    "translation": null,
+    "territoryNotes": "Locations and original commentary only. No reproduction of the copyrighted text, in any territory.",
     "textSource": "None stored. A cited book reproduces no text.",
     "textSourceUrl": "https://sathorneauthor.ca/",
-    "territoryNotes": "Locations and original commentary only. No reproduction of the copyrighted text, in any territory.",
-    "attribution": "Cruising, S.A. Thorne. Locations mapped by Read the Places; not affiliated with or endorsed by the author or publisher."
+    "translation": null
   },
-  "characters": {}
+  "setting": {
+    "bbox": [-118.6, 33.7, 15.3, 44],
+    "city": "Mediterranean",
+    "country": "IT",
+    "note": "A reality-TV rom-com on a Mediterranean mega-cruise: camera operator Chloe Hill films a dating show from Rome's port to Sicily and Amalfi, with her ex-best friend cast as the villain and the ship's chef as the complication. The route runs from Toronto to Los Angeles by way of Italy, so this book's map is the whole journey, not one city."
+  },
+  "sourcing": "cited",
+  "title": "Cruising",
+  "zoom": 3
 }

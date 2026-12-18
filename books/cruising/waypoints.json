@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "certaintyNote": "The first stop on the novel's route, named in a reader proposal; the pin marks the airport itself.",
+    "character": "chloe",
+    "coords": [-79.6288, 43.6782],
+    "editorialStatus": "reviewed",
+    "id": "toronto-pearson-airport",
+    "name": "Toronto Pearson Airport",
+    "note": "The journey starts at Toronto Pearson, where Chloe Hill boards a plane toward the job she never wanted: filming a reality dating show on a Mediterranean mega-cruise. She means to lay low, get paid and go home, and the airport is the last place that plan is still intact.",
+    "order": 1,
+    "placeCertainty": "inferred",
+    "progressLabel": "The flight out",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Reader proposal for Cruising, issue #16",
+        "url": "https://github.com/markselby9/readtheplaces.com/issues/16"
+      },
+      {
+        "kind": "guide",
+        "ref": "Cruising, publisher synopsis",
+        "url": "https://www.booksamillion.com/p/Cruising/S-a-Thorne/9781069817105"
+      }
+    ],
+    "reference": "The flight out of Toronto"
+  },
+  {
+    "certaintyNote": "A named stop on the cruise route, proposed by a reader who knows the book; the pin marks the fountain itself.",
+    "character": "chloe",
+    "coords": [12.4833, 41.901],
+    "editorialStatus": "reviewed",
+    "id": "trevi-fountain-rome",
+    "name": "Trevi Fountain, Rome",
+    "note": "Rome is the first taste of the itinerary the show is selling, and the Trevi Fountain is its postcard shot. For Chloe behind the camera, the romance on screen is work, and the city is a set she has to keep in frame while her own past walks back into it.",
+    "order": 2,
+    "placeCertainty": "inferred",
+    "progressLabel": "Rome",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Reader proposal for Cruising, issue #16",
+        "url": "https://github.com/markselby9/readtheplaces.com/issues/16"
+      },
+      {
+        "kind": "guide",
+        "ref": "Cruising, publisher synopsis",
+        "url": "https://www.booksamillion.com/p/Cruising/S-a-Thorne/9781069817105"
+      }
+    ],
+    "reference": "Rome, before embarkation"
+  },
+  {
+    "certaintyNote": "A named stop on the cruise route, proposed by a reader who knows the book; the pin marks the port town where the ship sails from.",
+    "character": "chloe",
+    "coords": [11.7922, 42.0938],
+    "editorialStatus": "reviewed",
+    "id": "port-of-civitavecchia",
+    "name": "Port of Civitavecchia",
+    "note": "Civitavecchia is Rome's port, where the mega-cruise takes on its cast, crew and cameras. Once the ship sails there is no walking away from Molly Spencer, the ex-best friend cast as the show's villain, or from Nolan Braddock in the galley.",
+    "order": 3,
+    "placeCertainty": "inferred",
+    "progressLabel": "Embarkation",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Reader proposal for Cruising, issue #16",
+        "url": "https://github.com/markselby9/readtheplaces.com/issues/16"
+      },
+      {
+        "kind": "guide",
+        "ref": "Cruising, publisher synopsis",
+        "url": "https://www.booksamillion.com/p/Cruising/S-a-Thorne/9781069817105"
+      }
+    ],
+    "reference": "Embarkation at Civitavecchia"
+  },
+  {
+    "certaintyNote": "A named stop on the cruise route, proposed by a reader who knows the book; the pin sits on the volcano itself.",
+    "character": "chloe",
+    "coords": [14.9661, 37.7477],
+    "editorialStatus": "reviewed",
+    "id": "mount-etna",
+    "name": "Mount Etna",
+    "note": "The Sicilian stop puts the ship under Etna, the volcano that dominates the island's east coast. Shore excursions are where a reality show manufactures its dates, and where Chloe's camera has to find romance on cue against a mountain that does not care.",
+    "order": 4,
+    "placeCertainty": "inferred",
+    "progressLabel": "Sicily",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Reader proposal for Cruising, issue #16",
+        "url": "https://github.com/markselby9/readtheplaces.com/issues/16"
+      },
+      {
+        "kind": "guide",
+        "ref": "Cruising, publisher synopsis",
+        "url": "https://www.booksamillion.com/p/Cruising/S-a-Thorne/9781069817105"
+      }
+    ],
+    "reference": "The Sicily stop"
+  },
+  {
+    "certaintyNote": "A named stop on the cruise route, proposed by a reader who knows the book; the pin marks the cathedral of Saint Andrew above the harbour.",
+    "character": "chloe",
+    "coords": [14.6034, 40.6345],
+    "editorialStatus": "reviewed",
+    "id": "amalfi-cathedral",
+    "name": "Amalfi Cathedral",
+    "note": "Amalfi's cathedral, dedicated to Saint Andrew, stands at the top of the town's great staircase above the harbour. It is the kind of backdrop the show exists for, all marble and Mediterranean light, and the kind of place where Chloe starts to notice she is no longer just filming other people's second chances.",
+    "order": 5,
+    "placeCertainty": "inferred",
+    "progressLabel": "Amalfi",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Reader proposal for Cruising, issue #16",
+        "url": "https://github.com/markselby9/readtheplaces.com/issues/16"
+      },
+      {
+        "kind": "guide",
+        "ref": "Cruising, publisher synopsis",
+        "url": "https://www.booksamillion.com/p/Cruising/S-a-Thorne/9781069817105"
+      }
+    ],
+    "reference": "The Amalfi stop"
+  },
+  {
+    "certaintyNote": "The last stop on the route as proposed by a reader who knows the book; the pin marks the city itself.",
+    "character": "chloe",
+    "coords": [-118.2428, 34.0537],
+    "editorialStatus": "reviewed",
+    "id": "los-angeles",
+    "name": "Los Angeles",
+    "note": "Los Angeles, an ocean away from the cruise, is where the route the book travels finally lands, in the city of the industry Chloe actually wanted to work in. By the time the story gets here she has to decide whether the plan she boarded with, lay low, get paid, go home, is still the life she is charting for.",
+    "order": 6,
+    "placeCertainty": "inferred",
+    "progressLabel": "Los Angeles",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Reader proposal for Cruising, issue #16",
+        "url": "https://github.com/markselby9/readtheplaces.com/issues/16"
+      },
+      {
+        "kind": "guide",
+        "ref": "Cruising, publisher synopsis",
+        "url": "https://www.booksamillion.com/p/Cruising/S-a-Thorne/9781069817105"
+      }
+    ],
+    "reference": "Los Angeles, the journey's end"
+  }
+]
