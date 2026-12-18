@@ -1,1 +1,149 @@
-[]
+[
+  {
+    "certaintyNote": "The novel opens in the warren at Sandleford, in the park south of Newbury; Adams never gives a surveyed spot, so the pin sits on Sandleford Park itself, where the old lane from the manor meets the fields.",
+    "character": "hazel",
+    "coords": [-1.3122, 51.3835],
+    "editorialStatus": "reviewed",
+    "id": "sandleford-warren",
+    "name": "Sandleford Warren",
+    "note": "Fiver's warning that the warren will be destroyed sets the whole novel moving, and Hazel leads eleven rabbits out at dusk rather than wait for it. The warren is the home they spend the rest of the book trying to replace.",
+    "order": 1,
+    "placeCertainty": "inferred",
+    "progressLabel": "Ch. 1",
+    "reference": "Chapter 1",
+    "sources": [
+      { "kind": "author", "ref": "Watership Down, Chapter 1" },
+      {
+        "kind": "guide",
+        "ref": "Reading Maps, Watership Down journey",
+        "url": "https://www.readingmaps.com/maps/watership-down"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The Enborne divides Berkshire from Hampshire just south of Sandleford; the rabbits cross it on a makeshift raft in Chapter 8, and the pin marks the river where the old lane from the warren meets it.",
+    "character": "hazel",
+    "coords": [-1.304, 51.374],
+    "editorialStatus": "reviewed",
+    "id": "river-enborne-crossing",
+    "name": "The River Enborne",
+    "note": "The crossing is the first real test of Hazel's leadership, with Fiver and the wounded Pipkin carried across on a raft of sticks. Past the river, the country the rest of the book happens in begins.",
+    "order": 2,
+    "placeCertainty": "inferred",
+    "progressLabel": "Ch. 8",
+    "reference": "Chapter 8",
+    "sources": [
+      { "kind": "author", "ref": "Watership Down, Chapter 8" },
+      {
+        "kind": "guide",
+        "ref": "Reading Maps, Watership Down journey",
+        "url": "https://www.readingmaps.com/maps/watership-down"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "Newtown Common is a real common east of the old A34; Cowslip's warren of snares is Adams' own invention, sited on the common in the book's printed map, so the pin marks the common itself.",
+    "character": "hazel",
+    "coords": [-1.3248, 51.3667],
+    "editorialStatus": "reviewed",
+    "id": "newtown-common-cowslips-warren",
+    "name": "Newtown Common — Cowslip's Warren",
+    "note": "The travellers rest here and are taken in by Cowslip's rabbits, whose comfort hides snares and a fatalism that nearly ends the journey. It is where Hazel's leadership is settled, and where the group learns that not every warren is a home.",
+    "order": 3,
+    "placeCertainty": "inferred",
+    "progressLabel": "Ch. 10",
+    "reference": "Chapter 10",
+    "sources": [
+      { "kind": "author", "ref": "Watership Down, Chapter 10" },
+      {
+        "kind": "guide",
+        "ref": "Reading Maps, Watership Down journey",
+        "url": "https://www.readingmaps.com/maps/watership-down"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The hill is real: a chalk down in north Hampshire near Kingsclere and Ecchinswell, sixteen kilometres south of Sandleford, with a beech hanger on its slope.",
+    "character": "hazel",
+    "coords": [-1.291, 51.3082],
+    "editorialStatus": "reviewed",
+    "id": "watership-down",
+    "name": "Watership Down",
+    "note": "After the long journey the rabbits dig in on this high, lonely ridge, and it becomes the home the whole book is named for. From its crest the North Wessex Downs run away in both directions, and the warren below it is the place Hazel's people defend to the end.",
+    "order": 4,
+    "placeCertainty": "explicit",
+    "progressLabel": "Ch. 18",
+    "reference": "Chapter 18",
+    "sources": [
+      { "kind": "author", "ref": "Watership Down, Chapter 18" },
+      {
+        "kind": "guide",
+        "ref": "Watership Down Online, Locations",
+        "url": "https://watershipdownonline.co.uk/locations/"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "A real farm below the down, named in Adams' own note as a real place; the farming family in the book is invented.",
+    "character": "hazel",
+    "coords": [-1.2859, 51.3236],
+    "editorialStatus": "reviewed",
+    "id": "nuthanger-farm",
+    "name": "Nuthanger Farm",
+    "note": "Hazel's raid here frees the hutch rabbits Clover and Haystack, the does the new warren needs to survive. It is also where Hazel is shot and left for dead in a drainpipe, and the book lets the reader believe it for several chapters.",
+    "order": 5,
+    "placeCertainty": "explicit",
+    "progressLabel": "Ch. 24",
+    "reference": "Chapter 24",
+    "sources": [
+      { "kind": "author", "ref": "Watership Down, Chapter 24" },
+      {
+        "kind": "guide",
+        "ref": "Reading Maps, Watership Down journey",
+        "url": "https://www.readingmaps.com/maps/watership-down"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "Efrafa itself is Adams' invention, but the book's printed map sites it at the east end of the ground, between the railway and the River Test near Overton; the pin marks that ground, not a surveyed warren.",
+    "character": "bigwig",
+    "coords": [-1.26, 51.24],
+    "editorialStatus": "reviewed",
+    "id": "efrafa",
+    "name": "Efrafa",
+    "note": "The great overcrowded warren run as a police state by General Woundwort, where does are kept and no rabbit leaves without permission. Bigwig goes in alone as a spy, and the plan to free its does, with a boat, a dog and a thunderstorm, is the climax the whole book builds toward.",
+    "order": 6,
+    "placeCertainty": "inspired_by",
+    "progressLabel": "Ch. 34",
+    "reference": "Chapter 34",
+    "sources": [
+      { "kind": "author", "ref": "Watership Down, Chapter 34" },
+      {
+        "kind": "guide",
+        "ref": "Reading Maps, Watership Down journey",
+        "url": "https://www.readingmaps.com/maps/watership-down"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The Test is a real chalk river, and the old brick bridge at Freefolk is the one the book describes; the does escape downstream past Freefolk and Whitchurch in Chapter 39.",
+    "character": "hazel",
+    "coords": [-1.3041, 51.2366],
+    "editorialStatus": "reviewed",
+    "id": "river-test-freefolk",
+    "name": "The River Test at Freefolk",
+    "note": "In the escape the middle of the book has been building to, the does are taken off in a punt down the river while the Efrafan patrols search the banks. The old brick bridge at Freefolk still stands where the book puts it.",
+    "order": 7,
+    "placeCertainty": "explicit",
+    "progressLabel": "Ch. 39",
+    "reference": "Chapter 39",
+    "sources": [
+      { "kind": "author", "ref": "Watership Down, Chapter 39" },
+      {
+        "kind": "guide",
+        "ref": "British Heritage, Journey to Watership Down",
+        "url": "https://britishheritage.com/journey-to-watership-down/"
+      }
+    ]
+  }
+]
