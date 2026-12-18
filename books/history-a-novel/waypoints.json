@@ -1,25 +1,25 @@
 [
   {
     "id": "san-lorenzo",
-    "name": "San Lorenzo",
-    "progressLabel": "The poor quarter",
+    "name": "The tenement in San Lorenzo",
+    "progressLabel": "1941",
     "character": "ida",
-    "coords": [12.52, 41.9],
-    "placeCertainty": "explicit",
-    "certaintyNote": "Ida and her family live in San Lorenzo, the real working-class district of Rome by the rail yards; sited there.",
-    "reference": "The early chapters",
+    "coords": [12.515745, 41.897102],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Morante sets the schoolteacher's flat firmly in the San Lorenzo district, but gives no exact address, so this marks the residential heart of the quarter southwest of the Verano cemetery.",
+    "reference": "Part one, 1941",
     "order": 1,
-    "note": "In the crowded working-class quarter of San Lorenzo, the fearful, half-Jewish schoolteacher Ida raises her children and hides the assault that has left her pregnant with Useppe. Morante sets her story among the Roman poor, whose small, threatened lives will bear the full weight of a war and a history made far above their heads.",
+    "note": "The novel opens with a widowed, half-Jewish schoolteacher living in a cramped flat in San Lorenzo, the dense working-class quarter beside the railway east of the centre. An encounter with a German soldier early in the war leaves her pregnant with the small son whose short life the book follows. San Lorenzo, built up for railway and market workers in the late nineteenth century, is the ground the story starts from.",
     "sources": [
       {
-        "kind": "heritage",
-        "ref": "San Lorenzo, Rome",
-        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_(Rome)"
+        "kind": "guide",
+        "ref": "San Lorenzo quarter, Rome, Wikipedia, for the district and its coordinates",
+        "url": "https://en.wikipedia.org/wiki/Quartiere_San_Lorenzo"
       },
       {
-        "kind": "guide",
-        "ref": "History: A Novel, Wikipedia, on Ida and San Lorenzo",
-        "url": "https://en.wikipedia.org/wiki/History_(Morante_novel)"
+        "kind": "scholarly",
+        "ref": "La Storia (romanzo), Italian Wikipedia, on the San Lorenzo setting and the protagonist's household",
+        "url": "https://it.wikipedia.org/wiki/La_Storia_(romanzo)"
       }
     ],
     "editorialStatus": "reviewed"
@@ -27,99 +27,99 @@
   {
     "id": "the-bombing",
     "name": "The bombing of San Lorenzo",
-    "progressLabel": "July 1943",
+    "progressLabel": "19 July 1943",
     "character": "useppe",
-    "coords": [12.518, 41.902],
+    "coords": [12.52056, 41.9025],
     "placeCertainty": "explicit",
-    "certaintyNote": "The Allied air raid of 19 July 1943 devastated San Lorenzo and its basilica, a real event that destroys Ida's home in the novel; sited in the quarter.",
-    "reference": "The bombing chapters",
+    "certaintyNote": "The novel names the raid on San Lorenzo directly; this marks the basilica of San Lorenzo fuori le Mura by the Verano cemetery, the quarter's landmark and one of the buildings wrecked in the attack.",
+    "reference": "Part two, 1943",
     "order": 2,
-    "note": "The great Allied raid of July 1943 shatters San Lorenzo, and Ida and little Useppe are bombed out, joining the homeless drifting through a broken city. Morante renders the raid through the child's uncomprehending eyes, the sudden collapse of the ordinary world that is History's first blow against them.",
+    "note": "On 19 July 1943 Allied bombers struck the freight yards and workers' streets of San Lorenzo, killing well over a thousand people and shattering the medieval basilica beside the Verano cemetery. In the novel the raid destroys the schoolteacher's home and marks the hinge of the whole book, turning a family into refugees. The event is real and precisely dated, and the ruined basilica stood as its emblem for years afterward.",
     "sources": [
       {
-        "kind": "heritage",
-        "ref": "Bombing of Rome in World War II",
-        "url": "https://en.wikipedia.org/wiki/Bombing_of_Rome_in_World_War_II"
+        "kind": "historical-map",
+        "ref": "San Lorenzo fuori le Mura, Wikipedia, on the 19 July 1943 bombing and the basilica coordinates",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_fuori_le_mura"
       },
       {
+        "kind": "scholarly",
+        "ref": "La Storia (romanzo), Italian Wikipedia, on the bombing of San Lorenzo as the novel's turning point",
+        "url": "https://it.wikipedia.org/wiki/La_Storia_(romanzo)"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "pietralata-barracks",
+    "name": "The refugee barracks at Pietralata",
+    "progressLabel": "1943-44",
+    "character": "nino",
+    "coords": [12.55556, 41.91528],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Morante names Pietralata as the shelter, but the wartime barracks stood in open country long since built over, so this marks the modern Pietralata quarter rather than an exact hut.",
+    "reference": "Part two, 1943-44",
+    "order": 3,
+    "note": "Homeless after the raid, mother and child are taken in at Pietralata, then a poor rural fringe northeast of the city, where evacuees crowd into a big communal room in a run of barrack huts. They share it with a family of many children and an old communist stonemason, and it becomes the setting for months of hunger, occupation and rumour before Rome is freed. It is also where her elder son Nino comes and goes, drifting from Fascist to partisan to black-market smuggler as the occupation turns. The quarter today is fully urban, so the shelter's exact spot is gone.",
+    "sources": [
+      {
         "kind": "guide",
-        "ref": "History: A Novel, Wikipedia, on the bombing",
-        "url": "https://en.wikipedia.org/wiki/History_(Morante_novel)"
+        "ref": "Pietralata (Rome), Wikipedia, for the quarter and its coordinates",
+        "url": "https://en.wikipedia.org/wiki/Pietralata_(Rome)"
+      },
+      {
+        "kind": "scholarly",
+        "ref": "La Storia (romanzo), Italian Wikipedia, on the Pietralata barracks where the family shelters",
+        "url": "https://it.wikipedia.org/wiki/La_Storia_(romanzo)"
       }
     ],
     "editorialStatus": "reviewed"
   },
   {
     "id": "the-ghetto",
-    "name": "The Roman Ghetto",
+    "name": "The Ghetto at the Portico d'Ottavia",
     "progressLabel": "October 1943",
     "character": "ida",
-    "coords": [12.478, 41.892],
+    "coords": [12.4775, 41.8924],
     "placeCertainty": "explicit",
-    "certaintyNote": "The deportation of Rome's Jews from the ancient Ghetto on 16 October 1943 is a real event Ida witnesses, sharpening her own hidden Jewish fear; sited at the Portico d'Ottavia.",
-    "reference": "The Ghetto chapters",
-    "order": 3,
-    "note": "Drawn to the old Jewish Ghetto, Ida witnesses the aftermath of the October 1943 round-up, when the Germans deported over a thousand Roman Jews to Auschwitz, almost none to return. For the secretly half-Jewish Ida the scene is a private terror made real, and for Morante the war's clearest crime against the innocent.",
-    "sources": [
-      {
-        "kind": "heritage",
-        "ref": "Deportation of the Jews of Rome, 1943",
-        "url": "https://en.wikipedia.org/wiki/Deportation_of_the_Jews_of_Rome"
-      },
-      {
-        "kind": "guide",
-        "ref": "History: A Novel, Wikipedia, on the Ghetto deportation",
-        "url": "https://en.wikipedia.org/wiki/History_(Morante_novel)"
-      }
-    ],
-    "editorialStatus": "reviewed"
-  },
-  {
-    "id": "the-shelter",
-    "name": "The refugee shelter",
-    "progressLabel": "The homeless",
-    "character": "nino",
-    "coords": [12.55, 41.92],
-    "placeCertainty": "inferred",
-    "certaintyNote": "Bombed out, Ida and Useppe shelter in a crowded refugee room on Rome's edge, drawn from the makeshift shelters of districts like Pietralata; sited there.",
-    "reference": "The shelter chapters",
+    "certaintyNote": "The novel places its ghetto scenes explicitly at the old Jewish quarter around the Portico d'Ottavia; this marks the historic ghetto beside the ancient portico near the Tiber.",
+    "reference": "Part two, 1943",
     "order": 4,
-    "note": "In a big communal room among other refugees on the city's ragged edge, Ida and Useppe wait out the occupation as her elder son Nino drifts from Fascist to partisan to black-market smuggler. Morante crowds the shelter with the war's flotsam of the poor, and lets little Useppe's uncanny sweetness shine against the squalor and fear.",
+    "note": "Drawn by her own hidden Jewish descent, the schoolteacher wanders into the old Jewish quarter around the Portico d'Ottavia. On 16 October 1943 the Germans surrounded these few streets and seized more than a thousand people, most of whom were sent to their deaths; days later she watches sealed deportation wagons at a railway siding. The roundup of the Roman ghetto is a documented event, and the quarter by the ancient portico is where it happened.",
     "sources": [
       {
-        "kind": "heritage",
-        "ref": "Pietralata, Rome",
-        "url": "https://en.wikipedia.org/wiki/Pietralata"
+        "kind": "historical-map",
+        "ref": "Roman Ghetto, Wikipedia, on the October 1943 roundup and the quarter's coordinates",
+        "url": "https://en.wikipedia.org/wiki/Roman_Ghetto"
       },
       {
-        "kind": "guide",
-        "ref": "History: A Novel, Wikipedia, on the refugees and Nino",
-        "url": "https://en.wikipedia.org/wiki/History_(Morante_novel)"
+        "kind": "scholarly",
+        "ref": "La Storia (romanzo), Italian Wikipedia, on the ghetto and deportation scenes",
+        "url": "https://it.wikipedia.org/wiki/La_Storia_(romanzo)"
       }
     ],
     "editorialStatus": "reviewed"
   },
   {
     "id": "testaccio",
-    "name": "Testaccio",
-    "progressLabel": "After the war",
-    "character": "useppe",
-    "coords": [12.475, 41.876],
+    "name": "The flat in Testaccio",
+    "progressLabel": "1946-47",
+    "character": "bella",
+    "coords": [12.475, 41.87611],
     "placeCertainty": "inferred",
-    "certaintyNote": "The postwar hunger and Ida and Useppe's last days are set among the old working-class quarters such as Testaccio; drawn from that Rome and sited there.",
-    "reference": "The closing chapters",
+    "certaintyNote": "Morante sets the family's last home on Via Bodoni in Testaccio; the exact building is not identified, so this marks the Testaccio quarter around that street.",
+    "reference": "Part three, 1946-47",
     "order": 5,
-    "note": "Peace brings its own miseries of hunger and loss, and roaming the postwar city with his devoted dog Bella, the frail Useppe is at last claimed by the illness that has shadowed him. Morante ends on Ida's ruin, the small perfect life of her child extinguished, one more of the countless anonymous casualties the history books never name.",
+    "note": "After the liberation the pair settle in a small flat on Via Bodoni in Testaccio, the old slaughterhouse and market quarter below the Aventine. Here the boy roams with a big white dog between the river, the market and the Sublicio bridge through the last spring of the book, until illness closes the story in the same rooms. Testaccio was built as a workers' district around the city abattoir, which fits the modest life the novel gives them.",
     "sources": [
       {
-        "kind": "heritage",
-        "ref": "Testaccio, Rome",
+        "kind": "guide",
+        "ref": "Testaccio, Wikipedia, for the quarter and its coordinates",
         "url": "https://en.wikipedia.org/wiki/Testaccio"
       },
       {
         "kind": "guide",
-        "ref": "History: A Novel, Wikipedia, on the postwar ending",
-        "url": "https://en.wikipedia.org/wiki/History_(Morante_novel)"
+        "ref": "Testaccio: i luoghi de 'La storia', RomaToday, on the Via Bodoni flat as the family's final home",
+        "url": "https://www.romatoday.it/eventi/testaccio-luoghi-la-storia-elsa-morante.html"
       }
     ],
     "editorialStatus": "reviewed"

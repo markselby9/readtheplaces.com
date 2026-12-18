@@ -76,15 +76,36 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "lilliput",
+    "name": "Lilliput",
+    "progressLabel": "Part 1",
+    "character": "the-lilliputians",
+    "coords": [99.0, -5.0],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Lilliput is invented; no such island exists. Swift places the land of the tiny people in the Indian Ocean south-west of Sumatra, and the pin marks those waters, far outside the London setting.",
+    "reference": "Part 1",
+    "order": 4,
+    "outsideSetting": true,
+    "note": "Shipwrecked in Lilliput, Gulliver towers over a people six inches high whose court intrigues, wars over which end of an egg to crack, and petty vanities mirror the politics of Europe in miniature. Swift opens his satire by shrinking humanity, so that the pomp and cruelty of statecraft look as absurd as they are when acted out by creatures the size of a finger.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Gulliver's Travels, Wikipedia, on Lilliput",
+        "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "bristol-departure",
     "name": "The port of Bristol",
     "progressLabel": "Part 2, ch. 1",
     "character": "gulliver",
     "coords": [-2.6266, 51.4491],
     "placeCertainty": "explicit",
-    "certaintyNote": "Gulliver sails from Bristol on the voyage that strands him in Brobdingnag; the port is named directly. Marked outsideSetting: Bristol lies far to the west of the London frame. The fantastical land the ship reaches is a satirical invention and is not mapped.",
+    "certaintyNote": "Gulliver sails from Bristol on the voyage that strands him in Brobdingnag; the port is named directly. Marked outsideSetting: Bristol lies far to the west of the London frame. The fantastical land the ship reaches is a satirical invention, pinned only in the waters Swift describes and labelled as invented.",
     "reference": "Part 2, ch. 1",
-    "order": 4,
+    "order": 5,
     "outsideSetting": true,
     "note": "The second voyage puts out from Bristol, England's great western port for the Atlantic trade, before the storm carries the ship to the land of giants. Swift roots the impossible in an exact departure point, the real quays a real ship would leave from. Only the destination is invented; the harbour is not.",
     "sources": [
@@ -102,6 +123,69 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "brobdingnag",
+    "name": "Brobdingnag",
+    "progressLabel": "Part 2",
+    "character": "the-brobdingnag-king",
+    "coords": [-140.0, 45.0],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Brobdingnag is invented; no such land exists. Swift places the giants' country as a peninsula off the north-west coast of America in the Pacific, and the pin marks those waters, far outside the London setting.",
+    "reference": "Part 2",
+    "order": 6,
+    "outsideSetting": true,
+    "note": "In Brobdingnag Gulliver is the tiny one, a plaything among giants, and when he boasts of England's glories to the wise king, the monarch concludes his countrymen are the most pernicious race of little vermin. Swift reverses the trick to shrink human pretension from the other side, letting the giant's plain good sense expose the vanity and violence of Gulliver's civilised Europe.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Gulliver's Travels, Wikipedia, on Brobdingnag",
+        "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "laputa",
+    "name": "Laputa",
+    "progressLabel": "Part 3",
+    "character": "gulliver",
+    "coords": [144.0, 35.0],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Laputa is invented; no flying island exists. Swift places it and the academy of Lagado in the Pacific near Japan, and the pin marks those waters, far outside the London setting.",
+    "reference": "Part 3",
+    "order": 7,
+    "outsideSetting": true,
+    "note": "On the flying island of Laputa and in the academy below, Gulliver meets abstracted philosophers and projectors labouring to extract sunbeams from cucumbers and build houses from the roof down. Swift turns his satire on science and reason cut loose from common sense, mocking the follies of learned men as sharply as he mocked those of courts and kings.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Gulliver's Travels, Wikipedia, on Laputa and the Academy of Lagado",
+        "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "houyhnhnms",
+    "name": "The Houyhnhnms",
+    "progressLabel": "Part 4",
+    "character": "the-houyhnhnms",
+    "coords": [40.0, -35.0],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "The land of the Houyhnhnms is invented; no such country exists. Swift places the rational horses and the brutish Yahoos in the southern Indian Ocean, and the pin marks those waters, far outside the London setting.",
+    "reference": "Part 4",
+    "order": 8,
+    "outsideSetting": true,
+    "note": "In his last voyage Gulliver finds a land ruled by calm, reasoning horses, the Houyhnhnms, and disfigured by filthy human-shaped brutes, the Yahoos, and comes to loathe his own kind. Swift ends on his darkest note, Gulliver returning home unable to bear the company of people, the satire curdling into a bleak verdict on humanity itself.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Gulliver's Travels, Wikipedia, on the Houyhnhnms and Yahoos",
+        "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "redriff-rotherhithe",
     "name": "Redriff (Rotherhithe), Gulliver's home",
     "progressLabel": "The frame",
@@ -110,7 +194,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "Gulliver says he settled and kept house at Redriff, the archaic name for Rotherhithe, the riverside parish downstream of the Pool of London. The pin marks Rotherhithe; Redriff is its old spelling, so the identification is secure though the exact house is fictional.",
     "reference": "The frame",
-    "order": 5,
+    "order": 9,
     "note": "Between voyages, and at the end of them, Gulliver comes home to his wife and family at Redriff, the London river-parish now called Rotherhithe. It is the domestic anchor he keeps leaving and, after the last voyage, can barely bear to return to. The place is real; only his changed and misanthropic self is Swift's invention.",
     "sources": [
       {

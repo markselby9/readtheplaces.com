@@ -10,7 +10,7 @@
   "setting": {
     "city": "London",
     "country": "GB",
-    "note": "Swift's satire sends its narrator to invented islands, but it frames every voyage in a real, ordinary England: a ship's surgeon from Nottinghamshire who trains and settles around the London docks and sails from English ports before the fantastical lands begin.",
+    "note": "Swift's satire frames every voyage in a real, ordinary England: a ship's surgeon from Nottinghamshire who trains and settles around the London docks and sails from English ports, before he is cast among invented islands, tiny Lilliput, giant Brobdingnag, flying Laputa and the rational Houyhnhnms. The English stops are real; the islands are Swift's inventions, pinned in the waters he describes and labelled as such.",
     "bbox": [-0.12, 51.495, -0.04, 51.52],
     "wikivoyage": "London"
   },
@@ -20,7 +20,7 @@
     "textSource": "None stored. A cited book reproduces no text.",
     "textSourceUrl": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels",
     "territoryNotes": "Locations and original commentary only. No reproduction of any text, in any territory.",
-    "attribution": "Gulliver's Travels, Jonathan Swift (1726). Locations mapped by Read the Places; the fantastical islands are satirical inventions and are not mapped."
+    "attribution": "Gulliver's Travels, Jonathan Swift (1726). Locations mapped by Read the Places; the fantastical islands are satirical inventions, pinned where Swift places them and labelled as invented."
   },
   "palette": {
     "accent": "#2E6B4A",
@@ -30,6 +30,18 @@
     "gulliver": {
       "name": "Lemuel Gulliver",
       "color": "#2E5064"
+    },
+    "the-lilliputians": {
+      "name": "The Lilliputians",
+      "color": "#8A2B1E"
+    },
+    "the-brobdingnag-king": {
+      "name": "The Brobdingnag king",
+      "color": "#2E6B4A"
+    },
+    "the-houyhnhnms": {
+      "name": "The Houyhnhnms",
+      "color": "#4A4A4A"
     }
   }
 }

@@ -76,6 +76,56 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "breach-candy-swimming-bath",
+    "name": "Breach Candy Swimming Bath",
+    "progressLabel": "The pool",
+    "character": "saleem",
+    "coords": [72.80361, 18.97176],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Breach Candy pool is named in the novel; it is a real club a few minutes down the hill from the Warden Road villas, with its famous outdoor pool cut in the shape of undivided British India.",
+    "reference": "Book Two",
+    "order": 4,
+    "note": "The whites-only club pool on the seafront below the estate, whose outdoor bath was dug in the outline of the map of British India, so a swimmer floats across a shrunken subcontinent. In a book obsessed with the accidents of Partition, a pool shaped like the old empire is exactly the kind of joke the city offers up on its own.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Breach Candy, Wikipedia, on the India-shaped pool and its colonial history",
+        "url": "https://en.wikipedia.org/wiki/Breach_Candy"
+      },
+      {
+        "kind": "guide",
+        "ref": "Breach Candy Swimming Bath Trust listing, for the club's coordinates on Bhulabhai Desai Marg",
+        "url": "https://indiapl.com/maharashtra/breach-candy-swimming-bath-trust-19573"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "girgaum-chowpatty-marine-drive",
+    "name": "Girgaum Chowpatty and Marine Drive",
+    "progressLabel": "Chowpatty",
+    "character": "saleem",
+    "coords": [72.8115, 18.9543],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Chowpatty beach and the Marine Drive sea wall are named landmarks of the novel's Bombay; sited at Girgaum Chowpatty at the north end of Marine Drive.",
+    "reference": "Book Two",
+    "order": 5,
+    "note": "The public beach and the curving seafront where the city gathers, holds its political rallies, and lets its festivals spill down to the water. Against the private hush of the hillside estate, Chowpatty is where the narrator's Bombay becomes a crowd, loud and many-headed and impossible to hold in one frame.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Girgaon Chowpatty, Wikipedia, on the public beach at the end of Marine Drive",
+        "url": "https://en.wikipedia.org/wiki/Girgaon_Chowpatty"
+      },
+      {
+        "kind": "guide",
+        "ref": "latlong.net, for the Girgaum Chowpatty coordinates",
+        "url": "https://www.latlong.net/place/girgaum-chowpatty-mumbai-india-708.html"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "old-delhi-magicians-ghetto",
     "name": "The magicians' ghetto, Old Delhi",
     "progressLabel": "Old Delhi",
@@ -85,7 +135,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The magicians' slum where Saleem later lives is sited by the Jama Masjid in Old Delhi; the shanty colony is invented but its setting under the great mosque is real, and the point lies far from the Bombay anchor, so it is flagged as an excursion.",
     "reference": "Book 3, 'The Shadow of the Mosque'",
-    "order": 4,
+    "order": 6,
     "note": "After the wars, Saleem ends up in a colony of conjurers and performers huddled in the shadow of Delhi's great mosque, a community swept up in the emergency of the mid-1970s. The ghetto stands for the poor, precarious India the newspapers overlook. Its real anchor is the ground below the Jama Masjid in Old Delhi.",
     "sources": [
       {
@@ -111,7 +161,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The Sundarbans are named in the novel and are a real mangrove delta on the Bay of Bengal, far east of the Bombay anchor; the point is flagged as an excursion into the 1971 war chapters.",
     "reference": "Book 3, 'In the Sundarbans'",
-    "order": 5,
+    "order": 7,
     "note": "During the 1971 war that births Bangladesh, Saleem is lost in the vast tidal mangrove forest of the Sundarbans, a hallucinatory stretch where the soldiers unravel and memory dissolves. The jungle is where the novel's history turns most nightmarish. It is a real delta, the largest mangrove forest on earth, straddling the Bengal coast.",
     "sources": [
       {
