@@ -50,6 +50,29 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "st-louis-river-city",
+    "name": "St Louis, the river city",
+    "reference": "Ch. 12",
+    "character": "huck",
+    "coords": [-90.19, 38.6254],
+    "placeCertainty": "explicit",
+    "note": "The raft drifts past St Louis in the night, the great river city lit up on the shore, and Huck and Jim keep to the middle of the river rather than land. It is the last big city of the free states on their way south, and the point where the river stops feeling like home water.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Adventures of Huckleberry Finn, Chapter 12: the raft passes St Louis"
+      },
+      {
+        "kind": "guide",
+        "ref": "St Louis, Missouri, on the Mississippi",
+        "url": "https://en.wikipedia.org/wiki/St._Louis"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 3,
+    "progressLabel": "Ch. 12"
+  },
+  {
     "id": "cairo-illinois-confluence",
     "name": "Cairo, the mouth of the Ohio",
     "progressLabel": "Ch. 15",
@@ -58,7 +81,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Cairo, Illinois sits at the real confluence of the Ohio and the Mississippi. The novel names it directly as the turn Jim needs to reach the free states up the Ohio.",
     "reference": "Ch. 15",
-    "order": 3,
+    "order": 4,
     "note": "Cairo is the whole plan: reach the Ohio and steam up it toward freedom. In the fog Huck and Jim drift past the town without seeing it, carried on down into slave country instead. Missing this point is the raft's quiet tragedy.",
     "sources": [
       {
@@ -84,7 +107,7 @@
     "outsideSetting": true,
     "certaintyNote": "Far below the missed confluence, well outside the home setting, where a steamboat splits the raft and Huck comes ashore among the feuding Grangerfords. Twain drew the feud from real border-river vendettas such as the Darnell-Watson quarrel; sited on the lower Mississippi near Helena, Arkansas as a representative reach of that country.",
     "reference": "Ch. 17-18",
-    "order": 4,
+    "order": 5,
     "note": "Separated from Jim, Huck is taken in by the genteel Grangerfords, whose long feud with the Shepherdsons ends in a riverbank bloodbath. It is his first close look at how respectable people kill. He slips back to the raft and Jim, shaken.",
     "sources": [
       {
@@ -110,7 +133,7 @@
     "outsideSetting": true,
     "certaintyNote": "The Phelps plantation is placed by the text far down in the deep-south river country, a small cotton farm near the fictional \"Pikesville.\" Sited on the lower Mississippi in southern Arkansas, near the vanished river town of Napoleon, as the kind of place the text describes; well outside the home setting.",
     "reference": "Ch. 32-42",
-    "order": 5,
+    "order": 6,
     "note": "Jim is sold and held at the Phelps farm, where Huck is mistaken for their nephew Tom Sawyer, who then arrives and spins the freeing of Jim into an absurd game. The moral weight of the raft dissolves into farce this far south. It is the journey's furthest and lowest point.",
     "sources": [
       {

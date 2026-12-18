@@ -1,5 +1,31 @@
 [
   {
+    "id": "meung-sur-loire-opening",
+    "name": "Meung-sur-Loire: the opening brawl",
+    "progressLabel": "Chapter 1",
+    "character": "dartagnan",
+    "coords": [1.6968, 47.8269],
+    "placeCertainty": "explicit",
+    "outsideSetting": true,
+    "certaintyNote": "Dumas names Meung-sur-Loire, the small Loire town where d'Artagnan stops at an inn on his way to Paris; pinned on the town centre, deliberately outside the Paris bbox as the book's opening frame.",
+    "reference": "Chapter 1",
+    "order": 0,
+    "note": "The novel opens on the road at Meung, where the young d'Artagnan, riding to Paris with his father's letter and his Gascon pride, is mocked, beaten and robbed of it by a stranger in the inn yard. The stranger is the Comte de Rochefort, and the letter's loss sets the whole adventure going: d'Artagnan reaches Paris with nothing but his sword, his horse and a grudge to settle.",
+    "sources": [
+      {
+        "kind": "heritage",
+        "ref": "King's Musketeers",
+        "url": "https://en.wikipedia.org/wiki/Musketeers_of_the_Guard"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Meung-sur-Loire, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Meung-sur-Loire"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "the-musketeers-paris",
     "name": "The Musketeers' Paris",
     "progressLabel": "The Gascon arrives",

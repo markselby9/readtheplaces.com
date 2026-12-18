@@ -123,5 +123,25 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "sugar-street",
+    "name": "Sugar Street (al-Sukkariya)",
+    "progressLabel": "The third generation",
+    "character": "kamal",
+    "coords": [31.261, 30.0465],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Sugar Street, al-Sukkariya, is the real lane in al-Gamaliya that gives the trilogy's third volume its name and holds the family's later home; Nominatim carries no entry for it, so it is sited in the quarter beside al-Azhar, among the other family waypoints.",
+    "reference": "Sugar Street, volume 3",
+    "note": "By the third volume the family has moved to Sugar Street, and Kamal, the searching youngest son, lives out his doubts and disappointed loves there while Egypt moves toward revolution. Mahfouz names the whole final book for this one lane, making a small street in the old city stand for a generation's passage from tradition into a modernity it cannot quite enter.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Cairo Trilogy, Wikipedia, on Sugar Street",
+        "url": "https://en.wikipedia.org/wiki/Cairo_Trilogy"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 6
   }
 ]

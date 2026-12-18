@@ -12,11 +12,12 @@
     "note": "A cruise-route novel that follows its characters from Toronto through Rome, Civitavecchia, Mount Etna and Amalfi to Los Angeles.",
     "bbox": [-79.639, 43.58, -79.113, 43.855]
   },
+  "published": 2025,
   "rights": {
-    "originalWork": "TODO: confirm. In copyright. S.A. Thorne, ?. Mapped as a cited work: no text stored, no passages reproduced.",
+    "originalWork": "In copyright. S.A. Thorne, 2025. Mapped as a cited work: no text stored, no passages reproduced.",
     "translation": null,
     "textSource": "None stored. A cited book reproduces no text.",
-    "textSourceUrl": "TODO: a link to the publisher or an authoritative edition, for reference only.",
+    "textSourceUrl": "https://sathorneauthor.ca/",
     "territoryNotes": "Locations and original commentary only. No reproduction of the copyrighted text, in any territory.",
     "attribution": "Cruising, S.A. Thorne. Locations mapped by Read the Places; not affiliated with or endorsed by the author or publisher."
   },

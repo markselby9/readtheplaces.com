@@ -124,5 +124,30 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "port-of-tunis-departure",
+    "name": "The port of Tunis, the departure for Argentina",
+    "progressLabel": "The departure",
+    "character": "alexandre",
+    "coords": [10.3042, 36.8159],
+    "outsideSetting": true,
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel ends with Alexandre sailing for Argentina from Tunis; the city's harbour is at La Goulette, which this marks as the port of his departure.",
+    "reference": "The closing chapters",
+    "order": 6,
+    "note": "At the end of the novel Alexandre leaves Tunis for Argentina, sailing out of the city's port with a friend, looking for a last chance at a new life after the war, the labour camp and the failure of every identity colonial Tunis offered him. The departure is the book's final image of exile: a young man who belongs nowhere, leaving the only city he has ever known.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "La Goulette",
+        "url": "https://en.wikipedia.org/wiki/La_Goulette"
+      },
+      {
+        "kind": "external",
+        "ref": "The Pillar of Salt, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
   }
 ]

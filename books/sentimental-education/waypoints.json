@@ -75,6 +75,26 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "faubourg-saint-antoine-june-days",
+    "name": "Faubourg Saint-Antoine, the June Days",
+    "progressLabel": "The June Days",
+    "character": "frederic",
+    "coords": [2.3785, 48.8507],
+    "placeCertainty": "explicit",
+    "certaintyNote": "The working-class Faubourg Saint-Antoine, where the June 1848 barricades rose, is named in the novel's account of the insurrection; sited on the real faubourg.",
+    "reference": "Part 3",
+    "note": "In June 1848 the workers of the Faubourg Saint-Antoine raise barricades and the new republic answers with cannon, and Frederic's loyal friend Dussardier is shot dead on them by Senecal, the one-time idealist turned policeman. Flaubert stages the revolution's betrayal of itself in this eastern faubourg, where the poor who made February are massacred in June. Frederic watches, horrified and useless, and the scene fixes the novel's cold verdict on political hope.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Sentimental Education, Wikipedia, on the June Days",
+        "url": "https://en.wikipedia.org/wiki/Sentimental_Education"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4
+  },
+  {
     "id": "nogent-sur-seine",
     "name": "Nogent-sur-Seine, Frédéric's home town",
     "progressLabel": "Part 1",
@@ -84,7 +104,7 @@
     "outsideSetting": true,
     "certaintyNote": "Nogent-sur-Seine is Frédéric's provincial home town, named in the novel and lying about 100 km south-east of Paris; it falls well outside the Paris setting box, so it is marked as an excursion.",
     "reference": "Part 1",
-    "order": 4,
+    "order": 5,
     "note": "Nogent-sur-Seine is the quiet home town where Frédéric's mother waits and where he retreats whenever Paris exhausts or defeats him. It represents the settled provincial life, a suitable marriage and a modest career, that he keeps half-choosing and half-refusing. His shuttling between Nogent and Paris measures the slow leak of his youth.",
     "sources": [
       {
@@ -110,7 +130,7 @@
     "outsideSetting": true,
     "certaintyNote": "Frédéric escapes the bloody June Days of 1848 by going to Fontainebleau with Rosanette; the town and its forest and château are named. It lies about 60 km south-east of Paris, outside the setting box, so it is marked as an excursion.",
     "reference": "Part 3",
-    "order": 5,
+    "order": 6,
     "note": "While Paris drowns the June insurrection in blood, Frédéric slips away to the forest and château of Fontainebleau with his mistress, wandering the woods and galleries as if history were happening elsewhere. Flaubert sets his private idyll against the massacre in the capital, and the contrast is one of the novel's cruellest strokes. The excursion shows how completely Frédéric's feelings float free of the events around him.",
     "sources": [
       {

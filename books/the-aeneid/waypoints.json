@@ -52,6 +52,27 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "drepanum-trapani",
+    "name": "Drepanum (Trapani), the games",
+    "progressLabel": "The games at Drepanum",
+    "character": "aeneas",
+    "coords": [12.513, 38.017],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Drepanum, where Anchises died and is buried and where the funeral games are held, is named in the poem; sited on modern Trapani in western Sicily, outside the Latium setting.",
+    "reference": "Book 5",
+    "outsideSetting": true,
+    "note": "Returning to Sicily, Aeneas honours his dead father Anchises with funeral games at Drepanum, boat races and boxing and a foot race on the shore. It is here too that Juno drives the weary Trojan women to burn the ships, and those who will go no further stay to found a new city. Virgil makes the Sicilian harbour a pause between the wandering and the war, the last place the Trojans look back.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Aeneid, Wikipedia, on Book 5 and Drepanum",
+        "url": "https://en.wikipedia.org/wiki/Aeneid"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 3
+  },
+  {
     "id": "cumae-sibyls-cave",
     "name": "Cumae and the Sibyl's cave",
     "progressLabel": "Book 6",
@@ -60,7 +81,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Cumae is a real Greek colony on the coast north of Naples, and the poem names it as the Sibyl's seat; the rock-cut gallery at the site is shown as her cave. This is a genuine, visitable archaeological place, not a legendary siting.",
     "reference": "Book 6",
-    "order": 3,
+    "order": 4,
     "note": "At Cumae, Aeneas seeks out the Sibyl, who leads him down into the underworld to meet the shade of his father and see the parade of unborn Romans who will spring from his line. It is the hinge of the whole poem, where the past he is fleeing turns into the future he is founding. The site above the bay is real and still walked.",
     "sources": [
       {
@@ -85,7 +106,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The poem has the Trojans land at the mouth of the Tiber and settle in Latium, where the city of Lavinium is founded and named for Lavinia. Lavinium is a real archaeological site at Pratica di Mare, traditionally identified with the legend; the pin marks it as the inferred landing-ground, not a named coordinate in the text.",
     "reference": "Books 7-12",
-    "order": 4,
+    "order": 5,
     "note": "Reaching Latium at last, Aeneas is promised Lavinia, the local king's daughter, and the promise ignites the war that fills the poem's second half. Turnus, her other suitor, leads the Latin and Rutulian resistance, and the fighting decides who will father the Roman people. Lavinium, the town Aeneas founds and names for her, survives as a site south of Rome.",
     "sources": [
       {
@@ -110,7 +131,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "In Book 8 Aeneas is shown the site of the future Rome by Evander, whose settlement stands on the Palatine; the hill is a real, named place at the centre of Rome. The vision is legendary but the ground is exact.",
     "reference": "Book 8",
-    "order": 5,
+    "order": 6,
     "note": "Evander walks Aeneas over the low hills where cattle graze and points out the places that will one day be the Forum and the Capitol, and the poem lets the reader see empire in a field. The Palatine, where Evander's poor town stands, is the hill Rome's own founding legend puts Romulus on. It is the poem's true destination, the ground the whole voyage was for.",
     "sources": [
       {

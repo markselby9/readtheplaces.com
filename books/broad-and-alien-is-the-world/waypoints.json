@@ -45,6 +45,25 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "hacienda-don-alvaro",
+    "name": "The hacienda, Don Álvaro's land",
+    "reference": "Part 1",
+    "character": "don-alvaro",
+    "coords": [-78.02, -8.02],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The hacienda is never sited in the novel. The pin sits beside the communal land it disputes, in the hills the book's Rumi occupies.",
+    "note": "Don Álvaro's hacienda is the power the community of Rumi is up against: the landowner whose fences creep onto the communal land, and whose claim the novel's whole tragedy turns on. The hacienda is never described in detail, because it does not need to be: it is the rich man's house on the hill, and Rumi's fate is decided in its courtyard.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Broad and Alien Is the World, Part 1: the land dispute with the hacienda"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 3,
+    "progressLabel": "Part 1"
+  },
+  {
     "id": "the-mines-coast",
     "name": "The mines and the coast",
     "progressLabel": "Part 2",
@@ -53,7 +72,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Driven from their land, the villagers scatter to the mines and coastal plantations of Peru; these are drawn from the real workplaces of the dispossessed, sited toward the coast beyond the community's setting.",
     "reference": "Part 2",
-    "order": 3,
+    "order": 4,
     "outsideSetting": true,
     "note": "Dispossessed and scattered, the people of Rumi are driven into the mines and onto the coca and cotton plantations, where they are worked, cheated and destroyed as cheap labour. Following them into these hells of exploitation, Alegría shows the broad and alien world that swallows the Indian once torn from communal land.",
     "sources": [
@@ -74,7 +93,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Some of the dispossessed are drawn east into the montaña, the rubber-tapping jungle of the Amazon foothills; the region is real, and the exact camps are the novel's own, far from the sierra.",
     "reference": "Part 2",
-    "order": 4,
+    "order": 5,
     "outsideSetting": true,
     "note": "In the fever-ridden rubber camps of the eastern jungle, more of the community's men are consumed by disease and brutal labour, the montaña as merciless as the mines. Benito Castro, Rosendo's adopted son, wanders these far worlds and returns hardened, carrying a new understanding of the forces arrayed against his people.",
     "sources": [
@@ -95,7 +114,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The community makes its last stand back on its highland ground under Benito Castro; sited at Rumi in the same real sierra where the story began.",
     "reference": "Part 3",
-    "order": 5,
+    "order": 6,
     "note": "Returning to lead the remnant of his people, Benito Castro brings them to a final armed resistance against the soldiers sent to crush them, and is killed with the community. Alegría ends on the massacre and the open question of where the landless Indian can find justice in a world so broad and so alien to him.",
     "sources": [
       {

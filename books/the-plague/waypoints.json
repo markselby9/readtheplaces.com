@@ -70,6 +70,32 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "oran-beach-swim",
+    "name": "The beach, Rieux and Tarrou's swim",
+    "progressLabel": "The swim",
+    "character": "tarrou",
+    "coords": [-0.8969, 35.7051],
+    "outsideSetting": true,
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel gives the swimming beach no name; Les Andalouses, a real beach west of Oran, is sited here as a representative stretch of the coast the two men would have reached.",
+    "reference": "Part 4, the swim",
+    "order": 3.5,
+    "note": "Late in the epidemic, Rieux and Tarrou slip out of the closed town to swim together in the sea, the one unguarded hour of the whole novel. Tarrou, who has spent his life fighting one plague or another, tells Rieux his story on the beach, and for a few minutes the two men are simply alive in the water, before the town and its dying call them back.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Oran",
+        "url": "https://en.wikipedia.org/wiki/Oran"
+      },
+      {
+        "kind": "external",
+        "ref": "The Plague (novel)",
+        "url": "https://en.wikipedia.org/wiki/The_Plague_(novel)"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "the-cathedral",
     "name": "The cathedral (Paneloux's sermons)",
     "progressLabel": "Part 2",

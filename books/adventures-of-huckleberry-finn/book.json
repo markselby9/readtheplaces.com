@@ -10,7 +10,7 @@
   "setting": {
     "city": "Hannibal",
     "country": "US",
-    "note": "A boy and a runaway man ride a raft down the 1840s Mississippi, starting from a sleepy Missouri river town and drifting far south past the confluence they mean to reach and can't.",
+    "note": "A boy and a runaway man ride a raft down the 1840s Mississippi, starting from a sleepy Missouri river town and drifting far south past the confluence they mean to reach and can't. The river is the novel's road and its clock: St Petersburg behind them, St Louis passed in the night, Cairo missed in the fog, and the Phelps farm in Arkansas where the journey finally runs aground.",
     "bbox": [-91.42, 36.94, -89.12, 39.76],
     "wikivoyage": "Hannibal"
   },
@@ -27,8 +27,17 @@
     "note": "The muddy gold of the Mississippi at low water. Legible on paper and clears WCAG AA."
   },
   "characters": {
-    "huck": { "name": "Huck Finn", "color": "#8A3B1E" },
-    "jim": { "name": "Jim", "color": "#2E5064" },
-    "tom": { "name": "Tom Sawyer", "color": "#2E6B4A" }
+    "huck": {
+      "name": "Huck Finn",
+      "color": "#8A3B1E"
+    },
+    "jim": {
+      "name": "Jim",
+      "color": "#2E5064"
+    },
+    "tom": {
+      "name": "Tom Sawyer",
+      "color": "#2E6B4A"
+    }
   }
 }

@@ -95,6 +95,27 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "warsaw-ostap-execution",
+    "name": "Warsaw, Ostap's execution",
+    "progressLabel": "The execution",
+    "character": "ostap",
+    "coords": [21.0711, 52.2334],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Ostap is taken to Warsaw and publicly executed in the market square; sited on the real city, outside the Ukrainian steppe setting.",
+    "reference": "Chapter 11",
+    "outsideSetting": true,
+    "note": "Captured by the Poles, Ostap is carried to Warsaw and tortured and executed before a crowd in the public square, bearing it without a cry until at last he calls out for his father. Taras, who has slipped into the city in disguise, answers from the crowd and is nearly seized himself. Gogol makes the Polish capital the scene of the book's most terrible fatherhood, the old warrior forced to watch his son die for the cause he raised him to.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Taras Bulba, Wikipedia, on Ostap's execution in Warsaw",
+        "url": "https://en.wikipedia.org/wiki/Taras_Bulba"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 5
+  },
+  {
     "id": "dniester-taras-death",
     "name": "The Dniester (Taras's death)",
     "progressLabel": "Chapter 12",
@@ -103,7 +124,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Taras is finally cornered and burned by the Poles on the cliffs above the Dniester; the river is real and the death is sited on its western Ukrainian banks, the exact rock the tale's own.",
     "reference": "Chapter 12",
-    "order": 5,
+    "order": 6,
     "note": "After Ostap is captured and publicly executed in Warsaw, Taras wages a vengeful war until he too is taken and nailed to a tree to burn above the Dniester. Even in the flames he shouts directions to his escaping Cossacks, defiant to the last, the old warrior world going up in fire.",
     "sources": [
       {

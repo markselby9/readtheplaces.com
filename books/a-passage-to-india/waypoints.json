@@ -75,6 +75,25 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "fielding-college-chandrapore",
+    "name": "Fielding's college, Chandrapore",
+    "reference": "Chapter 7",
+    "character": "fielding",
+    "coords": [85.14, 25.615],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Forster's Chandrapore is drawn from Bankipore, and Fielding's Government College is never sited. The pin sits in the civil station quarter with the club, where the college of the novel's geography belongs.",
+    "note": "Fielding, principal of the Government College, is the one Englishman in Chandrapore who treats Aziz as an equal, and his college is the novel's bridge between the club and the city. It is from here that the friendship the novel tests is launched, and where, after the trial, it founders on the question of whether Englishman and Indian can yet be friends.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "A Passage to India, Chapter 7: Fielding, principal of the Government College"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4,
+    "progressLabel": "Chapter 7"
+  },
+  {
     "id": "marabar-barabar-caves",
     "name": "The Marabar Caves (the Barabar Caves)",
     "progressLabel": "Chapter 14",
@@ -83,7 +102,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The Marabar Caves are Forster's version of the real Barabar Caves, the ancient rock-cut caves in the hills north of Gaya, which he visited. The coordinates mark the Barabar Caves; the name and the echo are the novel's invention.",
     "reference": "Chapter 14",
-    "order": 4,
+    "order": 5,
     "note": "The heart of the book is a picnic to the caves in the Marabar hills, whose flat dark chambers give back every sound as the same dull echo. Something happens, or seems to, in one of them, and Adela emerges convinced Aziz has assaulted her; the accusation drives the trial that splits the town. Forster modelled the caves and their unnerving echo on the real Barabar Caves near Gaya.",
     "sources": [
       {
@@ -109,7 +128,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Mau is a Hindu princely state in Central India, far west of Chandrapore, so it lies outside the book's Bihar setting. It is drawn from the Central Indian states Forster served in, Dewas and Chhatarpur; the coordinates mark Dewas.",
     "reference": "Chapter 33",
-    "order": 5,
+    "order": 6,
     "note": "The last section leaves British India for Mau, a small Hindu princely state where Aziz has taken a post as a court doctor, years after the trial. Against the noise and colour of the Gokul Ashtami festival he and Fielding meet again and half-reconcile, though the land itself seems to say that friendship between them cannot yet hold. Forster built Mau from Dewas, where he worked as a maharaja's secretary.",
     "sources": [
       {

@@ -70,6 +70,29 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "coleherne-earls-court",
+    "name": "The Coleherne, Earl's Court",
+    "progressLabel": "Part 2 (1986)",
+    "character": "nick",
+    "coords": [-0.1909, 51.4885],
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names the Coleherne in Earl's Court as the pub Nick frequents; it is a real London pub, and this marks its street.",
+    "reference": "Part 2 (1986)",
+    "order": 3.5,
+    "note": "In the summer of 1986 Nick discovers the Coleherne, the Earl's Court pub where London's gay men gather, and the evenings he spends there open a second life beside the polished world of the Feddens' house. The pub is the novel's other London: crowded, coded and alive after dark, where Nick's desire stops being a secret he keeps from himself.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The Coleherne, Earl's Court, London"
+      },
+      {
+        "kind": "external",
+        "ref": "The Line of Beauty, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "holland-park",
     "name": "Holland Park",
     "progressLabel": "Part 2 (1986)",

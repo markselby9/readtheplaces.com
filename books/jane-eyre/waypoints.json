@@ -75,6 +75,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "thornfield-attic-bertha",
+    "name": "The attic at Thornfield",
+    "progressLabel": "The governess",
+    "character": "bertha",
+    "coords": [-1.63, 53.35],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Thornfield Hall, where Jane is governess, is drawn from North Lees Hall near Hathersage in the Peak District; the attic where Bertha is kept is part of that house, sited there.",
+    "reference": "The Thornfield chapters",
+    "order": 4,
+    "note": "Above Jane's schoolroom, locked in the attic, lives Bertha Mason, Rochester's first wife, the secret behind the laughter in the night, the fire in Rochester's bed and the veil torn to shreds. Brontë keeps her almost voiceless, a figure of the colonial past Rochester tried to bury, and it is Bertha who burns Thornfield down and dies in the fire, clearing the way, at terrible cost, for Jane and Rochester to meet as equals.",
+    "sources": [
+      {
+        "kind": "heritage",
+        "ref": "North Lees Hall, Hathersage",
+        "url": "https://en.wikipedia.org/wiki/North_Lees_Hall"
+      },
+      {
+        "kind": "guide",
+        "ref": "Jane Eyre, Wikipedia, on Thornfield and Bertha",
+        "url": "https://en.wikipedia.org/wiki/Jane_Eyre"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "moor-house",
     "name": "Moor House",
     "progressLabel": "The moors",
@@ -83,7 +108,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Moor House and the moorland village of Morton, where the destitute Jane is taken in by the Rivers family, are drawn from the Yorkshire moors; sited there.",
     "reference": "The Moor House chapters",
-    "order": 4,
+    "order": 5,
     "note": "Fleeing Thornfield, Jane nearly dies on the open moor before the clergyman St John Rivers and his sisters take her in, and St John presses her to a loveless missionary marriage. On the bleak moors that the Brontës loved, Jane comes into an inheritance and a family, and chooses, against St John's cold duty, to answer instead the voice that calls her back to Rochester.",
     "sources": [
       {
@@ -108,7 +133,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Ferndean Manor, the remote house where the blinded Rochester lives after the fire, is a fictional retreat drawn from the wooded country of the north; sited in the setting.",
     "reference": "The final chapters",
-    "order": 5,
+    "order": 6,
     "note": "Jane finds Rochester at last at lonely Ferndean, blinded and maimed in the fire that destroyed Thornfield and killed Bertha, and marries him now as his equal. Brontë ends by clearing away every barrier of station and pride between them, so that Jane returns not as a dependent but by her own free choice, and 'Reader, I married him' is spoken from strength.",
     "sources": [
       {

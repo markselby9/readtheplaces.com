@@ -25,6 +25,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "spouter-inn-new-bedford",
+    "name": "The Spouter-Inn, New Bedford",
+    "progressLabel": "The Spouter-Inn",
+    "character": "queequeg",
+    "coords": [-70.9245, 41.6355],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "The Spouter-Inn is fictional; Melville drew it from the waterfront inns of whaling New Bedford, and the pin sits on the historic waterfront by the Seamen's Bethel, where Ishmael hears Father Mapple's sermon the morning after.",
+    "reference": "The opening chapters",
+    "order": 2,
+    "note": "At the Spouter-Inn Ishmael finds no bed but one shared with Queequeg, the tattooed harpooneer from the South Seas, and wakes to a friendship that carries the whole novel. Queequeg's idol Yojo, his harpoon, his calm in the face of Ishmael's terror — the inn is where Melville joins the civilised narrator to the so-called savage and finds the savage the better man. It is the book's first real place, and its moral centre.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Moby-Dick, Wikipedia, on New Bedford, the Spouter-Inn and Queequeg",
+        "url": "https://en.wikipedia.org/wiki/Moby-Dick"
+      },
+      {
+        "kind": "heritage",
+        "ref": "New Bedford, Massachusetts, the historic whaling port",
+        "url": "https://en.wikipedia.org/wiki/New_Bedford,_Massachusetts"
+      }
+    ],
+    "editorialStatus": "draft"
+  },
+  {
     "id": "nantucket",
     "name": "Nantucket",
     "progressLabel": "The Pequod sails",
@@ -33,7 +58,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The Pequod sails from Nantucket, the real island that was the heart of the American whale fishery; sited there.",
     "reference": "The Nantucket chapters",
-    "order": 2,
+    "order": 3,
     "note": "On Nantucket, Ishmael and Queequeg sign aboard the Pequod under its Quaker owners, and the ship puts to sea one grey Christmas without a sight of its captain. Melville makes the little sand-island the launching point of the whole voyage, and lets the brooding Ahab appear on the quarterdeck only once they are safely out on the deep.",
     "sources": [
       {
@@ -58,7 +83,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The Pequod's voyage begins in the Atlantic off New England before rounding toward the far oceans; the coastal sea is sited within the New England setting.",
     "reference": "The voyage chapters",
-    "order": 3,
+    "order": 4,
     "note": "Once at sea, Ahab nails a gold doubloon to the mast for the man who first sights the white whale, and binds the crew to his vengeance while the mate Starbuck alone protests its madness. On the water Melville pours out his vast digressions on whales and whaling, the try-works flaring at night, the ordinary labour of the hunt shadowed by its captain's unholy purpose.",
     "sources": [
       {
@@ -78,7 +103,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The hunt carries the Pequod to the real Pacific whaling grounds off Japan, where sperm whales gathered and the American fleet followed; sited there, far outside the New England setting.",
     "reference": "The Pacific chapters",
-    "order": 4,
+    "order": 5,
     "outsideSetting": true,
     "note": "Across the Indian and Pacific oceans to the whaling grounds off Japan the Pequod sails, gamming with other ships that each bring word of the White Whale and its havoc. Melville widens the voyage to the whole globe, the little ship a world entire, driven ever onward by Ahab toward the creature he has made the mask of all the world's malice.",
     "sources": [
@@ -104,7 +129,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The three-day chase and the destruction of the Pequod are set in the equatorial Pacific; the exact spot is the novel's own, sited in the open ocean far outside the New England setting.",
     "reference": "The final chapters",
-    "order": 5,
+    "order": 6,
     "outsideSetting": true,
     "note": "At last the White Whale is raised, and over three days it staves the boats, kills Ahab in his own harpoon-line, and sinks the Pequod with all hands but one. Melville ends with the sea rolling on as it did five thousand years ago, and Ishmael alone afloat on Queequeg's coffin, left to tell the tale.",
     "sources": [

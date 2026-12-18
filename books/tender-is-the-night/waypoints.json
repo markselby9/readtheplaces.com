@@ -34,7 +34,7 @@
     "certaintyNote": "The Riviera beach beside the Cap is drawn from Juan-les-Pins, the resort the Divers' set made fashionable; pinned on the real shore of Juan-les-Pins.",
     "reference": "Book 1",
     "order": 2,
-    "note": "On the hot morning sand, Rosemary first watches the Divers and their friends and longs to belong to them. The beach is where the group's easy glamour is most seductive, and where Rosemary's infatuation with Dick begins.",
+    "note": "On the hot morning sand, Rosemary first watches the Divers and their friends and longs to belong to them. The beach is where the group's easy glamour is most seductive, and where Rosemary's infatuation with Dick begins. Fitzgerald makes the Riviera shore a stage for performance: the Divers' bodies, their games and their laughter are all on display, and the eighteen-year-old actress reads the scene as a promise of the adult life she wants.",
     "sources": [
       {
         "kind": "guide",
@@ -59,7 +59,7 @@
     "certaintyNote": "Cannes is named as the near town of restaurants, the casino and the station along the coast from the Cap; pinned on the real city.",
     "reference": "Book 1",
     "order": 3,
-    "note": "Cannes is the Divers' town for dinners, shopping and late nights, the fuller social world beyond the beach. Its terraces and lights are where the group's brittle gaiety plays out, and where cracks in Nicole's calm first show.",
+    "note": "Cannes is the Divers' town for dinners, shopping and late nights, the fuller social world beyond the beach. Its terraces and lights are where the group's brittle gaiety plays out, and where cracks in Nicole's calm first show. Fitzgerald uses the town's bright, expensive surface to measure what the Divers are spending: not only money, but Dick's talent and Nicole's fragile health, in a round of pleasure that never quite rests.",
     "sources": [
       {
         "kind": "guide",
@@ -125,5 +125,26 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "rome-dick-decline",
+    "name": "Rome, Dick's decline",
+    "progressLabel": "The Roman decline",
+    "character": "dick",
+    "coords": [12.4829, 41.8933],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Dick's drunken brawl and arrest in Rome, late in the novel after Nicole has left him, are set in the real city, outside the Riviera setting.",
+    "reference": "Book 3",
+    "outsideSetting": true,
+    "note": "Alone in Rome after the marriage has broken, Dick drinks, quarrels with a taxi driver and ends up beaten and jailed, bailed out by friends who find him humiliated and unrepentant. Fitzgerald stages the fall of the golden man in the Eternal City, where his charm buys nothing and his violence earns him a cell. Rome is the far point of Dick's decline, the doctor who once healed others now unable to help himself.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Tender Is the Night, Wikipedia, on Dick's decline in Rome",
+        "url": "https://en.wikipedia.org/wiki/Tender_Is_the_Night"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 6
   }
 ]

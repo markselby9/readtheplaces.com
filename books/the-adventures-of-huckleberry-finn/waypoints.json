@@ -70,6 +70,27 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "cairo-illinois-missed-turning",
+    "name": "Cairo, Illinois, the missed turning",
+    "progressLabel": "The missed turning",
+    "character": "jim",
+    "coords": [-89.1772, 37.0058],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Cairo, where the Ohio joins the Mississippi, is named in the novel as the turning Jim must not miss; sited on the real town, outside the book's river setting.",
+    "reference": "The river chapters",
+    "outsideSetting": true,
+    "note": "At Cairo the Ohio River joins the Mississippi, and up the Ohio lay Jim's road to the free states. In the fog the raft drifts past the town in the dark, and the missed turning decides the whole second half of the book: instead of freedom, the river carries them deeper into slave country. Twain makes one dark, foggy night at a real river junction the hinge of the novel, and of Huck's education in what freedom actually costs.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Adventures of Huckleberry Finn, Wikipedia, on Cairo and the Ohio",
+        "url": "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4
+  },
+  {
     "id": "the-shore-towns",
     "name": "The shore towns",
     "progressLabel": "The Duke and the Dauphin",
@@ -78,7 +99,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The river towns where the con men the Duke and the Dauphin work their frauds are drawn from the real settlements along the lower Mississippi; sited on the banks of the setting.",
     "reference": "The middle chapters",
-    "order": 4,
+    "order": 5,
     "note": "Two swindlers calling themselves a duke and a dauphin climb aboard and drag Huck and Jim through a string of frauds in the shabby towns along the banks, from fake revival meetings to a stolen inheritance. Through their cons Twain turns a satiric eye on the gullibility, violence and cruelty of the shore, the human world Huck keeps being forced back into.",
     "sources": [
       {
@@ -98,7 +119,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The Phelps farm in Arkansas, where Jim is held and Tom Sawyer stages his elaborate 'rescue', is drawn from the real plantation country of the lower river; sited there.",
     "reference": "The final chapters",
-    "order": 5,
+    "order": 6,
     "note": "Downriver at the Phelps farm, Jim is captured, and Tom Sawyer turns up to spin the escape into an absurd storybook adventure, though he has known all along that Jim is already legally free. Twain's contested ending drops back into boyish farce, but leaves Huck resolving to light out for the Territory ahead of the civilising that never fit him.",
     "sources": [
       {

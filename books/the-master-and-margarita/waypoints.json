@@ -126,6 +126,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "masters-basement-arbat",
+    "name": "The Master's basement, the Arbat",
+    "progressLabel": "The Master's story",
+    "character": "margarita",
+    "coords": [37.5927, 55.7498],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel places the Master's basement flat on the Arbat, a real Moscow street, without giving the house; this marks a representative point on the Arbat for it.",
+    "reference": "Chapter 13",
+    "order": 5.5,
+    "note": "The Master lived in a basement flat off the Arbat, two small rooms where he wrote his novel about Pontius Pilate and where Margarita came to him in the evenings, until the book was rejected and he burned it. The basement is the novel's image of the writer's life under the Soviet state: cramped, hidden and lit by a small window at pavement level, and the one place the Master was ever happy.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Arbat Street, Moscow",
+        "url": "https://en.wikipedia.org/wiki/Arbat_Street"
+      },
+      {
+        "kind": "external",
+        "ref": "The Master and Margarita, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "margaritas-flight-over-moscow",
     "name": "Margarita's flight over Moscow",
     "progressLabel": "Chapter 21",
@@ -146,6 +170,31 @@
         "kind": "guide",
         "ref": "Arbat, Wikipedia, for the central district the flight crosses",
         "url": "https://en.wikipedia.org/wiki/Arbat_Street"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "sparrow-hills-farewell",
+    "name": "The Sparrow Hills, the farewell",
+    "progressLabel": "The farewell",
+    "character": "margarita",
+    "coords": [37.5593, 55.7103],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names the Sparrow Hills (Vorobyovy Gory) as the height from which Woland's party leaves Moscow; this marks the real hills.",
+    "reference": "Chapter 32",
+    "order": 7,
+    "note": "On Sparrow Hills above the river, Woland and his retinue take their leave of Moscow, and the Master and Margarita are granted their rest. It is the novel's last view of the city: the whole of Moscow spread out below, the lights coming on, and the strange visitors riding away into the night as the story closes.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Sparrow Hills, Moscow",
+        "url": "https://en.wikipedia.org/wiki/Sparrow_Hills"
+      },
+      {
+        "kind": "external",
+        "ref": "The Master and Margarita, plot summary"
       }
     ],
     "editorialStatus": "reviewed"

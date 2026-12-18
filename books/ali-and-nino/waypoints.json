@@ -25,6 +25,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "black-city-oil-fields",
+    "name": "The Black City oil fields",
+    "reference": "The Baku chapters",
+    "character": "ali",
+    "coords": [49.9446, 40.3658],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel's Black City is the oil district east of old Baku. The pin sits on Nobel Avenue, the road through the oil fields where the derricks stood.",
+    "note": "The Black City, the oil district east of the old town, is where Baku's wealth is pumped out of the ground and where Ali's world is paid for. The derricks stand over the Caspian shore, the air smells of oil, and the novel's Baku, European boulevards on one side and oil fields on the other, is summed up in the short ride between them.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Ali and Nino: the oil fields of the Black City, Baku"
+      },
+      {
+        "kind": "guide",
+        "ref": "Black City, Baku",
+        "url": "https://en.wikipedia.org/wiki/Black_City_(Baku)"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 2,
+    "progressLabel": "Baku"
+  },
+  {
     "id": "maiden-tower",
     "name": "The Maiden Tower",
     "progressLabel": "Baku",
@@ -33,7 +57,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The Maiden Tower is a named landmark of the Old City in the novel; coordinates are the tower itself in south-east Icherisheher.",
     "reference": "Baku, the Old City",
-    "order": 2,
+    "order": 3,
     "note": "The stone cylinder of the Maiden Tower stands at the seaward edge of the Old City, the emblem of Ali's Baku and of the legends that cling to it. From here the fortress looks out over the Caspian, the meeting point of the two cultures the book keeps trying to reconcile.",
     "sources": [
       {
@@ -53,7 +77,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The waterfront promenade on the Caspian recurs in the novel; this marks the historic Baku Boulevard along the bay below the Old City.",
     "reference": "Baku, the waterfront",
-    "order": 3,
+    "order": 4,
     "note": "Along the Caspian shore runs the boulevard laid out in the oil-boom years, where the city walks, courts and shows itself off. It is here, between the mansions of the new rich and the open sea, that Ali's romance with the Georgian Nino plays out against a Baku poised between old and new.",
     "sources": [
       {
@@ -73,7 +97,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The mountain town of Shusha in Karabakh is named in the novel; it lies far inland, so it sits inside the wide Azerbaijan bounding box rather than the Baku frame.",
     "reference": "Karabakh, the mountain journey",
-    "order": 4,
+    "order": 5,
     "note": "The couple travel up into the Karabakh highlands to Shusha, a town of springs, orchards and cool air far above the oil plains. The mountain retreat gives them a breathing space away from Baku, and a first taste of how differently their two peoples read the same land.",
     "sources": [
       {
@@ -93,7 +117,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The novel ends at Ganja in western Azerbaijan; it lies far from Baku, so it sits inside the wide Azerbaijan bounding box rather than the Baku frame.",
     "reference": "Closing chapters, Ganja",
-    "order": 5,
+    "order": 6,
     "note": "The book closes at Ganja, the western city where the young Azerbaijani republic makes its last stand as invading forces close in. Ali's private story and the fate of a barely-born nation come together at the same wall, and the map ends where the independence does.",
     "sources": [
       {
@@ -114,7 +138,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Tbilisi is named in the novel but lies in Georgia, outside the Azerbaijan setting, so it is marked as an excursion beyond the map's frame.",
     "reference": "Georgia, the journey to Tbilisi",
-    "order": 6,
+    "order": 7,
     "note": "Ali follows Nino to her own city, Tbilisi in Georgia, a green Christian capital that feels like the mirror image of Muslim Baku. The trip across the Caucasus watershed shows how far apart the two homelands stand, even as the couple keep trying to belong to both.",
     "sources": [
       {

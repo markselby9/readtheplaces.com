@@ -25,6 +25,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "seven-seas-shore-gros-islet",
+    "name": "Seven Seas on the shore, Gros Islet",
+    "progressLabel": "Book One",
+    "character": "seven-seas",
+    "coords": [-60.9555, 14.0795],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Seven Seas is Walcott's invention, the blind seer of the fishing village; the pin sits on the shore at Gros Islet, where the fishermen work and where the old man sits among them.",
+    "reference": "Book One",
+    "order": 2,
+    "note": "On the shore at Gros Islet sits Seven Seas, the blind old fisherman who is the island's Homer — the Omeros of the title, a man who has sailed every sea and now sits mending nets, listening to the water he can no longer see. Walcott gives the epic's blind singer a St Lucian body: Seven Seas carries the poem's memory, its crossings and its losses, and his blindness is the price of seeing the island's past whole.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Omeros, Wikipedia, on Seven Seas, Achille and the fishermen",
+        "url": "https://en.wikipedia.org/wiki/Omeros"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Gros Islet, St Lucia, the fishing village on the north coast",
+        "url": "https://en.wikipedia.org/wiki/Gros_Islet"
+      }
+    ],
+    "editorialStatus": "draft"
+  },
+  {
     "id": "the-sea",
     "name": "The sea",
     "progressLabel": "The fishermen",
@@ -33,7 +58,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The waters off St Lucia where the fishermen work their canoes are the poem's central element; sited in the coastal sea of the island setting.",
     "reference": "The fishing chapters",
-    "order": 2,
+    "order": 3,
     "note": "Out on the water Achille casts his nets and reads the swells, the sea both livelihood and myth, the same wine-dark element that bore the Greeks. It is here, in a sunstruck vision on the water, that Achille will make his imagined voyage back across the Atlantic to the Africa of his ancestors.",
     "sources": [
       {
@@ -53,7 +78,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Castries, the real capital of St Lucia, is the island's town, where Helen seeks work and the colonial and modern worlds meet; sited at the city.",
     "reference": "The Castries chapters",
-    "order": 3,
+    "order": 4,
     "note": "In Castries, the island's capital, Helen looks for work as a housemaid and the world of the English settlers, the Plunketts, touches that of the fishermen. Walcott, who was born in the town, sets against the village the small colonial capital, and through Helen makes her the island's own contested beauty.",
     "sources": [
       {
@@ -78,7 +103,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The Pitons and the volcanic country around Soufrière, the island's dramatic real landmark, stand at the heart of the poem's St Lucia; sited in the south of the island.",
     "reference": "The healing chapters",
-    "order": 4,
+    "order": 5,
     "note": "Beneath the volcanic Pitons and the sulphur springs of Soufrière, the wounded fisherman Philoctete is at last healed by the herb-woman Ma Kilman, his festering sore an emblem of slavery's inherited wound. In the island's oldest landscape Walcott sets the poem's deepest theme, the healing of a history that still aches in the body.",
     "sources": [
       {
@@ -103,7 +128,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "In a sunstruck vision Achille journeys back across the Atlantic to the West African homeland of his enslaved ancestors; the ancestral Africa is sited on the West African coast, far outside the St Lucia setting.",
     "reference": "The Africa chapters",
-    "order": 5,
+    "order": 6,
     "outsideSetting": true,
     "note": "In his fever-vision Achille crosses the ocean to the African village of his forefather Afolabe, and witnesses the slave-raid that carried his people into bondage. Walcott sends his fisherman back down the Middle Passage to recover the name and the origin that slavery erased, binding the little island to the vast history that made it.",
     "sources": [

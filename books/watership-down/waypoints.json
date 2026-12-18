@@ -12,7 +12,10 @@
     "progressLabel": "Ch. 1",
     "reference": "Chapter 1",
     "sources": [
-      { "kind": "author", "ref": "Watership Down, Chapter 1" },
+      {
+        "kind": "author",
+        "ref": "Watership Down, Chapter 1"
+      },
       {
         "kind": "guide",
         "ref": "Reading Maps, Watership Down journey",
@@ -27,13 +30,16 @@
     "editorialStatus": "reviewed",
     "id": "river-enborne-crossing",
     "name": "The River Enborne",
-    "note": "The crossing is the first real test of Hazel's leadership, with Fiver and the wounded Pipkin carried across on a raft of sticks. Past the river, the country the rest of the book happens in begins.",
+    "note": "The crossing is the first real test of Hazel's leadership, with Fiver and the wounded Pipkin carried across on a raft of sticks while the others swim. The river is wide, fast and strange to rabbits who have never left their warren, and getting everyone over it — without losing Pipkin, without panic — is what turns Hazel from Fiver's brother into the rabbits' chief. Past the river, the country the rest of the book happens in begins.",
     "order": 2,
     "placeCertainty": "inferred",
     "progressLabel": "Ch. 8",
     "reference": "Chapter 8",
     "sources": [
-      { "kind": "author", "ref": "Watership Down, Chapter 8" },
+      {
+        "kind": "author",
+        "ref": "Watership Down, Chapter 8"
+      },
       {
         "kind": "guide",
         "ref": "Reading Maps, Watership Down journey",
@@ -54,7 +60,10 @@
     "progressLabel": "Ch. 10",
     "reference": "Chapter 10",
     "sources": [
-      { "kind": "author", "ref": "Watership Down, Chapter 10" },
+      {
+        "kind": "author",
+        "ref": "Watership Down, Chapter 10"
+      },
       {
         "kind": "guide",
         "ref": "Reading Maps, Watership Down journey",
@@ -75,7 +84,10 @@
     "progressLabel": "Ch. 18",
     "reference": "Chapter 18",
     "sources": [
-      { "kind": "author", "ref": "Watership Down, Chapter 18" },
+      {
+        "kind": "author",
+        "ref": "Watership Down, Chapter 18"
+      },
       {
         "kind": "guide",
         "ref": "Watership Down Online, Locations",
@@ -96,7 +108,10 @@
     "progressLabel": "Ch. 24",
     "reference": "Chapter 24",
     "sources": [
-      { "kind": "author", "ref": "Watership Down, Chapter 24" },
+      {
+        "kind": "author",
+        "ref": "Watership Down, Chapter 24"
+      },
       {
         "kind": "guide",
         "ref": "Reading Maps, Watership Down journey",
@@ -117,7 +132,10 @@
     "progressLabel": "Ch. 34",
     "reference": "Chapter 34",
     "sources": [
-      { "kind": "author", "ref": "Watership Down, Chapter 34" },
+      {
+        "kind": "author",
+        "ref": "Watership Down, Chapter 34"
+      },
       {
         "kind": "guide",
         "ref": "Reading Maps, Watership Down journey",
@@ -138,7 +156,10 @@
     "progressLabel": "Ch. 39",
     "reference": "Chapter 39",
     "sources": [
-      { "kind": "author", "ref": "Watership Down, Chapter 39" },
+      {
+        "kind": "author",
+        "ref": "Watership Down, Chapter 39"
+      },
       {
         "kind": "guide",
         "ref": "British Heritage, Journey to Watership Down",

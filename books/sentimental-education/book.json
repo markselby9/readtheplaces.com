@@ -10,7 +10,7 @@
   "setting": {
     "city": "Paris",
     "country": "FR",
-    "note": "A young provincial arrives in Paris in 1840 and spends the next decade drifting through its boulevards, salons and studios in love with a married woman, while the 1848 revolution rises and dies around him.",
+    "note": "A young provincial arrives in Paris in 1840 and spends the next decade drifting through its boulevards, salons and studios in love with a married woman, while the 1848 revolution rises and dies around him. The novel runs from that first riverboat sighting of Madame Arnoux to the two old friends' rueful reunion in 1851, taking in the February revolution, the June Days and the coup that ends the republic, while Frederic's ambitions dissolve into drift.",
     "bbox": [2.3, 48.82, 2.39, 48.9],
     "wikivoyage": "Paris"
   },
@@ -27,8 +27,17 @@
     "note": "The tarnished gold of lost illusions, a hero's youth spent and nothing quite achieved. A worn brass tone that clears WCAG AA on paper."
   },
   "characters": {
-    "frederic": { "name": "Frédéric Moreau", "color": "#2E5064" },
-    "arnoux": { "name": "Madame Arnoux", "color": "#6B3B5A" },
-    "deslauriers": { "name": "Deslauriers", "color": "#4A4A4A" }
+    "frederic": {
+      "name": "Frédéric Moreau",
+      "color": "#2E5064"
+    },
+    "arnoux": {
+      "name": "Madame Arnoux",
+      "color": "#6B3B5A"
+    },
+    "deslauriers": {
+      "name": "Deslauriers",
+      "color": "#4A4A4A"
+    }
   }
 }

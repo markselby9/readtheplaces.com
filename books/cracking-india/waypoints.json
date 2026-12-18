@@ -50,6 +50,29 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "lahore-railway-station",
+    "name": "Lahore railway station",
+    "reference": "Part 2",
+    "character": "ice-candy-man",
+    "coords": [74.3362, 31.577],
+    "placeCertainty": "explicit",
+    "note": "The railway station is where Partition arrives in Lahore: the trains come in from the east, and the platform becomes the city's first sight of what the division means. The station is the novel's hinge between the Lahore of Lenny's childhood and the Lahore of the killings, and the trains that pass through it carry the book's worst news.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Cracking India, Part 2: the refugee trains at Lahore station"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Lahore Junction railway station",
+        "url": "https://en.wikipedia.org/wiki/Lahore_Junction_railway_station"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 3,
+    "progressLabel": "Part 2"
+  },
+  {
     "id": "old-city-violence",
     "name": "The old neighbourhoods (the violence)",
     "progressLabel": "Part 2",
@@ -58,7 +81,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "As Partition nears, the mixed old neighbourhoods of Lahore erupt in communal slaughter and arson; the real districts of the city are where the killing that shatters Ayah's circle takes place.",
     "reference": "Part 2",
-    "order": 3,
+    "order": 4,
     "note": "When the killing starts, friends become murderers overnight, and the Ice-candy-man, maddened by grief after his relatives are butchered on a train from Amritsar, turns into an agent of the mob. Lahore burning, seen in fragments through Lenny's eyes, is the book's unbearable centre.",
     "sources": [
       {
@@ -83,7 +106,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The abducted Ayah is taken to Hira Mandi, the real red-light quarter of old Lahore near the Fort and Badshahi Mosque, and forced into it; the district grounds the book's account of women's fate in Partition.",
     "reference": "Part 3",
-    "order": 4,
+    "order": 5,
     "note": "Betrayed by the Ice-candy-man, who leads the mob to her, Ayah is seized, raped and taken to Hira Mandi, then married to her betrayer under a veneer of respectability. Her fate stands for the countless women abducted and traded in the chaos, the intimate cost of the map-makers' cracking of India.",
     "sources": [
       {
@@ -108,7 +131,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "Lenny's formidable Godmother, who knows everyone in the city, works from her Lahore home to find and free Ayah; the house is invented and sited in the real central city.",
     "reference": "Part 3",
-    "order": 5,
+    "order": 6,
     "note": "The fierce, all-knowing Godmother uses her web of contacts to track down Ayah and have her recovered and sent to her family in Amritsar, one small act of justice against the tide. Through her, Sidhwa offers a flicker of the decency and agency that survive even the worst of the catastrophe.",
     "sources": [
       {

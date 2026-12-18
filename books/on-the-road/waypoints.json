@@ -25,6 +25,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "chicago-crossroads",
+    "name": "Chicago",
+    "progressLabel": "Part One",
+    "character": "sal",
+    "coords": [-87.6244, 41.8756],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Kerouac names Chicago on Sal's first trip west; sited at the city itself.",
+    "reference": "Part One",
+    "order": 2,
+    "note": "On his first trip west, Sal stops in Chicago, the great Midwestern crossroads, and the city gives him his first taste of the road's rhythm: friends' apartments, all-night talk, the hitchhiking starts and stalls. Kerouac makes Chicago the hinge between the East he is leaving and the West he is chasing, the place where the journey stops being an idea and becomes a succession of rides, diners and dawns.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "On the Road, Wikipedia, on the cross-country structure and the Chicago stop",
+        "url": "https://en.wikipedia.org/wiki/On_the_Road"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Chicago, Illinois, for the city coordinates",
+        "url": "https://en.wikipedia.org/wiki/Chicago"
+      }
+    ],
+    "editorialStatus": "draft"
+  },
+  {
     "id": "denver-crossroads",
     "name": "Denver",
     "progressLabel": "Part One",
@@ -33,7 +58,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Denver is named throughout and is the friend's home town; the point marks the city centre rather than any one bar or rooming house.",
     "reference": "Part One",
-    "order": 2,
+    "order": 3,
     "note": "Denver is the great middle of the book, the place where the two friends' circles collide and the parties never quite stop. Hitching and busing out from the East, the narrator lands here first, among old crowds and new schemes, before pressing on to the coast.",
     "sources": [
       {
@@ -58,7 +83,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "San Francisco and the Bay are named directly; the point marks the city as the western end of the crossing, with specific rooms and jobs left unlocated.",
     "reference": "Part One",
-    "order": 3,
+    "order": 4,
     "note": "San Francisco is the far western wall the continent runs into, reached after a hard haul across the plains and the mountains. Broke and hungry by the water, the narrator works and wanders the Bay before the pull of the East and the road turns him around again.",
     "sources": [
       {
@@ -83,7 +108,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "New Orleans and the friend's house in Algiers across the Mississippi are named; the specific house is not locatable, so the point marks Algiers Point, the historic west-bank neighbourhood reached by ferry.",
     "reference": "Part Two",
-    "order": 4,
+    "order": 5,
     "note": "On the long winter drive south and east, the travellers stop at a friend's house in Algiers, the old neighbourhood on the far bank of the Mississippi from New Orleans, crossing back over on the ferry into the city itself. It is the Gulf-coast pause before the group swings west once more.",
     "sources": [
       {
@@ -108,7 +133,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Mexico City is named as the destination of the plunge south; the point marks the city centre, with the fever-dream lodgings left unlocated.",
     "reference": "Part Four",
-    "order": 5,
+    "order": 6,
     "note": "The final great trip runs the length of Mexico to its capital, the farthest the road ever carries the narrator. Mexico City is the end of the line, where fever, wonder and a friend's departure leave him alone at the bottom of the continent, the journey's real terminus.",
     "sources": [
       {

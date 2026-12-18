@@ -10,7 +10,7 @@
   "setting": {
     "city": "Cojímar",
     "country": "CU",
-    "note": "A small Cuban fishing village east of Havana in the late 1940s, from which an old man rows out alone into the Gulf Stream and hooks the great marlin that will test everything he has.",
+    "note": "A small Cuban fishing village east of Havana in the late 1940s, from which an old man rows out alone into the Gulf Stream and hooks the great marlin that will test everything he has. Hemingway knew Cojímar well from his years in Cuba, and the village, its terrace bar and its fishermen are drawn from life. The action is a tight three days at sea, the old man alone with the marlin and then the sharks, while the boy Manolin waits on shore for a boat that may never come back.",
     "bbox": [-82.45, 23.1, -82.28, 23.2],
     "wikivoyage": "Havana"
   },
@@ -27,7 +27,13 @@
     "note": "The deep blue of the Gulf Stream the old man rows into. A cited book's colour is not a quotation; this clears WCAG AA on paper."
   },
   "characters": {
-    "santiago": { "name": "Santiago", "color": "#8A3B1E" },
-    "manolin": { "name": "Manolin", "color": "#2E6B4A" }
+    "santiago": {
+      "name": "Santiago",
+      "color": "#8A3B1E"
+    },
+    "manolin": {
+      "name": "Manolin",
+      "color": "#2E6B4A"
+    }
   }
 }

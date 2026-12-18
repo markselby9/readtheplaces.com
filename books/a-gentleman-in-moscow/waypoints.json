@@ -47,6 +47,25 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "shalyapin-bar-metropol",
+    "name": "The Shalyapin Bar, the Metropol",
+    "reference": "Book Three (1930)",
+    "character": "rostov",
+    "coords": [37.62158, 55.75833],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The bar is inside the Metropol, so the pin shares the hotel's ground. Towles never gives a room number for it; the hotel itself is the address.",
+    "note": "The Shalyapin Bar is where the Count holds court over a glass, trading stories with the hotel's waiters and the occasional American, and where much of the novel's talk about the world outside is done. It is the Metropol's public face turned inward: the room where a man under house arrest can still be a host.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "A Gentleman in Moscow: the Shalyapin Bar, the Metropol"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 3,
+    "progressLabel": "Book Three"
+  },
+  {
     "id": "boyarsky-restaurant",
     "name": "The Boyarsky restaurant",
     "progressLabel": "Book Three",
@@ -55,7 +74,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The count becomes headwaiter of the hotel's finest restaurant, which Towles calls the Boyarsky. The Metropol has a famous dining room in reality, but the named restaurant and its staff are the novel's, so it is placed within the hotel.",
     "reference": "Book Three (1930)",
-    "order": 3,
+    "order": 4,
     "note": "As the years pass the count takes a post as headwaiter in the hotel's most elegant restaurant, running its floor with two colleagues he calls the Triumvirate. The dining room, the wine cellar and the kitchen give his confinement a daily purpose. The restaurant as named is the book's, set inside the real Metropol.",
     "sources": [
       {
@@ -78,7 +97,7 @@
     "coords": [37.6193, 55.7586],
     "placeCertainty": "explicit",
     "reference": "Book Two",
-    "order": 4,
+    "order": 5,
     "note": "Just beyond the hotel's doors lies the open square the count can see but, for years, not cross. Theatre Square is a real plaza in central Moscow, ringed by theatres, and it stands for everything the wider city holds while he remains inside. Passers-by, weather and the changing decades reach him mostly through its windows.",
     "sources": [
       {
@@ -101,7 +120,7 @@
     "coords": [37.6187, 55.7601],
     "placeCertainty": "explicit",
     "reference": "Book Four",
-    "order": 5,
+    "order": 6,
     "note": "Across Theatre Square rises the Bolshoi, the great opera and ballet house whose lit facade the count knows well from before his arrest. Its performances and grand occasions mark the cultural life of the Soviet capital going on without him. The Bolshoi is a real theatre, a short walk from the Metropol.",
     "sources": [
       {
@@ -124,7 +143,7 @@
     "coords": [37.6205, 55.7541],
     "placeCertainty": "explicit",
     "reference": "Book One (1922)",
-    "order": 6,
+    "order": 7,
     "note": "A few minutes' walk from the hotel stand the red brick walls of the Kremlin and the vast expanse of Red Square, the seat of the new government that has just tried and confined the count. Their nearness is the point: the machinery of the state that rules his fate sits almost next door. Both are real, at the heart of Moscow.",
     "sources": [
       {

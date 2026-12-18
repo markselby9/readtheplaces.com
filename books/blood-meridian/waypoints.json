@@ -25,6 +25,29 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "san-antonio-filibusters",
+    "name": "San Antonio, Captain White's filibusters",
+    "reference": "Early chapters",
+    "character": "kid",
+    "coords": [-98.4951, 29.4246],
+    "placeCertainty": "explicit",
+    "note": "In San Antonio the Kid signs on with Captain White's filibusters, the doomed expedition into Mexico that is the novel's first war. It is the step from drifting to killing: the boy who left Tennessee signs a paper, takes a horse, and rides south into the desert that will keep him for the rest of the book.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Blood Meridian: the Kid enlists with Captain White in San Antonio"
+      },
+      {
+        "kind": "guide",
+        "ref": "San Antonio, Texas",
+        "url": "https://en.wikipedia.org/wiki/San_Antonio"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 2,
+    "progressLabel": "The filibusters"
+  },
+  {
     "id": "chihuahua-city",
     "name": "Chihuahua City",
     "progressLabel": "The scalp contract",
@@ -33,7 +56,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The city is named explicitly; the coordinates mark the historic centre around the Plaza de Armas, where the governor's palace and cathedral stand.",
     "reference": "Middle chapters",
-    "order": 2,
+    "order": 3,
     "note": "In the capital of Chihuahua the gang led by John Joel Glanton takes a contract from the state authorities, who pay a bounty for the scalps of Apache raiders. The arrangement is drawn from the historical scalp bounties of the late 1840s. What begins as a paid campaign against one enemy soon widens into indiscriminate killing, and the gang is driven out of the same city that hired it.",
     "sources": [
       {
@@ -58,7 +81,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "McCarthy names the copper mines of Santa Rita del Cobre; the coordinates mark the historical Santa Rita site in Grant County, New Mexico, later swallowed by the Chino open-pit mine.",
     "reference": "Middle chapters",
-    "order": 3,
+    "order": 4,
     "note": "Riding through the mountains of what is now southwestern New Mexico, the gang reaches the abandoned copper mining settlement of Santa Rita del Cobre. The town's real history matches the book: opened early in the nineteenth century, its Spanish and Mexican workings were cut off by Apache raids in the 1830s and its people fled south, most killed on the road. Here the gang encounters stranded California-bound emigrants.",
     "sources": [
       {
@@ -78,7 +101,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The ferry crossing at the Colorado is explicit; the coordinates mark the historic ferry landing at Yuma Crossing, where the gold-rush route forded the river below the site of Fort Yuma.",
     "reference": "Late chapters",
-    "order": 4,
+    "order": 5,
     "note": "Where the gold-rush road crossed the Colorado River at Yuma, the gang seizes control of the ferry that carried emigrants over the water and turns it to robbery and murder. This mirrors the real Glanton party's takeover of the crossing in 1850. The episode ends in a dawn attack by the Quechan people whose ferry the gang had usurped, and the killing of Glanton, a massacre the historical record also records.",
     "sources": [
       {
@@ -103,7 +126,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The closing scenes are set at Fort Griffin; the coordinates mark the Fort Griffin site in Shackelford County, Texas, and the lawless town of the same name that grew below it.",
     "reference": "Final chapter",
-    "order": 5,
+    "order": 6,
     "note": "The book closes years later at Fort Griffin on the Texas plains, a rough buffalo-hunting settlement that grew up beside a frontier army post. Here, in a saloon, the grown survivor of the gang meets Judge Holden a final time. McCarthy leaves the ending deliberately unresolved; the setting is a real place whose brief, violent heyday came in the 1870s.",
     "sources": [
       {

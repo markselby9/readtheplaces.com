@@ -50,6 +50,26 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "binetou-villa-second-household",
+    "name": "Binetou's villa, Modou's second household",
+    "progressLabel": "The second household",
+    "character": "modou",
+    "coords": [-17.455, 14.698],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Modou installs his young second wife Binetou in a newly furnished house in Dakar; the novel gives no address, so it is sited in the city near the widow's house.",
+    "reference": "The middle chapters",
+    "note": "When Modou takes Binetou as a second wife he sets her up in a villa of her own, furnished at great expense while Ramatoulaye and their twelve children are left to manage on a shrinking share. The new house is the visible proof of the betrayal, a place Ramatoulaye never enters but whose existence reorganises her whole life. Ba uses it to show polygamy not as an abstraction but as bricks, furniture and money diverted from one household to another.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "So Long a Letter, Wikipedia, on Modou's second marriage",
+        "url": "https://en.wikipedia.org/wiki/So_Long_a_Letter"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 3
+  },
+  {
     "id": "the-school",
     "name": "The school",
     "progressLabel": "The friendship",
@@ -58,7 +78,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "Ramatoulaye and Aissatou trained and taught as some of the first Western-educated Senegalese women; the schools are drawn from Dakar's teacher-training institutions and sited in the city.",
     "reference": "The friendship chapters",
-    "order": 3,
+    "order": 4,
     "note": "The friendship at the book's heart was forged in the schools where Ramatoulaye and Aissatou were among the first generation of educated Senegalese women, promised a new place in the nation. That schooling, and the independence it gave, is what lets Aissatou walk away from her own polygamous marriage where Ramatoulaye stays.",
     "sources": [
       {
@@ -78,7 +98,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Aissatou, after divorcing, rebuilds her life as an interpreter and moves to the United States; her new life abroad is set in New York, far outside the Dakar setting.",
     "reference": "The letters about Aissatou",
-    "order": 4,
+    "order": 5,
     "outsideSetting": true,
     "note": "Aissatou, refusing to accept her husband's second marriage, divorces, takes up interpreting and builds a new life abroad in the United States. Her distant independence, the friend to whom the whole letter is addressed, is the counter-example against which Ramatoulaye measures her own decision to endure, and the sign of another way of being a woman.",
     "sources": [
@@ -99,7 +119,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The letter itself, written over the days of seclusion in the Dakar house, is the book's form and its central act; sited at the widow's house in the city.",
     "reference": "The closing chapters",
-    "order": 5,
+    "order": 6,
     "note": "By the letter's end Ramatoulaye has refused a suitor's offer of yet another polygamous match and resolved to stand on her own, awaiting Aissatou's return. Bâ closes not on despair but on a guarded hope, one woman's long accounting turning into a quiet manifesto for the dignity and choices of Senegalese women.",
     "sources": [
       {

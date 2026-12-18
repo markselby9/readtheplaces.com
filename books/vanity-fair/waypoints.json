@@ -102,6 +102,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "cursitor-street-sponging-house",
+    "name": "Cursitor Street: Rawdon's arrest for debt",
+    "progressLabel": "The later chapters",
+    "character": "rawdon",
+    "coords": [-0.1107, 51.5165],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Thackeray names Cursitor Street, the Chancery Lane street of the sponging-houses where debtors were held; pinned on the real street, inside the London bbox.",
+    "reference": "The later chapters",
+    "order": 5,
+    "note": "Rawdon Crawley, who has gambled and lived on credit for years, is arrested for debt and carried off to a sponging-house in Cursitor Street, where he waits for Becky to pay his way out. She does not come, and the man who does — Lord Steyne — is the one whose attentions have been buying Becky all along. The arrest is the moment Rawdon finally sees his marriage clearly, and it breaks it.",
+    "sources": [
+      {
+        "kind": "heritage",
+        "ref": "Russell Square",
+        "url": "https://en.wikipedia.org/wiki/Russell_Square"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Cursitor Street, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cursitor_Street"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "pumpernickel",
     "name": "Pumpernickel",
     "progressLabel": "The reckoning",
@@ -110,7 +135,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The little German spa town of Pumpernickel, where the surviving characters converge at the end, is drawn from the real spa towns of the Rhineland; sited there, outside the London setting.",
     "reference": "The closing chapters",
-    "order": 5,
+    "order": 6,
     "outsideSetting": true,
     "note": "Years later, at the German spa of Pumpernickel, the ruined, wandering Becky reappears, Dobbin at last wins the widowed Amelia, and old debts and secrets are quietly squared. Thackeray ends his fair on a note of weary irony, no one wholly good or wholly punished, and his closing question of which of us is happy, which has what he wants, hanging over the whole worldly show.",
     "sources": [

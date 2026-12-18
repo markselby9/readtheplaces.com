@@ -123,5 +123,30 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "cape-town-university",
+    "name": "Cape Town, the university protests",
+    "progressLabel": "Part Three: The Children",
+    "character": "mwamba",
+    "coords": [18.4676, -33.9568],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel sends a grandchild of the families to university in Cape Town during the Rhodes Must Fall protests; this marks the University of Cape Town as that university.",
+    "reference": "Part Three: The Children",
+    "order": 5.5,
+    "note": "A grandchild of the families goes to university in Cape Town, where the Rhodes Must Fall protests are pulling down the statues of empire, and the novel's Zambian story spills for the first time beyond Zambia's borders. It is a late, brief note in the book, but a telling one: the century that began with a white man settling the Old Drift ends with his descendants' children arguing over his monuments in another country.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "University of Cape Town",
+        "url": "https://en.wikipedia.org/wiki/University_of_Cape_Town"
+      },
+      {
+        "kind": "external",
+        "ref": "The Old Drift, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
   }
 ]

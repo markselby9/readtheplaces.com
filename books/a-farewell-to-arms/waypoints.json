@@ -76,6 +76,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "tagliamento-bridge-retreat",
+    "name": "The Tagliamento bridge, the retreat",
+    "reference": "Book 3",
+    "character": "frederic",
+    "coords": [12.99, 45.77],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Hemingway names the river but not the crossing town. The army's retreat crossed the Tagliamento at Latisana, and the bridge there is the pin: the military police are working the bridge when Frederic deserts.",
+    "note": "On the retreat from Caporetto the army funnels across the Tagliamento, and at the bridge the military police are pulling officers from the column and shooting them. Frederic jumps into the river and deserts rather than wait his turn — the moment the war ends for him, mid-stream.",
+    "sources": [
+      {
+        "kind": "scholarly",
+        "ref": "The retreat across the Tagliamento, October 1917, in A Farewell to Arms, Book 3"
+      },
+      {
+        "kind": "guide",
+        "ref": "Latisana, bridge over the Tagliamento, Friuli-Venezia Giulia",
+        "url": "https://en.wikipedia.org/wiki/Latisana"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4,
+    "progressLabel": "Book 3"
+  },
+  {
     "id": "stresa-lake-maggiore",
     "name": "Stresa on Lake Maggiore",
     "progressLabel": "Book 4",
@@ -84,7 +108,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Stresa is named as the lakeside town where Frederic rejoins Catherine; pinned on the real resort on the western shore of Lake Maggiore.",
     "reference": "Book 4",
-    "order": 4,
+    "order": 5,
     "note": "A deserter now, Frederic finds Catherine at Stresa, and for a few days the lake offers a fragile refuge from the war. Warned that he is about to be arrested, he decides they must run, and the hotel by the water becomes the launching point of their escape.",
     "sources": [
       {
@@ -110,8 +134,8 @@
     "outsideSetting": true,
     "certaintyNote": "After rowing up Lake Maggiore into neutral Switzerland, the couple winters near Montreux; pinned on the real town on Lake Geneva, far west of the Italian setting and marked outside the bbox.",
     "reference": "Book 5",
-    "order": 5,
-    "note": "They row all night into Switzerland and settle above the lake near Montreux, waiting out the winter and the birth. The peace is real but borrowed: the novel's quiet Swiss idyll runs straight into the loss that ends it.",
+    "order": 6,
+    "note": "They row all night across the lake into Switzerland and settle above the water near Montreux, in a chalet above the lake where they wait out the winter. The peace is real but borrowed: the novel's quiet Swiss idyll runs straight into the loss that ends it, and the lake that carried them to safety is the last calm water in the book.",
     "sources": [
       {
         "kind": "guide",

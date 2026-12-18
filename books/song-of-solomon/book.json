@@ -10,7 +10,7 @@
   "setting": {
     "city": "Detroit",
     "country": "US",
-    "note": "A well-off Black man raised in an unnamed Michigan city modeled on Detroit leaves his father's respectable house and travels south to Pennsylvania and Virginia, unearthing a family history that ends in a legend of a flying African.",
+    "note": "A well-off Black man raised in an unnamed Michigan city modeled on Detroit leaves his father's respectable house and travels south to Pennsylvania and Virginia, unearthing a family history that ends in a legend of a flying African. Morrison opens in the Black neighbourhood where the community keeps its own names for streets the city renamed, among Macon Dead's rental houses and his sister Pilate's wine-making household. The second half follows Milkman south to Danville, Pennsylvania, and then to Shalimar, Virginia, where a children's song preserves the family legend of Solomon's flight back to Africa.",
     "bbox": [-83.12, 42.3, -83.02, 42.42]
   },
   "rights": {
@@ -26,8 +26,17 @@
     "note": "The deep violet of memory and the flying-Solomon legend. Legible on paper and clears WCAG AA."
   },
   "characters": {
-    "milkman": { "name": "Milkman Dead", "color": "#2E5064" },
-    "pilate": { "name": "Pilate Dead", "color": "#6B3B5A" },
-    "guitar": { "name": "Guitar", "color": "#8A2B1E" }
+    "milkman": {
+      "name": "Milkman Dead",
+      "color": "#2E5064"
+    },
+    "pilate": {
+      "name": "Pilate Dead",
+      "color": "#6B3B5A"
+    },
+    "guitar": {
+      "name": "Guitar",
+      "color": "#8A2B1E"
+    }
   }
 }

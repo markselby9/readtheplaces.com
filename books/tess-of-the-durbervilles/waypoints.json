@@ -75,6 +75,27 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "emminster-clare-home",
+    "name": "Emminster, the Clare home",
+    "progressLabel": "The parsonage",
+    "character": "angel",
+    "coords": [-2.7392, 50.809],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Emminster, home of Angel Clare's parents, is Hardy's fictionalised Beaminster in Dorset; sited on the real town, just outside the book's bounding box.",
+    "reference": "Phase the Fifth",
+    "outsideSetting": true,
+    "note": "At Emminster Tess seeks out Angel's parents after he has abandoned her for Brazil, hoping the old parson and his wife will take her in. The Reverend Clare is kind but uncomprehending, and his sons' smug piety shows Tess that the family whose son judged her cannot save her either. Hardy sets the scene in the respectable parsonage to measure the distance between Christian charity as preached and as practised on a ruined woman.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Tess of the d'Urbervilles, Wikipedia, on Emminster and the Clares",
+        "url": "https://en.wikipedia.org/wiki/Tess_of_the_d%27Urbervilles"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4
+  },
+  {
     "id": "flintcomb-ash",
     "name": "Flintcomb-Ash",
     "progressLabel": "The suffering",
@@ -83,7 +104,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The bleak upland farm of Flintcomb-Ash, where the abandoned Tess does brutal labour, is drawn from the chalk uplands of Dorset; sited there.",
     "reference": "Phase the Fifth",
-    "order": 4,
+    "order": 5,
     "note": "Cast off by Angel after her confession, Tess toils through winter at the starve-acre farm of Flintcomb-Ash, grubbing turnips on the frozen chalk uplands as Alec reappears to torment her. Hardy sets her lowest suffering in this harshest of his landscapes, the barren downs mirroring a world and a society that offer the ruined woman no mercy.",
     "sources": [
       {
@@ -108,7 +129,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Tess is captured at dawn at Stonehenge, the real prehistoric monument on Salisbury Plain, after killing Alec; sited there, just outside the Dorset heart of the setting.",
     "reference": "Phase the Seventh",
-    "order": 5,
+    "order": 6,
     "outsideSetting": true,
     "note": "Having murdered Alec and fled with Angel for a few stolen days, Tess is taken at last at Stonehenge, asleep on the altar-stone as the sun rises, and is hanged soon after. Hardy ends with the terrible line that the President of the Immortals had ended his sport with Tess, laying her on the ancient pagan stones as a sacrifice to a fate that never gave her a fair chance.",
     "sources": [

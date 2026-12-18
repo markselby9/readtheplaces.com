@@ -101,6 +101,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "university-of-rhode-island",
+    "name": "The University of Rhode Island, Kingston",
+    "progressLabel": "Part 3",
+    "character": "subhash",
+    "coords": [-71.5343, 41.4875],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names the University of Rhode Island as the university where Subhash teaches; this marks its Kingston campus.",
+    "reference": "Part 3",
+    "order": 4.5,
+    "note": "Subhash builds his American life as a scientist at the University of Rhode Island, a quiet campus in Kingston where he marries Gauri and raises Bela, far from the Tollygunge house and the lowland where his brother died. The university is the steady ground of the novel's second half: work, marriage and a daughter, all of it shadowed by the brother who never left Calcutta.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "University of Rhode Island",
+        "url": "https://en.wikipedia.org/wiki/University_of_Rhode_Island"
+      },
+      {
+        "kind": "external",
+        "ref": "The Lowland, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "tollygunge-return",
     "name": "Tollygunge (the return)",
     "progressLabel": "Part 4",

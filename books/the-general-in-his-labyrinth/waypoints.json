@@ -84,7 +84,7 @@
     "certaintyNote": "The voyage passes through Mompox (Mompós), the real colonial town on the Magdalena, once rich and now declining, where the general is received by old comrades such as General Montilla.",
     "reference": "Chapter 5",
     "order": 4,
-    "note": "In the faded colonial splendour of Mompox, generals and officials still honour the Liberator even as the union he built falls apart around them. The half-abandoned river town, glory turned to ruin, mirrors Bolívar's own passage from the summit of power to a lonely death.",
+    "note": "In the faded colonial splendour of Mompox, generals and officials still honour the Liberator even as the union he built falls apart around them. The half-abandoned river town, glory turned to ruin, mirrors Bolivar's own passage from the summit of power to a lonely death, and the honours paid him there are the last he will receive.",
     "sources": [
       {
         "kind": "heritage",
@@ -123,5 +123,26 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "cartagena-the-port-never-reached",
+    "name": "Cartagena, the port never reached",
+    "progressLabel": "The port never reached",
+    "character": "bolivar",
+    "coords": [-75.5442, 10.4266],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Cartagena is the port from which Bolivar meant to sail into exile; he dies at Santa Marta before he can reach it, so the city stands as the journey's unreached end, outside the river setting.",
+    "reference": "Chapter 8",
+    "outsideSetting": true,
+    "note": "Bolivar's plan was to sail from Cartagena into exile, but the sick general never gets there, dying instead at a hacienda outside Santa Marta. Garcia Marquez holds the great Caribbean port in the novel as the departure that never happens, the sea gate left unopened, and the measure of how far the Liberator's last journey fell short of its end.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The General in His Labyrinth, Wikipedia, on Bolivar's final journey",
+        "url": "https://en.wikipedia.org/wiki/The_General_in_His_Labyrinth"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 6
   }
 ]

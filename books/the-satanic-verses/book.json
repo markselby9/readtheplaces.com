@@ -10,7 +10,7 @@
   "setting": {
     "city": "London",
     "country": "GB",
-    "note": "Two Indian actors survive the mid-air explosion of a hijacked jet, fall onto an English beach transformed into angel and devil, and are pulled through Thatcher-era London and its immigrant East End as their fortunes and identities come apart.",
+    "note": "Two Indian actors survive the mid-air explosion of a hijacked jet, fall onto an English beach transformed into angel and devil, and are pulled through Thatcher-era London and its immigrant East End as their fortunes and identities come apart. The novel moves between London and Bombay across the twentieth century, with dream sequences set in seventh-century Arabia and in colonial India, so that the two men's fall is also a fall through history. Brick Lane and its cafés anchor the London half, while Gibreel's Bombay film career anchors the other, and the two cities answer each other throughout.",
     "bbox": [-0.2, 50.8, 0.4, 51.56],
     "wikivoyage": "London"
   },
@@ -27,7 +27,13 @@
     "note": "A scorched orange for the falling plane and Gibreel's halo of fire. A cited book's colour is not a quotation; this shade clears WCAG AA on paper."
   },
   "characters": {
-    "saladin": { "name": "Saladin Chamcha", "color": "#2E5064" },
-    "gibreel": { "name": "Gibreel Farishta", "color": "#2E6B4A" }
+    "saladin": {
+      "name": "Saladin Chamcha",
+      "color": "#2E5064"
+    },
+    "gibreel": {
+      "name": "Gibreel Farishta",
+      "color": "#2E6B4A"
+    }
   }
 }

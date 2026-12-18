@@ -100,6 +100,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "palazzo-roccanera-rome",
+    "name": "The Palazzo Roccanera, Rome",
+    "progressLabel": "The marriage",
+    "character": "osmond",
+    "coords": [12.4829, 41.8933],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel places Osmond's Palazzo Roccanera in Rome without fixing its site; the palace is the novel's own, so this marks a representative point in central Rome for it.",
+    "reference": "The Rome chapters",
+    "order": 4.5,
+    "note": "Osmond's house in Rome is the Palazzo Roccanera, a great gloomy palace on a hill where Isabel finds herself, after the marriage, living among her husband's collections and his silences. The house is the trap made visible: beautiful, still and airless, it is where Isabel understands that she has married a man who collects people as he collects porcelain.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Rome",
+        "url": "https://en.wikipedia.org/wiki/Rome"
+      },
+      {
+        "kind": "external",
+        "ref": "The Portrait of a Lady, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "gardencourt-again",
     "name": "Gardencourt again",
     "progressLabel": "The choice",

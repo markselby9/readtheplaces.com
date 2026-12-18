@@ -10,7 +10,7 @@
   "setting": {
     "city": "Prague",
     "country": "CZ",
-    "note": "A bank clerk is arrested one morning for a crime never named, and spends a year being drawn deeper into a court that meets in attics and back rooms across an unnamed city built from Kafka's Prague.",
+    "note": "A bank clerk is arrested one morning for a crime never named, and spends the year to his thirty-first birthday being drawn deeper into a court that meets in attics and back rooms across an unnamed city built from Kafka's Prague. The map follows K. from his lodging house through the bank, the tenement court, the lawyer's house and the painter's studio to the cathedral and the quarry on the city's edge, the whole case unfolding within a few streets of the old town.",
     "bbox": [14.375, 50.078, 14.46, 50.096],
     "wikivoyage": "Prague"
   },
@@ -27,8 +27,17 @@
     "note": "The grey of case files and waiting rooms. A cited book's colour is not a quotation; this bureaucratic slate still clears WCAG AA on paper."
   },
   "characters": {
-    "josefK": { "name": "Josef K.", "color": "#2E5064" },
-    "burstner": { "name": "Fraulein Burstner", "color": "#6B3B5A" },
-    "huld": { "name": "The lawyer Huld", "color": "#8A6A12" }
+    "josefK": {
+      "name": "Josef K.",
+      "color": "#2E5064"
+    },
+    "burstner": {
+      "name": "Fraulein Burstner",
+      "color": "#6B3B5A"
+    },
+    "huld": {
+      "name": "The lawyer Huld",
+      "color": "#8A6A12"
+    }
   }
 }

@@ -52,6 +52,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "cadet-school-hranice",
+    "name": "The cadet school at Mährisch-Weisskirchen (Hranice)",
+    "progressLabel": "The training",
+    "character": "carl-joseph",
+    "coords": [17.7347, 49.5482],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names the cadet school at Mährisch-Weisskirchen, today Hranice in the Czech Republic; this marks the real town.",
+    "reference": "The early chapters",
+    "order": 2.5,
+    "note": "Before his posting to the frontier, Carl Joseph trains at the cavalry cadet school at Mährisch-Weisskirchen, where the empire still teaches its young officers the drill, the honour and the forms of a world that is already ending. The school is the last orderly place in his life; everything after it, the garrison, the drinking, the war, is a slow falling apart.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Hranice, Czech Republic"
+      },
+      {
+        "kind": "external",
+        "ref": "The Radetzky March, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "the-frontier-garrison",
     "name": "The frontier garrison",
     "progressLabel": "The frontier",

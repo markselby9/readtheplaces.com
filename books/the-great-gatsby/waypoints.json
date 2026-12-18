@@ -50,6 +50,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "green-light-daisy-dock",
+    "name": "The green light, Daisy's dock",
+    "progressLabel": "Chapter 1",
+    "character": "gatsby",
+    "coords": [-73.7187, 40.8518],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "The novel never names the dock, but the green light is Daisy's, at the end of her dock on East Egg; this marks the Sands Point shore, the real ground of East Egg, as its site.",
+    "quoteAnchor": "a single green light",
+    "passage": "Involuntarily I glanced seaward—and distinguished nothing except a single green light, minute and far away, that might have been the end of a dock.",
+    "note": "From his lawn at West Egg, Gatsby stretches his arms toward a single green light at the end of a dock across the bay: Daisy's dock, on East Egg. It is the novel's central image, the light Gatsby watches night after night, and the whole book can be read as the distance between his shore and that small, unreachable point of green.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "The Great Gatsby, ch. 1",
+        "url": "https://www.gutenberg.org/ebooks/64317"
+      },
+      {
+        "kind": "guide",
+        "ref": "Sands Point, the model for East Egg",
+        "url": "https://en.wikipedia.org/wiki/Sands_Point,_New_York"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "valley-of-ashes-corona",
     "name": "The valley of ashes (Corona, Queens)",
     "progressLabel": "Chapter 2",

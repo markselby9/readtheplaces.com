@@ -72,6 +72,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "settlers-hospital-grahamstown",
+    "name": "Settlers Hospital, Grahamstown",
+    "reference": "Part Two",
+    "character": "lurie",
+    "coords": [26.5149, -33.3018],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Coetzee names no hospital. Lucy is treated in Grahamstown after the attack, and Settlers Hospital is the town's hospital, so the pin marks the scene's ground rather than a named building.",
+    "note": "After the attack on the smallholding, Lucy is taken to the hospital in Grahamstown, and Lurie waits while she is treated. It is the novel's coldest room: the place where the violence stops being something Lurie can argue about in lectures and becomes his daughter's body, and where his failure to protect her is laid out without words.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Disgrace, Part Two: Lucy in hospital after the attack"
+      },
+      {
+        "kind": "guide",
+        "ref": "Settlers Hospital, Makhanda (Grahamstown)",
+        "url": "https://en.wikipedia.org/wiki/Settlers_Hospital"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4,
+    "progressLabel": "Part Two"
+  },
+  {
     "id": "grahamstown-makhanda",
     "name": "Grahamstown (Makhanda)",
     "progressLabel": "Part Two",
@@ -80,7 +104,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Grahamstown is named in the novel; it was officially renamed Makhanda in 2018, after the book was written.",
     "reference": "Part Two",
-    "order": 4,
+    "order": 5,
     "note": "The nearest town to the farm is the old frontier settlement of Grahamstown, since renamed Makhanda. It is where the daughter sells her produce, where the professor reports the crime to indifferent police, and where the wider currents of post-apartheid land and power press in on the family's private trouble.",
     "sources": [
       {
@@ -100,7 +124,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The volunteer animal-welfare clinic in the novel is fictional and unaddressed but set in and around Grahamstown, so this marks a point in the town near the daughter's neighbour who runs it.",
     "reference": "Part Three",
-    "order": 5,
+    "order": 6,
     "note": "The professor takes work helping a neighbour at a shoestring animal-welfare clinic, where unwanted dogs are put down and their bodies disposed of with a strange, growing tenderness on his part. This humble labour, more than any hearing, becomes the book's slow measure of what humility and grace might mean.",
     "sources": [
       {

@@ -1,5 +1,30 @@
 [
   {
+    "id": "kolkata-arrival",
+    "name": "Kolkata, Piya's arrival",
+    "progressLabel": "Part 1",
+    "character": "piya",
+    "coords": [88.3639, 22.5726],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names Kolkata as the city Piya arrives in and departs from for the Sundarbans; this marks the real city.",
+    "reference": "Part 1",
+    "order": 0.5,
+    "note": "Piya flies into Kolkata at the start of the novel, a young American cetologist arriving to study the river dolphins of the Sundarbans, and on the train out to Canning she meets Kanai, the Delhi businessman whose family history will tangle with hers. The city is the gateway to the tide country, the last place of ordinary modern life before the rivers take over.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Kolkata",
+        "url": "https://en.wikipedia.org/wiki/Kolkata"
+      },
+      {
+        "kind": "external",
+        "ref": "The Hungry Tide, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "canning-railhead",
     "name": "Canning (the railhead)",
     "progressLabel": "Part 1",

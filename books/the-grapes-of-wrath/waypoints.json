@@ -39,6 +39,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "amarillo-route-66",
+    "name": "Amarillo, on Route 66",
+    "progressLabel": "The road west",
+    "character": "tom",
+    "coords": [-101.8371, 35.2073],
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel sends the Joads west on Route 66 through Amarillo, a real Texas Panhandle town on the highway; this marks it.",
+    "reference": "Chapters 12-16",
+    "order": 2.5,
+    "note": "The Joads follow Route 66 west across the Texas Panhandle, and Amarillo is the first real town of the crossing, where the highway, the dust and the stream of migrant families all run together. Steinbeck uses these road towns as a measure of the journey: each one a little further from Oklahoma, each one a little less sure of what California will hold.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Amarillo, Texas",
+        "url": "https://en.wikipedia.org/wiki/Amarillo,_Texas"
+      },
+      {
+        "kind": "external",
+        "ref": "The Grapes of Wrath, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "needles-colorado-river",
     "name": "The Colorado River at Needles",
     "progressLabel": "The desert",
@@ -53,6 +77,30 @@
         "kind": "guide",
         "ref": "Needles, California, the Colorado River crossing on Route 66",
         "url": "https://en.wikipedia.org/wiki/Needles,_California"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "barstow-desert-road",
+    "name": "Barstow, the desert road",
+    "progressLabel": "The desert",
+    "character": "tom",
+    "coords": [-117.0244, 34.8986],
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel sends the Joads through Barstow on the road from the desert crossing to Bakersfield; this marks the real town.",
+    "reference": "Chapter 18",
+    "order": 3.5,
+    "note": "After the desert crossing and the Colorado at Needles, the Joads come down through Barstow on the last leg into the Central Valley, the town where the desert road meets the road to Bakersfield. It is the final staging post of the migration, the place where the family is nearly spent and California is suddenly, impossibly near.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Barstow, California",
+        "url": "https://en.wikipedia.org/wiki/Barstow,_California"
+      },
+      {
+        "kind": "external",
+        "ref": "The Grapes of Wrath, plot summary"
       }
     ],
     "editorialStatus": "reviewed"

@@ -25,6 +25,25 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "roof-garden-predio",
+    "name": "The roof garden, the Prédio",
+    "reference": "The middle chapters",
+    "character": "ludo",
+    "coords": [13.232, -8.8175],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "The roof garden is on the roof of Ludo's own building, so the pin shares the Prédio's ground. The building itself is an invention sited on the Luanda of the novel.",
+    "note": "On the roof of the Prédio, Ludo grows a garden from the seeds she finds in the flat, and the roof becomes her whole world: the place where she watches the city change below, and where the novel's siege turns into a strange, stubborn cultivation.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "A General Theory of Oblivion: Ludo's garden on the roof of the Prédio"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 2,
+    "progressLabel": "The war years"
+  },
+  {
     "id": "baixa-de-luanda-old-town",
     "name": "The old town, Baixa de Luanda",
     "progressLabel": "Independence",
@@ -33,7 +52,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Central Luanda is the book's anchor; this marks the historic core around the Fortress of São Miguel, whose coordinates are documented.",
     "reference": "Throughout",
-    "order": 2,
+    "order": 3,
     "note": "Below the sealed apartment the colonial downtown empties and then fills again: departures in the last days of Portuguese rule, then a new republic, coups, shortages and the long war. The old town, crowned by the sixteenth-century fortress above the bay, is the ground the whole story turns on.",
     "sources": [
       {
@@ -58,7 +77,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The bayfront avenue, Avenida 4 de Fevereiro, is a real named road along Luanda Bay; this marks a representative point on its promenade.",
     "reference": "Throughout",
-    "order": 3,
+    "order": 4,
     "note": "The palm-lined avenue curving along the bay is where colonial Luanda showed itself off and where the post-independence city paraded its own hopes and hungers. Lives that brush against the walled-in woman's own play out along this seafront over the decades she stays hidden.",
     "sources": [
       {
@@ -78,7 +97,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Luanda Bay is a named body of water in front of the city, with documented coordinates.",
     "reference": "Throughout",
-    "order": 4,
+    "order": 5,
     "note": "The sheltered bay, held in the long arm of the Ilha, frames the city the recluse can only glimpse. Ships come and go with the changing fortunes of the war, and the water is the constant backdrop to the shifting Luanda that surrounds her hiding place.",
     "sources": [
       {
@@ -98,7 +117,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The musseques are the real sand-soil shantytowns ringing Luanda; this marks Sambizanga, a well-known one just north of the centre, whose coordinates are documented.",
     "reference": "Throughout",
-    "order": 5,
+    "order": 6,
     "note": "Beyond the concrete downtown spread the musseques, the crowded shantytowns on Luanda's red earth where much of the city's real life and its politics unfolded. Characters whose paths cross the hidden woman's, from street children to fighters, move through these districts across the years of upheaval.",
     "sources": [
       {

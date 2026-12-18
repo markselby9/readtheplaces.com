@@ -65,6 +65,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "alexandria-hotel-powell-street",
+    "name": "The Alexandria Hotel, Powell Street",
+    "progressLabel": "Gutman's base",
+    "character": "gutman",
+    "coords": [-122.4083, 37.789],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Hammett's Alexandria Hotel is modelled on the Sir Francis Drake Hotel at 450 Powell Street, now the Beacon Grand; this marks that building as the model for Gutman's hotel.",
+    "reference": "Chapters 11-12",
+    "order": 3.5,
+    "note": "Gutman runs his hunt for the falcon from a suite at the Alexandria Hotel, where Spade is drugged on his first visit and where the fat man's talk of kings and birds turns the chase into something older and stranger than a theft. The hotel is the conspirators' headquarters, the one fixed address in a novel of shifting rooms, and every lead in the case passes through its lobby.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Sir Francis Drake Hotel (now Beacon Grand), 450 Powell Street, San Francisco"
+      },
+      {
+        "kind": "external",
+        "ref": "The Maltese Falcon (novel)",
+        "url": "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(novel)"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "waterfront-la-paloma",
     "name": "The waterfront (the La Paloma)",
     "progressLabel": "Chapter 16",

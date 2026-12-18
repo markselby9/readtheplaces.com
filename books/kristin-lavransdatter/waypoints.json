@@ -25,6 +25,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "jorundgaard-betrothal-simon",
+    "name": "The betrothal feast at Jørundgaard",
+    "progressLabel": "The Wreath",
+    "character": "simon",
+    "coords": [9.55, 61.85],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Kristin's childhood home, Jørundgaard in the parish of Sil, is drawn from the real Gudbrandsdal valley around Sel where Undset set it; sited there.",
+    "reference": "The Wreath",
+    "order": 2,
+    "note": "When Kristin is fifteen, her father Lavrans agrees with Sir Andres of Dyfrin that his second son, Simon Darre, shall marry her and have the Formo estate. Simon comes to Jørundgaard to see his promised bride, and Lavrans feasts the Dyfrin folk. Kristin is disappointed by the plain, good-natured Simon, and will break the betrothal for Erlend, but Simon remains the steadfast figure of her life, and at last the husband of her sister Ramborg.",
+    "sources": [
+      {
+        "kind": "heritage",
+        "ref": "Sel and the Gudbrandsdalen valley",
+        "url": "https://en.wikipedia.org/wiki/Sel,_Norway"
+      },
+      {
+        "kind": "guide",
+        "ref": "Kristin Lavransdatter, Wikipedia, on Kristin and Simon Darre",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Lavransdatter"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "oslo-convent",
     "name": "The convent at Oslo",
     "progressLabel": "The Wreath",
@@ -33,7 +58,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Kristin is sent to a convent at Oslo, the real medieval town, where she meets Erlend; sited in the city.",
     "reference": "The Wreath",
-    "order": 2,
+    "order": 3,
     "note": "Sent to the convent at Oslo to be schooled and to cool after a scandal, Kristin instead meets the charming, disreputable Erlend Nikulaussøn and falls hopelessly in love. In the medieval town she breaks her betrothal in all but name, setting herself against her father and her faith in a choice she will spend her life answering for.",
     "sources": [
       {
@@ -58,7 +83,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Erlend's estate of Husaby in Trøndelag, where the married Kristin runs the household and bears her sons, is drawn from the manor lands of medieval Trøndelag; sited in that region.",
     "reference": "The Wife",
-    "order": 3,
+    "order": 4,
     "note": "As mistress of Erlend's northern estate of Husaby, Kristin bears seven sons and holds the household together while her reckless husband stumbles into treason and ruin. Undset's second volume is a great study of marriage and motherhood, the passion of the first book hardening into the daily labour, quarrels and endurance of a shared life.",
     "sources": [
       {
@@ -83,7 +108,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Kristin makes pilgrimage to the shrine of St Olav at Nidaros, the real cathedral city now called Trondheim; sited there.",
     "reference": "The pilgrimage chapters",
-    "order": 4,
+    "order": 5,
     "note": "Burdened by guilt, Kristin walks barefoot in pilgrimage to the great cathedral of Nidaros to lay her sin before the shrine of St Olav. The cathedral city, heart of medieval Norwegian faith, is where Undset gathers the trilogy's deep religious current, the lifelong struggle between Kristin's earthly passions and her longing for grace.",
     "sources": [
       {
@@ -108,7 +133,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Widowed and alone, Kristin ends her life as a lay sister at a convent in Trøndelag when the Black Death arrives in 1349; the convent is drawn from the religious houses of the region and sited there.",
     "reference": "The Cross",
-    "order": 5,
+    "order": 6,
     "note": "In old age, having lost Erlend and given her remaining wealth to a Trøndelag convent, Kristin becomes a lay sister and, when the Black Death comes in 1349, dies nursing its victims. Undset closes her vast trilogy on this act of self-forgetting love, the wilful girl of the wreath at last finding, in service and death, the peace that eluded her.",
     "sources": [
       {

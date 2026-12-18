@@ -91,6 +91,25 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "kabul-orphanage",
+    "name": "The orphanage, Kabul",
+    "reference": "Part 3",
+    "character": "laila",
+    "coords": [69.17, 34.52],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel never sites the orphanage where Laila teaches. The pin sits in central Kabul, in the district of the novel's other Kabul scenes.",
+    "note": "In the last part of the novel Laila teaches at an orphanage in Kabul, a room of children the war has left without parents, and the work is the first thing that feels like a future. The orphanage is the novel's quiet answer to everything that came before it: after the beatings and the rockets, a classroom where the next generation might learn something other than survival.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "A Thousand Splendid Suns, Part 3: Laila teaching at the orphanage"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 5,
+    "progressLabel": "Part 3"
+  },
+  {
     "id": "ghazi-stadium",
     "name": "Ghazi Stadium",
     "progressLabel": "Part 3",
@@ -99,7 +118,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Ghazi Stadium in Kabul, a real sports ground, was used by the Taliban for public punishments and executions; it is where Mariam is put to death near the end of the novel.",
     "reference": "Part 3",
-    "order": 5,
+    "order": 6,
     "note": "After Mariam kills Rasheed to save Laila's life, she is convicted and executed before a crowd in Ghazi Stadium, the football ground the Taliban turned into a place of public death. Her sacrifice buys Laila and the children a future, and the book's title finally belongs to her.",
     "sources": [
       {

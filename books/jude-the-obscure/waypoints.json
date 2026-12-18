@@ -25,6 +25,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "marygreen-cottage-arabella",
+    "name": "The cottage outside Marygreen",
+    "progressLabel": "The dream",
+    "character": "arabella",
+    "coords": [-1.43, 51.54],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Jude's boyhood village of Marygreen is drawn from Fawley in Berkshire, from which Hardy took the character's surname; the cottage he and Arabella take outside the village is sited in that country.",
+    "reference": "The opening chapters",
+    "order": 2,
+    "note": "Arabella Donn, the pig-breeder's daughter, catches Jude's eye on the road home from Alfredston and, with a false claim of pregnancy, traps the honourable scholar into marriage. The couple take a cottage outside Marygreen and keep a pig, and when the butcher fails to come, Jude's horror at killing it slowly lays bare how little they share. Within months she has left him for Australia, but the marriage will haunt him to the end.",
+    "sources": [
+      {
+        "kind": "heritage",
+        "ref": "Fawley, Berkshire",
+        "url": "https://en.wikipedia.org/wiki/Fawley,_Berkshire"
+      },
+      {
+        "kind": "guide",
+        "ref": "Jude the Obscure, Wikipedia, on Marygreen and Arabella",
+        "url": "https://en.wikipedia.org/wiki/Jude_the_Obscure"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "christminster",
     "name": "Christminster",
     "progressLabel": "The closed gate",
@@ -33,7 +58,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Christminster, the university city that rejects the working-class Jude, is Hardy's version of Oxford; sited there.",
     "reference": "The Christminster chapters",
-    "order": 2,
+    "order": 3,
     "note": "Jude reaches Christminster at last, only to find the university a closed world that will never admit a stonemason, however learned, advising him to stay in his own trade. Hardy makes the golden city of spires the emblem of a class system that dangles knowledge before the poor and bars the door, the central wound of Jude's life.",
     "sources": [
       {
@@ -58,7 +83,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Melchester, where Sue Bridehead trains as a teacher and she and Jude fall in love, is Hardy's Salisbury; sited there.",
     "reference": "The Melchester chapters",
-    "order": 3,
+    "order": 4,
     "note": "At Melchester, Jude falls in love with his clever, unconventional cousin Sue Bridehead, whose horror of marriage and the church mirrors his own defeated idealism. Hardy sets against the closed university a second impossible aspiration, a free union of two like minds, which respectable society will punish as savagely as it punished his hunger for learning.",
     "sources": [
       {
@@ -83,7 +108,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Shaston, where Sue is unhappily married to the schoolmaster Phillotson before leaving him for Jude, is Hardy's Shaftesbury in Dorset; sited there.",
     "reference": "The Shaston chapters",
-    "order": 4,
+    "order": 5,
     "note": "At hilltop Shaston, Sue endures her miserable marriage to the older schoolmaster Phillotson before fleeing to Jude, both of them tangled in weddings and divorces that satisfy no one. Hardy charts the couple's doomed attempt to live by their own lights, their unmarried union and drifting poverty drawing the scorn that will destroy them.",
     "sources": [
       {
@@ -108,7 +133,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The couple return to Christminster, where the horrific death of the children and Jude's own end take place; sited at Hardy's Oxford.",
     "reference": "The final chapters",
-    "order": 5,
+    "order": 6,
     "note": "Back in Christminster, poverty and shame drive the couple's strange child to kill the others and himself, done because we are too menny, and the catastrophe breaks Sue back to the church and Jude toward his lonely death. Hardy ends in almost unbearable bleakness, the city of Jude's dreams the scene of his ruin, an indictment of a society that had no place for either his mind or his love.",
     "sources": [
       {

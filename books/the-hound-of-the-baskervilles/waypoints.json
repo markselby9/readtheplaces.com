@@ -26,6 +26,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "paddington-station",
+    "name": "Paddington Station, the journey west",
+    "progressLabel": "The journey to Devon",
+    "character": "holmes",
+    "coords": [-0.1773, 51.5171],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel sends Holmes and Watson from Paddington station to Devon; the station is real and named, and this marks it.",
+    "reference": "Chapter 6, the journey to Devon",
+    "order": 1.5,
+    "note": "Holmes and Watson leave London from Paddington for the West Country, the railway carrying the investigation out of Baker Street and onto the moor. It is the hinge of the novel: the city case becomes a country one, and Watson, sent ahead alone, must watch Baskerville Hall and the moor without Holmes at his shoulder.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "London Paddington station",
+        "url": "https://en.wikipedia.org/wiki/London_Paddington_station"
+      },
+      {
+        "kind": "external",
+        "ref": "The Hound of the Baskervilles, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "baskerville-hall",
     "name": "Baskerville Hall",
     "progressLabel": "The moor",

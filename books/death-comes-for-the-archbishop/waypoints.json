@@ -143,5 +143,29 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "pecos-pueblo-night",
+    "name": "Pecos pueblo, the night with Jacinto",
+    "progressLabel": "Book 4: The Night at Pecos",
+    "character": "vaillant",
+    "coords": [-105.6695, 35.5383],
+    "placeCertainty": "explicit",
+    "quoteAnchor": "THE NIGHT AT PECOS",
+    "passage": "THE NIGHT AT PECOS\n\nA MONTH after the Bishop's visit to Albuquerque and Ácoma, the genial Father Gallegos was formally suspended, and Father Vaillant himself took charge of the parish.",
+    "note": "Vaillant rides out to the pueblo of Pecos with Jacinto, the young Pecos Indian who guides him through the mountains, and spends the night there on the Bishop's business. It is the novel's most sustained encounter between the French priests and the pueblo world: the old mission church, the Indian guide, and a night in a place the Spanish built and the Pecos people kept.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Death Comes for the Archbishop, Book 4: The Night at Pecos",
+        "url": "https://www.gutenberg.org/ebooks/69730"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Pecos National Historical Park, New Mexico",
+        "url": "https://www.nps.gov/peco/"
+      }
+    ],
+    "editorialStatus": "reviewed"
   }
 ]

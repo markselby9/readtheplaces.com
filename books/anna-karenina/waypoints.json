@@ -147,5 +147,30 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "the-opera-mariinsky",
+    "name": "The opera, the Mariinsky Theatre",
+    "progressLabel": "Part 2, ch. 4",
+    "character": "anna",
+    "coords": [30.2958, 59.9254],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Tolstoy calls it only the theatre and the opera. The Mariinsky on Theatre Square is the opera house of Petersburg society in the novel's time, and the pin marks it.",
+    "quoteAnchor": "taking an opera-glass out of her hand",
+    "passage": "“None whatever,” said Vronsky, laughing and showing his even rows of teeth. “Excuse me,” he added, taking an opera-glass out of her hand, and proceeding to scrutinize, over her bare shoulder, the row of boxes facing them. “I’m afraid I’m becoming ridiculous.”",
+    "note": "Vronsky sits in Princess Betsy's box at the opera, opera-glass in hand, watching Anna across the house. It is the public stage of their affair: the whole of Petersburg society is in the boxes around them, and the theatre is where the liaison stops being a secret and becomes a spectacle.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Anna Karenina, Part 2, Chapter 4 (Garnett translation)",
+        "url": "https://www.gutenberg.org/ebooks/1399"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Mariinsky Theatre, Theatre Square, St Petersburg",
+        "url": "https://en.wikipedia.org/wiki/Mariinsky_Theatre"
+      }
+    ],
+    "editorialStatus": "reviewed"
   }
 ]

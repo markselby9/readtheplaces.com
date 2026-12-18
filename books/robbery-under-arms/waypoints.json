@@ -123,5 +123,31 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "berrima-gaol",
+    "name": "Berrima Gaol",
+    "progressLabel": "Ch. 18",
+    "character": "dick",
+    "coords": [150.3362, -34.4882],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The sentence is passed at the Quarter Sessions at Nomah, a fictional town, and sends the men to the real Berrima Gaol in the Southern Highlands; the pin sits on the historic gaol, east of the book's main bushranging country.",
+    "quoteAnchor": "The prisoner Starlight is sentenced to seven years",
+    "passage": "The prisoner Starlight is sentenced to seven years' imprisonment; the prisoner Richard Marston to five years' imprisonment; both in Berrima Gaol.",
+    "note": "Caught after the cattle-stealing, Dick and Starlight are tried at the Quarter Sessions at Nomah and sentenced here: seven years for Starlight, five for Dick, both in Berrima Gaol. The sentence is the novel's first reckoning, and the gaol gives the book its frame: Dick tells the whole long story from inside a prison cell. Berrima is real, a sandstone gaol town in the Southern Highlands, and the sentence is where the romance of the ranges first meets the law.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Robbery Under Arms, Chapter 18",
+        "url": "https://www.gutenberg.org/ebooks/1198"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Berrima, New South Wales, and the Old Berrima Gaol",
+        "url": "https://en.wikipedia.org/wiki/Berrima,_New_South_Wales"
+      }
+    ],
+    "editorialStatus": "draft"
   }
 ]

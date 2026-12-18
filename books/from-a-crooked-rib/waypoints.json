@@ -50,6 +50,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "the-widows-house-beledweyne",
+    "name": "The widow's house, Beledweyne",
+    "progressLabel": "The river town",
+    "character": "the-widow",
+    "coords": [45.205, 4.745],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The widow is never named and her house is never given an address; she is Ebla's guide and confidante in the river town, and this marks Beledweyne, where Ebla takes refuge with her cousin.",
+    "reference": "The Beledweyne chapters",
+    "order": 3,
+    "note": "In Beledweyne, Ebla finds more than a cousin's roof: the widow, a woman known by no other name, becomes her guide and confidante in town life, advising her where men and custom offer only bargains. The widow's house is the one place in Ebla's flight where a woman's counsel, rather than a man's claim, shapes what she does next, and it is from her household that Ebla sets out again, with the widow's nephew, for Mogadishu.",
+    "sources": [
+      {
+        "kind": "heritage",
+        "ref": "Beledweyne, Somalia",
+        "url": "https://en.wikipedia.org/wiki/Beledweyne"
+      },
+      {
+        "kind": "guide",
+        "ref": "From a Crooked Rib, Wikipedia, on Ebla and the widow",
+        "url": "https://en.wikipedia.org/wiki/From_a_Crooked_Rib"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "mogadishu",
     "name": "Mogadishu",
     "progressLabel": "The capital",
@@ -58,7 +83,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Ebla travels on to Mogadishu, the real coastal capital, where the city's modern life and its men shape the rest of her story; sited there.",
     "reference": "The Mogadishu chapters",
-    "order": 3,
+    "order": 4,
     "note": "In Mogadishu, Ebla enters a bewildering modern city of cars, cafés and money, and is taken in by a widow whose household draws her into new entanglements. The coastal capital, cosmopolitan and cash-driven, offers Ebla possibilities the bush never could, and fresh, subtler forms of the same dependence on men.",
     "sources": [
       {
@@ -83,7 +108,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "Ebla's entanglements in the city, married at once to two men without their knowledge, unfold in the households of Mogadishu; sited in the capital.",
     "reference": "The middle chapters",
-    "order": 4,
+    "order": 5,
     "note": "In the city Ebla finds herself married both to the young Awill and to the older merchant Tiffo, quietly turning the men's own game of ownership to her advantage. Farah lets her win a hard, ambiguous agency, learning to use the only leverage a woman is granted, even as the arrangement leaves her exposed and alone.",
     "sources": [
       {
@@ -103,7 +128,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The novel closes as Somalia approaches independence in 1960, the coming freedom of the nation set against the harder question of Ebla's own; sited in Mogadishu.",
     "reference": "The ending",
-    "order": 5,
+    "order": 6,
     "note": "As the country moves toward its independence, Ebla, pregnant and self-possessed, reaches an uneasy settlement with her circumstances and her men. Farah pointedly measures the nation's dawning freedom against a woman's, and leaves Ebla asserting what small sovereignty she can in a world not yet ready to grant her more.",
     "sources": [
       {

@@ -147,5 +147,30 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "scrooges-grave-churchyard",
+    "name": "The churchyard, Scrooge's own grave",
+    "progressLabel": "Stave IV",
+    "character": "scrooge",
+    "coords": [-0.0972, 51.5138],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Dickens names no churchyard. The pin sits in St Paul's Churchyard in the City, the representative ground for a scene the book leaves unlocated.",
+    "quoteAnchor": "A churchyard. Here, then; the wretched man whose name",
+    "passage": "A churchyard. Here, then; the wretched man whose name he had now to learn, lay underneath the ground. It was a worthy place. Walled in by houses; overrun by grass and weeds, the growth of vegetation's death, not life; choked up with too much burying; fat with repleted appetite. A worthy place!",
+    "note": "The Ghost of Christmas Yet to Come leads Scrooge through an iron gate into a churchyard choked with too much burying, and points down at a single neglected stone. It is the one place in the book Scrooge begs to escape, and the sight of his own name on the stone is what finally breaks him.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "A Christmas Carol, Stave IV: The Last of the Spirits",
+        "url": "https://www.gutenberg.org/ebooks/46"
+      },
+      {
+        "kind": "heritage",
+        "ref": "St Paul's Churchyard, City of London",
+        "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral"
+      }
+    ],
+    "editorialStatus": "reviewed"
   }
 ]

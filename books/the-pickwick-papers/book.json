@@ -10,7 +10,7 @@
   "setting": {
     "city": "London",
     "country": "GB",
-    "note": "A genial gentleman and his club ramble out of Regency London by coach across southern England, tumbling through inns, elections, cricket matches and lawsuits, until misplaced chivalry lands the good Mr Pickwick in a debtors' prison.",
+    "note": "A genial gentleman and his club ramble out of Regency London by coach across southern England, tumbling through inns, elections, cricket matches and lawsuits, until misplaced chivalry lands the good Mr Pickwick in a debtors' prison. The novel ran in monthly parts in 1836-37, and its London is the coaching city just before the railways: the Golden Cross at Charing Cross, the George and Vulture in the City, the Bull at Rochester and the White Horse Cellar in Piccadilly are all real inns of the road, and the journey ends at the Fleet Prison, where Pickwick's refusal to pay damages becomes a point of honour.",
     "bbox": [-0.14, 51.5, -0.05, 51.53],
     "wikivoyage": "London"
   },
@@ -27,8 +27,17 @@
     "note": "The mellow amber of a coaching-inn taproom, brass and candlelight, the world Pickwick travels through. A cited book's colour is not a quotation; it still has to be legible, and this clears WCAG AA on paper."
   },
   "characters": {
-    "pickwick": { "name": "Mr Pickwick", "color": "#2E5064" },
-    "sam": { "name": "Sam Weller", "color": "#8A2B1E" },
-    "jingle": { "name": "Mr Jingle", "color": "#5A3B8A" }
+    "pickwick": {
+      "name": "Mr Pickwick",
+      "color": "#2E5064"
+    },
+    "sam": {
+      "name": "Sam Weller",
+      "color": "#8A2B1E"
+    },
+    "jingle": {
+      "name": "Mr Jingle",
+      "color": "#5A3B8A"
+    }
   }
 }

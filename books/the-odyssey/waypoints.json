@@ -25,6 +25,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "palace-on-ithaca",
+    "name": "The palace on Ithaca (Penelope's hall)",
+    "progressLabel": "The homecoming",
+    "character": "penelope",
+    "coords": [20.7182, 38.3645],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The poem sets Odysseus's palace on Ithaca without fixing its site; tradition places it near Vathy, the island's town, and this marks that ground as its site.",
+    "reference": "Books 1-4 and 13-24",
+    "order": 1.5,
+    "note": "The palace on Ithaca is Penelope's ground and her prison: for twenty years she holds the hall against the suitors who feast there, weaving by day and unpicking by night to put off choosing a new husband. Everything in the poem returns here, to the room where she waits and the threshold Odysseus must cross, in disguise, to take his house back.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Ithaca",
+        "url": "https://en.wikipedia.org/wiki/Ithaca"
+      },
+      {
+        "kind": "external",
+        "ref": "Odyssey, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "troy-hisarlik",
     "name": "Troy (Hisarlik), where the war ended",
     "progressLabel": "Before the voyage",
@@ -46,6 +70,56 @@
         "kind": "scholarly",
         "ref": "Troy, Wikipedia, on the debate over its historical location",
         "url": "https://en.wikipedia.org/wiki/Troy"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "pylos-nestor",
+    "name": "Pylos, Nestor's city",
+    "progressLabel": "The wanderings",
+    "character": "telemachus",
+    "coords": [21.6964, 36.9138],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The poem names Pylos, Nestor's city, as Telemachus's first landfall; this marks the real town on the Messenian coast.",
+    "reference": "Book 3",
+    "order": 2.5,
+    "note": "Telemachus sails to Pylos to ask old Nestor what became of his father, the first step of the journey that turns the boy who waited at home into a young man who acts. Nestor can tell him nothing certain, only that Odysseus never came home with the fleet, and sends him on to Sparta; the visit is the poem's reminder that the search for Odysseus begins with his son.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Pylos",
+        "url": "https://en.wikipedia.org/wiki/Pylos"
+      },
+      {
+        "kind": "external",
+        "ref": "Odyssey, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "sparta-menelaus",
+    "name": "Sparta, Menelaus's court",
+    "progressLabel": "The wanderings",
+    "character": "telemachus",
+    "coords": [22.4248, 37.0811],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The poem names Sparta, Menelaus's city, as the second stop of Telemachus's journey; this marks the real city.",
+    "reference": "Book 4",
+    "order": 2.6,
+    "note": "From Pylos Telemachus travels overland to Sparta, where Menelaus and Helen receive him in their hall and tell him, at last, something solid: Odysseus is alive, held by Calypso on her island. It is the first true news of his father in twenty years, and it sends Telemachus home with a reason to stand against the suitors.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Sparta",
+        "url": "https://en.wikipedia.org/wiki/Sparta"
+      },
+      {
+        "kind": "external",
+        "ref": "Odyssey, plot summary"
       }
     ],
     "editorialStatus": "reviewed"

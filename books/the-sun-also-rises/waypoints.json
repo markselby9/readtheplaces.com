@@ -110,7 +110,7 @@
     "certaintyNote": "The real bullring at the end of the encierro route, where the afternoon corridas of San Fermín are held; pinned on the arena on the Paseo Hemingway.",
     "reference": "Chapters 15–18",
     "order": 5,
-    "note": "In the ring the book's admiration for grace under pressure finds its clearest form in the young matador Romero. Brett's infatuation with him, watched by the wounded Jake, brings the fiesta's tensions to their breaking point before everyone scatters.",
+    "note": "In the ring the book's admiration for grace under pressure finds its clearest form in the young matador Romero, whose clean, unhurried work with the bulls Hemingway sets against the drunken posturing of the rest of the party. Brett's infatuation with him, watched by the wounded Jake, brings the fiesta's tensions to their breaking point: Montoya's trust is broken, Cohn is beaten and humiliated, and by the time the fiesta ends everyone scatters — Jake to San Sebastián, Brett to Madrid with Romero.",
     "sources": [
       {
         "kind": "guide",
@@ -121,6 +121,58 @@
         "kind": "heritage",
         "ref": "Plaza de toros de Pamplona, Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Plaza_de_toros_de_Pamplona"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "san-sebastian-after-fiesta",
+    "name": "San Sebastián, after the fiesta",
+    "progressLabel": "After the fiesta",
+    "character": "jake",
+    "coords": [-1.9839, 43.3224],
+    "placeCertainty": "explicit",
+    "outsideSetting": true,
+    "certaintyNote": "The novel names San Sebastián as where Jake goes after the fiesta; pinned on the city centre by La Concha bay, deliberately outside the Pamplona bbox as the book's closing frame.",
+    "reference": "Chapter 19",
+    "order": 6,
+    "note": "After Pamplona, Jake escapes alone to San Sebastián, swimming in the bay and walking the town, trying to recover the clean, quiet mood of the Burguete trip. It is the book's one stretch of peace after the fiesta, and it lasts only until Brett's telegram from Madrid calls him back to her.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The Sun Also Rises, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Sun_Also_Rises"
+      },
+      {
+        "kind": "heritage",
+        "ref": "San Sebastián, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Sebasti%C3%A1n"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "madrid-taxi-ending",
+    "name": "Madrid: the taxi ride at the end",
+    "progressLabel": "The ending",
+    "character": "brett",
+    "coords": [-3.7039, 40.4169],
+    "placeCertainty": "explicit",
+    "outsideSetting": true,
+    "certaintyNote": "The novel ends in a taxi in Madrid, where Brett has sent for Jake after Romero leaves her; pinned on the Puerta del Sol, the centre of the city the taxi drives through, deliberately outside the Pamplona bbox.",
+    "reference": "Chapter 19",
+    "order": 7,
+    "note": "Brett wires Jake from Madrid, where Romero has left her, and he comes at once. They ride together in a taxi through the city, Brett leaning against him, and when she says how pretty it would be to think they could have had a good time together, Jake answers that it is pretty to think so. The book closes on that ride, the two of them together and apart at once.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The Sun Also Rises, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Sun_Also_Rises"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Puerta del Sol, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Puerta_del_Sol"
       }
     ],
     "editorialStatus": "reviewed"

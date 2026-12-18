@@ -43,6 +43,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "phat-diem",
+    "name": "Phat Diem, the northern bishopric",
+    "progressLabel": "The north",
+    "character": "fowler",
+    "coords": [106.0809, 20.0896],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names Phat Diem as the northern town Fowler visits in Part Two; this marks the real town.",
+    "reference": "Part Two",
+    "order": 2.5,
+    "note": "Fowler travels up to Phat Diem, the Catholic bishopric in the north where the Caodaists and the bishop's private army hold their ground, and the journey takes him out of Saigon's cafés into the real war: a town under threat, a priest with a militia, and a killing that will follow him home. It is the novel's first step beyond the terrace of the Continental into the country that is actually fighting.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Phat Diem, Ninh Binh, Vietnam"
+      },
+      {
+        "kind": "external",
+        "ref": "The Quiet American, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "place-garnier-opera",
     "name": "The square by the opera house",
     "progressLabel": "The bombing",

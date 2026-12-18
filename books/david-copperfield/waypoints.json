@@ -75,6 +75,29 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "dover-betsey-trotwood",
+    "name": "Dover, Betsey Trotwood's cottage",
+    "reference": "The Dover chapters",
+    "character": "david",
+    "coords": [1.3134, 51.1251],
+    "placeCertainty": "explicit",
+    "note": "David runs away from the London warehouse and walks all the way to Dover, arriving ragged and half-starved at his great-aunt Betsey Trotwood's cottage. It is the novel's great rescue: Betsey takes him in, renames him Trotwood Copperfield, and sends him to school in Canterbury, the turn from the warehouse boy back to a gentleman's son.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "David Copperfield, the flight to Dover and Betsey Trotwood's cottage"
+      },
+      {
+        "kind": "guide",
+        "ref": "Dover, Kent",
+        "url": "https://en.wikipedia.org/wiki/Dover"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4,
+    "progressLabel": "The escape"
+  },
+  {
     "id": "canterbury",
     "name": "Canterbury",
     "progressLabel": "A second chance",
@@ -83,7 +106,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "David walks to Dover to his aunt Betsey Trotwood and is schooled at Canterbury, lodging with the Wickfields where Uriah Heep schemes; both are real Kent towns and sited there.",
     "reference": "The Canterbury chapters",
-    "order": 4,
+    "order": 5,
     "note": "Fleeing London, David walks to Dover and the fierce, kind aunt Betsey Trotwood, who sends him to school at Canterbury, where he boards with the Wickfields and meets the fawning, venomous clerk Uriah Heep. Dickens turns the story toward hope in the cathedral city, even as Heep's 'umble' plotting winds itself around the good Mr Wickfield.",
     "sources": [
       {
@@ -100,6 +123,25 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "wickfield-office-canterbury",
+    "name": "Wickfield's office, Canterbury",
+    "reference": "The Canterbury chapters",
+    "character": "uriah-heep",
+    "coords": [1.08, 51.28],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Dickens names the office but not its street. The pin sits in Canterbury with the novel's other Canterbury scenes, where Wickfield's law office stands in the book.",
+    "note": "In Mr Wickfield's Canterbury office, Uriah Heep humbles himself into partnership and then into mastery, copying the firm's secrets while bowing at every sentence. It is the novel's study in quiet villainy: no violence, only a clerk's patience and a ledger, and David watches the trap close around the man who took him in.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "David Copperfield, the Canterbury chapters: Heep in Wickfield's office"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 6,
+    "progressLabel": "The office"
+  },
+  {
     "id": "the-storm",
     "name": "The Yarmouth storm",
     "progressLabel": "The tragedy",
@@ -108,7 +150,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The great storm off Yarmouth, in which Ham drowns trying to save the man who ruined Em'ly, is set on the real Norfolk coast; sited there.",
     "reference": "The storm chapter",
-    "order": 5,
+    "order": 7,
     "note": "A tremendous storm breaks over Yarmouth, and Ham dies in the surf trying to rescue a shipwrecked man who proves to be Steerforth, the charming friend who seduced and abandoned Em'ly. Dickens brings the strands together on the beach where the book's happiness began, the sea giving and taking in one of his most powerful set-pieces.",
     "sources": [
       {

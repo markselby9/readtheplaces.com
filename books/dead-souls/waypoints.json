@@ -25,6 +25,25 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "governors-ball-town-n",
+    "name": "The governor's ball, the town of N.",
+    "reference": "The opening chapters",
+    "character": "chichikov",
+    "coords": [36.0, 52.0],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The town of N. is itself unlocated, and the ball is held in the governor's house there. The pin shares the town's ground, where the novel places the whole scene.",
+    "note": "At the governor's ball Chichikov charms the whole town of N., dancing with the ladies and flattering the officials, and the ball is the high point of his campaign: the moment the town decides he is a man of substance, and the moment the gossip that will undo him begins to gather.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Dead Souls: the governor's ball in the town of N."
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 2,
+    "progressLabel": "The ball"
+  },
+  {
     "id": "manilovs-estate",
     "name": "Manilov's estate",
     "progressLabel": "The dreamer",
@@ -33,7 +52,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The estate of the sentimental idler Manilov is drawn from the country seats of the provincial gentry; sited near the town of the setting.",
     "reference": "The Manilov chapters",
-    "order": 2,
+    "order": 3,
     "note": "At the estate of the sugary, do-nothing dreamer Manilov, Chichikov makes his first strange purchase of dead serfs, which his host, too vague to question, hands over as a gift. Gogol begins his gallery of landowners here, each a monstrous distillation of a single vice, Manilov the emptiness of pure sentimental idleness.",
     "sources": [
       {
@@ -53,7 +72,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The estate of the bear-like, hard-dealing Sobakevich, and those of the other landowners Chichikov visits, are drawn from provincial Russia; sited in the setting.",
     "reference": "The landowner chapters",
-    "order": 3,
+    "order": 4,
     "note": "At the solid, bear-like Sobakevich's, Chichikov meets a shrewd haggler who praises his dead serfs as if selling live ones and drives a hard bargain over men in their graves. Gogol's landowners multiply, the suspicious widow Korobochka, the reckless liar Nozdryov, each a grotesque, the whole tour a diagnosis of a stagnant, serf-owning society.",
     "sources": [
       {
@@ -73,7 +92,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The decayed estate of the ultimate miser Plyushkin is drawn from the ruined provincial gentry; sited in the setting.",
     "reference": "The Plyushkin chapters",
-    "order": 4,
+    "order": 5,
     "note": "At the rotting estate of Plyushkin, a miser so far gone he lets his wealth and his serfs decay around a hoard of rubbish, Chichikov finds his richest source of dead souls. Gogol reaches the depths of his gallery here, in a portrait of avarice curdled into ruin that is also, unexpectedly, a glimpse of a soul that was once alive and human.",
     "sources": [
       {
@@ -93,7 +112,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The endless Russian road along which Chichikov's carriage flees the town once the scheme unravels is a real and recurring feature; sited in the provinces of the setting.",
     "reference": "The closing chapters",
-    "order": 5,
+    "order": 6,
     "note": "When rumour and suspicion finally engulf his scheme, Chichikov's carriage rattles out of town along the open road, and Gogol breaks into his famous rhapsody on Russia herself as a hurtling troika, whither flyest thou, give answer. He ends the surviving book not with a verdict but with that unanswered question, the swindler's flight opening onto a vision of a whole nation racing toward an unknown destiny.",
     "sources": [
       {

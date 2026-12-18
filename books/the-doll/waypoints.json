@@ -123,5 +123,26 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "paris-wokulski-exile",
+    "name": "Paris, Wokulski's exile",
+    "progressLabel": "The Paris exile",
+    "character": "wokulski",
+    "coords": [2.3484, 48.8535],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Wokulski travels to Paris after the break with Izabela; sited on the real city, outside the Warsaw setting.",
+    "reference": "The Paris chapters",
+    "outsideSetting": true,
+    "note": "After Izabela's betrayal, Wokulski flees Warsaw for Paris, the city of exhibitions and commerce where he hopes to forget her and to find a use for his energy. Prus sets the rational, working Paris against the snobbish Warsaw salons, and the journey shows how far Wokulski has travelled from the Povisle boy who once dreamed only of trade.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The Doll (novel), Wikipedia, on Wokulski's journey to Paris",
+        "url": "https://en.wikipedia.org/wiki/The_Doll_(novel)"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 6
   }
 ]

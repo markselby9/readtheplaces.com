@@ -10,7 +10,7 @@
   "setting": {
     "city": "Antibes",
     "country": "FR",
-    "note": "On the French Riviera of the 1920s, a charming young psychiatrist and his beautiful, fragile wife hold court over a golden expatriate set, as his career and their marriage slowly unravel.",
+    "note": "On the French Riviera of the 1920s, a charming young psychiatrist and his beautiful, fragile wife hold court over a golden expatriate set, as his career and their marriage slowly unravel. Fitzgerald opens on the Cap d'Antibes and follows the Divers through Paris and the Swiss clinic where their marriage began, to Dick's drunken decline in Rome and a quiet American end. The novel is a study of charm curdling into waste, set against the bright Mediterranean the rich made their playground.",
     "bbox": [6.98, 43.52, 7.15, 43.6]
   },
   "rights": {
@@ -26,8 +26,17 @@
     "note": "The violet dusk of the title, the Riviera at the hour the parties begin. A cited book's colour is not a quotation; this clears WCAG AA on paper."
   },
   "characters": {
-    "dick": { "name": "Dick Diver", "color": "#2E5064" },
-    "nicole": { "name": "Nicole Diver", "color": "#6B3B5A" },
-    "rosemary": { "name": "Rosemary Hoyt", "color": "#8A6A12" }
+    "dick": {
+      "name": "Dick Diver",
+      "color": "#2E5064"
+    },
+    "nicole": {
+      "name": "Nicole Diver",
+      "color": "#6B3B5A"
+    },
+    "rosemary": {
+      "name": "Rosemary Hoyt",
+      "color": "#8A6A12"
+    }
   }
 }

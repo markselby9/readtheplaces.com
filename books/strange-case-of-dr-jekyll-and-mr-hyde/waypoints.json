@@ -70,6 +70,26 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "lanyon-cavendish-square",
+    "name": "Dr Lanyon's house, Cavendish Square",
+    "progressLabel": "The witness",
+    "character": "lanyon",
+    "coords": [-0.145, 51.5165],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Lanyon's house in Cavendish Square is named in the novel as the scene of the midnight transformation; sited on the real square.",
+    "reference": "Dr Lanyon's narrative",
+    "note": "At midnight in his consulting room in Cavendish Square, the respectable Dr Lanyon watches Hyde mix the powders fetched from Jekyll's cabinet, drink, and change before his eyes into Henry Jekyll. It is the novel's one witnessed transformation, and the shock of it breaks Lanyon: he wastes away and dies within weeks, carrying the secret he cannot speak. Stevenson makes the sober doctor's square the place where the impossible becomes fact, and where knowing the truth proves fatal.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Strange Case of Dr Jekyll and Mr Hyde, Wikipedia, on Dr Lanyon's narrative",
+        "url": "https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4
+  },
+  {
     "id": "the-carew-murder",
     "name": "The Carew murder",
     "progressLabel": "The killing",
@@ -78,7 +98,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "Hyde beats the elderly MP Sir Danvers Carew to death in a fog-lit lane near the river; drawn from the streets of Westminster and sited there.",
     "reference": "The Carew murder chapter",
-    "order": 4,
+    "order": 5,
     "note": "Under a full moon in a quiet lane, Hyde clubs the gentle old MP Sir Danvers Carew to death for no reason at all, a killing witnessed from a window, that turns him into a hunted man. Stevenson lets the hidden self's violence break fully into the public city here, the motiveless brutality that shows how far Jekyll's experiment has slipped his control.",
     "sources": [
       {
@@ -98,7 +118,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The final scene, the locked cabinet in Jekyll's laboratory where the transformation runs out of control, is sited at Jekyll's house in the setting.",
     "reference": "The final chapters",
-    "order": 5,
+    "order": 6,
     "note": "At last Utterson breaks down the door of the laboratory cabinet to find Hyde dead by his own hand and Jekyll's written confession, which reveals the two as one man, the potion at the end summoning Hyde unbidden. Stevenson closes on Jekyll's account of a self split in two and finally consumed by its darker half, the doctor unable, at the end, to change back.",
     "sources": [
       {

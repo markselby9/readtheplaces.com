@@ -148,5 +148,30 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "the-haunted-wood",
+    "name": "The Haunted Wood",
+    "progressLabel": "Ch. 20",
+    "character": "anne",
+    "coords": [-63.384, 46.4855],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Anne's Haunted Wood is the spruce wood over the brook by Green Gables, named by her imagination, not by any map. The pin sits on the Green Gables trails, where the spruce wood stands.",
+    "quoteAnchor": "go through the Haunted Wood, Marilla",
+    "passage": "“I can’t go through the Haunted Wood, Marilla,” cried Anne desperately.",
+    "note": "Anne renames the spruce wood over the brook the Haunted Wood, and then frightens herself so thoroughly with her own invention that she will not walk through it after dark. It is the novel's purest piece of Anne: a place made entirely out of a name, and a fear made entirely out of a story she told herself.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Anne of Green Gables, Chapter 20: A Good Imagination Gone Wrong",
+        "url": "https://standardebooks.org/ebooks/l-m-montgomery/anne-of-green-gables"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Green Gables Heritage Place trails, Cavendish, Prince Edward Island",
+        "url": "https://www.pc.gc.ca/en/lhn-nhs/pe/greengables"
+      }
+    ],
+    "editorialStatus": "reviewed"
   }
 ]

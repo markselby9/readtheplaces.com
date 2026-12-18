@@ -25,6 +25,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "sols-arms-chancery-lane",
+    "name": "The Sol's Arms, Chancery Lane",
+    "reference": "The opening chapters",
+    "character": "jarndyce",
+    "coords": [-0.1118, 51.5182],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "The Sol's Arms is Dickens's invention, but it stands off Chancery Lane in the book, and the pin sits on the lane itself, where the law's public houses gathered.",
+    "note": "The Sol's Arms is the public house off Chancery Lane where the law's hangers-on drink, and where the inquest into Nemo's death is held. It is the novel's tavern of the law: the place where Chancery's human wreckage gathers, and where the fog of the court drifts in through the door.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Bleak House: the inquest at the Sol's Arms"
+      },
+      {
+        "kind": "guide",
+        "ref": "Chancery Lane, London",
+        "url": "https://en.wikipedia.org/wiki/Chancery_Lane"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 2,
+    "progressLabel": "The public house"
+  },
+  {
     "id": "tom-all-alones",
     "name": "Tom-all-Alone's",
     "progressLabel": "The slum",
@@ -33,7 +57,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Tom-all-Alone's, the pestilent slum where the crossing-sweeper Jo lives, is drawn from the real rookeries of Victorian London; sited in the city.",
     "reference": "The Tom-all-Alone's chapters",
-    "order": 2,
+    "order": 3,
     "note": "In the collapsing slum of Tom-all-Alone's lives the illiterate crossing-sweeper Jo, from whom the smallpox spreads outward to touch even the highest in the land. Dickens uses the rookery to make his fiercest argument, that the disease and neglect of the poorest cannot be walled off, and that a society is one body whether it likes it or not.",
     "sources": [
       {
@@ -58,7 +82,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The rag-and-bottle shop of the drunken Krook, near Chancery Lane, is drawn from the marine-store dealers of old London; sited by the Inns of Court.",
     "reference": "The Krook chapters",
-    "order": 3,
+    "order": 4,
     "note": "In the shadow of Chancery, the illiterate junk-dealer Krook hoards papers he cannot read and dies grotesquely of spontaneous combustion, leaving only greasy ash. Dickens makes Krook a parody of the Court itself, hoarding documents to no purpose and consuming itself from within, while the lawyer Tulkinghorn hunts the secrets those papers hide.",
     "sources": [
       {
@@ -78,7 +102,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "John Jarndyce's home, Bleak House, is set near St Albans in Hertfordshire; drawn from that real countryside and sited there, outside the London setting.",
     "reference": "The Bleak House chapters",
-    "order": 4,
+    "order": 5,
     "outsideSetting": true,
     "note": "Away from the fog, at Bleak House near St Albans, John Jarndyce shelters his wards and the tireless Esther Summerson keeps a home of order and kindness. Dickens sets this warm, well-run house against the chaos of Chancery, the private goodness that patches the wounds a corrupt system inflicts, though it cannot cure them.",
     "sources": [
@@ -104,7 +128,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Chesney Wold, the Dedlocks' Lincolnshire estate, is a fictional great house drawn from the country seats of the north Midlands; sited in Lincolnshire, outside the London setting.",
     "reference": "The Dedlock chapters",
-    "order": 5,
+    "order": 6,
     "outsideSetting": true,
     "note": "At the rain-soaked Lincolnshire estate of Chesney Wold, the proud, bored Lady Dedlock hides a secret past that Tulkinghorn's patient malice slowly uncovers, a buried love and a lost child. Dickens threads the great house's frozen dignity through the book until its mistress is driven out into the very slums she disdained, the highest and the lowest bound by one concealed truth.",
     "sources": [

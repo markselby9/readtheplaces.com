@@ -90,6 +90,54 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "jalalabad-road",
+    "name": "Jalalabad, on the road to Kabul",
+    "progressLabel": "The return",
+    "character": "amir",
+    "coords": [70.4601, 34.4302],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names Jalalabad on the road from Peshawar to Kabul; this marks the real city.",
+    "reference": "Chapter 19",
+    "order": 4.5,
+    "note": "Returning to Afghanistan after twenty years, Amir drives from Peshawar through the Khyber Pass to Jalalabad, the first Afghan town of the journey home, where the road, the checkpoints and the ruined country announce how much has changed. It is the threshold of the return: beyond it lies Kabul, and the boy he has come back to save.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Jalalabad",
+        "url": "https://en.wikipedia.org/wiki/Jalalabad"
+      },
+      {
+        "kind": "external",
+        "ref": "The Kite Runner, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "orphanage-karteh-seh",
+    "name": "The orphanage, Karteh Seh",
+    "progressLabel": "The return",
+    "character": "amir",
+    "coords": [69.1851, 34.527],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel places the orphanage in Karteh Seh, a real district of Kabul, without naming the building; this marks the district, at the city centre, as its site.",
+    "reference": "Chapters 20-21",
+    "order": 4.6,
+    "note": "In Kabul, Amir learns that Sohrab, Hassan's son, has been taken to an orphanage in Karteh Seh, and the search for the boy leads him through the ruined city to the Taliban official who keeps him. The orphanage is the hinge of the return: the place where Amir's debt to Hassan becomes a child he can actually rescue.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Karteh Seh, Kabul"
+      },
+      {
+        "kind": "external",
+        "ref": "The Kite Runner, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "peshawar-pakistan",
     "name": "Peshawar, Pakistan",
     "progressLabel": "Chapter 14",

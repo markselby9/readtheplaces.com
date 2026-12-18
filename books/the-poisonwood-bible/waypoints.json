@@ -1,5 +1,29 @@
 [
   {
+    "id": "congo-river-journey",
+    "name": "The Congo River, the journey upriver",
+    "progressLabel": "The journey in",
+    "character": "price",
+    "coords": [15.3196, -4.297],
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names the Congo River as the family's route into the interior; this marks the river port at Kinshasa, Beach Ngobila, where the upriver journey begins.",
+    "reference": "Book 1, The Things We Carried",
+    "order": 0.5,
+    "note": "The Prices reach the Congo by riverboat, travelling up the great river from the port at Kinshasa toward the Kwilu and the village of Kilanga, and the journey sets the terms of everything that follows: the river is the family's road, their supply line and their only way home, wide and indifferent and full of the things they do not understand.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Congo River",
+        "url": "https://en.wikipedia.org/wiki/Congo_River"
+      },
+      {
+        "kind": "external",
+        "ref": "The Poisonwood Bible, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "kilanga-village",
     "name": "Kilanga, on the Kwilu",
     "progressLabel": "Book 1",
@@ -36,7 +60,7 @@
     "reference": "Book 2, The Revelation",
     "order": 2,
     "outsideSetting": false,
-    "note": "The river is the family's road, larder and threat all at once, feeding the fishing, the floods and the sickness that shape their days. It is a real river of Bandundu, flowing north past Kikwit toward the Kasai.",
+    "note": "The river is the family's road, larder and threat all at once, feeding the fishing, the floods and the sickness that shape their days. It is a real river of Bandundu, flowing north past Kikwit toward the Kasai, and the Prices learn to read it as the villagers do: as a neighbour that gives and takes without reason, and that no sermon can command.",
     "sources": [
       {
         "kind": "guide",
@@ -109,7 +133,7 @@
     "reference": "Book 5, Exodus",
     "order": 5,
     "outsideSetting": false,
-    "note": "As the mission collapses, the family scatters, and the road out runs through Bulungu, a real river town downstream of Kikwit. It marks the point where the surviving daughters begin lives that carry them far from the village.",
+    "note": "As the mission collapses, the family scatters, and the road out runs through Bulungu, a real river town downstream of Kikwit. It marks the point where the surviving daughters begin lives that carry them far from the village, and where the novel's single family breaks into separate exiles, each carrying a different version of what the Congo did to them.",
     "sources": [
       {
         "kind": "guide",
@@ -135,7 +159,7 @@
     "reference": "Book 6, Song of the Three Children",
     "order": 6,
     "outsideSetting": true,
-    "note": "The closing chapters follow the survivors home to the American South, where the mother tries to reckon with what the Congo cost her family. Atlanta stands for that return to Georgia, far from the river where the story began.",
+    "note": "The closing chapters follow the survivors home to the American South, where the mother tries to reckon with what the Congo cost her family. Atlanta stands for that return to Georgia, far from the river where the story began, a city of ordinary American life in which Orleanna must live with the knowledge of what she brought her daughters to, and what she could not save.",
     "sources": [
       {
         "kind": "guide",

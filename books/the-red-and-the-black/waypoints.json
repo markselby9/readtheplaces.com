@@ -75,6 +75,29 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "marquis-salon-paris",
+    "name": "The Marquis de la Mole's salon, Paris",
+    "progressLabel": "The rise",
+    "character": "the-marquis",
+    "coords": [2.32, 48.86],
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel sets the Marquis de la Mole's household at the Hôtel de la Mole in Paris; this marks the same house as the existing Hôtel de la Mole waypoint, from the Marquis's thread.",
+    "reference": "Book II",
+    "order": 3.5,
+    "note": "The Marquis de la Mole takes Julien into his Paris household as secretary, and the salon of the Hôtel de la Mole becomes the stage of Julien's rise: the glittering, bored, political world of the Restoration aristocracy, where a provincial tutor can be remade as a man of the world, and where Mathilde, the Marquis's daughter, first notices him. The Marquis's patronage is Julien's making, and the source of the pride that will undo him.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Hôtel de la Mole, Paris"
+      },
+      {
+        "kind": "external",
+        "ref": "The Red and the Black, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "the-pistol-shot",
     "name": "The church at Verrières",
     "progressLabel": "The crime",

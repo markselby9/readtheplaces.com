@@ -26,6 +26,26 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "ndotsheni-church",
+    "name": "The church at Ndotsheni",
+    "reference": "Book One, chapter 1",
+    "character": "kumalo",
+    "coords": [30.0694, -30.1531],
+    "outsideSetting": true,
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Paton never sites the church. It stands in the village of Ndotsheni, so the pin shares the village's ground, where Kumalo's parish is. Flagged outside the setting because Ndotsheni lies far from the Johannesburg bbox.",
+    "note": "Kumalo is the priest of Ndotsheni, and the little church in the hills is where his life is anchored before the letter from Johannesburg pulls him away. It is the novel's still point: the place Kumalo returns to in his mind whenever the city overwhelms him, and the parish he will come back to, changed, at the end.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Cry, the Beloved Country, Book One, chapter 1: Kumalo, priest of Ndotsheni"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 2,
+    "progressLabel": "Book One"
+  },
+  {
     "id": "sophiatown",
     "name": "Sophiatown",
     "progressLabel": "Book One",
@@ -34,7 +54,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Sophiatown is named in the novel. This marks the historic freehold suburb west of central Johannesburg, later demolished under apartheid and rebuilt as Triomf before the old name was restored.",
     "reference": "Book One",
-    "order": 2,
+    "order": 3,
     "note": "Arriving in Johannesburg, the pastor is taken in by a fellow priest in one of the few places where black families could still own their homes. Crowded, poor and alive, this western suburb was a centre of black city life in the 1940s. The search for the lost son starts here, moving out through the addresses where he was last known.",
     "sources": [
       {
@@ -59,7 +79,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Alexandra is named in the novel. This marks the township northeast of the city centre, one of the few freehold areas open to black residents at the time.",
     "reference": "Book One",
-    "order": 3,
+    "order": 4,
     "note": "The trail leads to the packed township on the northern edge of Johannesburg, reached on foot during a bus boycott the pastor joins in solidarity. Alexandra shows him a poverty deeper than home and a city that runs on the labour of people it will not house decently. The son has already moved on by the time he gets there.",
     "sources": [
       {
@@ -84,7 +104,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The novel names Orlando and its shanty town. This marks Orlando, the oldest part of what became Soweto, southwest of the city, where the postwar squatter camps rose.",
     "reference": "Book One",
-    "order": 4,
+    "order": 5,
     "note": "The search reaches the shack settlement thrown up overnight on open ground southwest of the city, where families with nowhere else drove stakes and stretched sacking into homes. Paton drew on the real squatter movement at Orlando in the mid-1940s. Here the pastor learns his son has drifted into trouble and reformatory, and the worst of the news comes close.",
     "sources": [
       {
@@ -109,7 +129,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The novel returns again to the mines of the Witwatersrand that draw men to the city. This marks City Deep, one of the deep-level gold mines on the Reef beneath southern Johannesburg, as a representative point.",
     "reference": "Book One",
-    "order": 5,
+    "order": 6,
     "note": "The gold under the ridge is why the city exists and why the young men keep leaving the land for it. The book keeps circling back to the mines and their headgear and the migrant compounds, the machine that pulls families apart even as it makes fortunes above ground. City Deep is one of the deep mines worked along the Reef in this period.",
     "sources": [
       {
@@ -134,7 +154,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The novel does not name the courthouse. This marks the central Johannesburg court precinct at Fox and Ntemi Piliso Streets in Marshalltown, where a case of this period would have been heard, as a representative point.",
     "reference": "Book Two",
-    "order": 6,
+    "order": 7,
     "note": "The second half turns on a trial after the killing of a white man during a burglary, and the machinery of the law falls hardest on the accused who least expected to face it. Paton, who ran a reformatory, sets the courtroom scenes in the heart of white Johannesburg, where a black defendant stood before a bench and a system built without him.",
     "sources": [
       {

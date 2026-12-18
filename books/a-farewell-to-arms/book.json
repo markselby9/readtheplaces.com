@@ -10,7 +10,7 @@
   "setting": {
     "city": "Gorizia",
     "country": "IT",
-    "note": "On the Italian front of the First World War, an American ambulance officer serving above Gorizia falls in love with an English nurse, and the two flee the collapse of the army toward neutral Switzerland.",
+    "note": "On the Italian front of the First World War, an American ambulance officer serving above Gorizia falls in love with an English nurse, and the two flee the collapse of the army toward neutral Switzerland. The novel moves from the Isonzo front to a Milan hospital, down the retreat road through the Tagliamento, and across Lake Maggiore by night — a war story that ends as a flight, with the front behind them and the lake ahead.",
     "bbox": [8.48, 45.42, 13.68, 46.0]
   },
   "rights": {
@@ -26,7 +26,13 @@
     "note": "The grey of rain, mud and retreating columns that soaks the whole novel. A cited book's colour is not a quotation; this clears WCAG AA on paper."
   },
   "characters": {
-    "frederic": { "name": "Frederic Henry", "color": "#2E5064" },
-    "catherine": { "name": "Catherine Barkley", "color": "#6B3B5A" }
+    "frederic": {
+      "name": "Frederic Henry",
+      "color": "#2E5064"
+    },
+    "catherine": {
+      "name": "Catherine Barkley",
+      "color": "#6B3B5A"
+    }
   }
 }

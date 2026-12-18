@@ -120,6 +120,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "beirut-airport-departure",
+    "name": "Beirut airport, the departure",
+    "reference": "Part Three",
+    "character": "bassam",
+    "coords": [35.4909, 33.8185],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The airport lies south of the book's central Beirut bbox, so it is flagged as outside the setting. Bassam flies out of Beirut to Paris from here.",
+    "note": "Bassam leaves Beirut from the airport south of the city, flying out to the Paris exile that closes the novel. It is the war's exit door: the place where the city lets go of its young men, and where Bassam trades the Green Line for a new life he has not yet earned.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "De Niro's Game, Part Three: Bassam's departure for Paris"
+      },
+      {
+        "kind": "guide",
+        "ref": "Beirut–Rafic Hariri International Airport",
+        "url": "https://en.wikipedia.org/wiki/Beirut%E2%80%93Rafic_Hariri_International_Airport"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 6,
+    "progressLabel": "Part Three"
+  },
+  {
     "id": "paris-exile",
     "name": "Paris",
     "progressLabel": "Part Three",
@@ -129,7 +154,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Bassam leaves Lebanon for Europe in the novel's later part; Paris is named as a destination and lies far outside the Beirut setting, so it is flagged as a deliberate excursion.",
     "reference": "Part Three",
-    "order": 6,
+    "order": 7,
     "note": "Escaping the war, Bassam reaches Europe and Paris, where the violence of Beirut follows him into exile among the Lebanese diaspora and old scores still to settle. The city is a refuge that turns out to be no clean break from home.",
     "sources": [
       {

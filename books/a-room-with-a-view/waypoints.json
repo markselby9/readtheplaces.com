@@ -25,6 +25,29 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "river-arno-lungarno",
+    "name": "The River Arno, the Lungarno",
+    "reference": "Chapter 1",
+    "character": "lucy",
+    "coords": [11.257, 43.768],
+    "placeCertainty": "explicit",
+    "note": "The Pension Bertolini looks out over the Arno, and the river is the first thing Lucy sees of Florence: the brown water sliding past the Lungarno, the bridges, and the view that was promised and then denied her. The Arno is the novel's opening image, and the river Lucy keeps coming back to whenever Florence offers her a choice between the view and the room.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "A Room with a View, Chapter 1: the Pension Bertolini on the Lungarno"
+      },
+      {
+        "kind": "guide",
+        "ref": "Arno, Florence",
+        "url": "https://en.wikipedia.org/wiki/Arno"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 2,
+    "progressLabel": "Chapter 1"
+  },
+  {
     "id": "santa-croce",
     "name": "Santa Croce",
     "progressLabel": "Chapter 2",
@@ -33,7 +56,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Forster names the church of Santa Croce as the setting of the chapter; sited at the basilica on the Piazza di Santa Croce.",
     "reference": "Chapter 2",
-    "order": 2,
+    "order": 3,
     "note": "Left without her guidebook, the heroine wanders the Franciscan church of Santa Croce and falls in with the same guest from the pension and his outspoken father. The famous chapel of frescoes becomes the stage for a first, awkward conversation that unsettles her sense of what is proper.",
     "sources": [
       {
@@ -53,7 +76,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Forster names the Piazza della Signoria as the scene of the fainting; sited at the square before the Palazzo Vecchio.",
     "reference": "Chapter 4",
-    "order": 3,
+    "order": 4,
     "note": "Crossing the great civic square alone, the heroine witnesses a sudden, violent death between two men and faints, and the young man from the pension is there to catch her. The shock in the Piazza della Signoria breaks through her careful composure and binds the two of them together.",
     "sources": [
       {
@@ -73,7 +96,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Forster names Fiesole as the destination of the carriage excursion; sited at the hill town above Florence, whose slopes carry the scene's violets.",
     "reference": "Chapter 6",
-    "order": 4,
+    "order": 5,
     "note": "A party of English visitors drives up into the hills at Fiesole for an afternoon in the open air. Wandering onto a terrace of violets, the heroine comes upon the young man again, and he kisses her before her chaperone appears. It is the moment the trip has been building toward, and the one she spends the rest of the book denying.",
     "sources": [
       {
@@ -93,7 +116,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The novel prizes the view over Florence but does not name this terrace; the panoramic Piazzale Michelangelo stands in for the city's celebrated outlook that gives the book its title.",
     "reference": "Part One",
-    "order": 5,
+    "order": 6,
     "note": "The whole of Part One turns on the idea of a view: the river, the domes and the hills the heroine longs to look out over. The panoramic terrace of the Piazzale Michelangelo, laid out above the south bank in the 1860s, offers the postcard prospect of Florence that the title keeps circling back to.",
     "sources": [
       {
@@ -114,7 +137,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Summer Street and the house called Windy Corner are invented, but the village is generally identified with Holmbury St Mary in the Surrey hills near Dorking, where Forster had family ties; sited at that village. Outside the Florence setting by design.",
     "reference": "Chapter 8",
-    "order": 6,
+    "order": 7,
     "note": "Part Two moves home to the Weald, to a village called Summer Street and the heroine's family house on a windy ridge. When the young man from Florence turns up as a neighbour, the emotions she thought she had left in Italy return. The country stands in for the real Surrey hills around Holmbury St Mary, a landscape Forster knew well.",
     "sources": [
       {

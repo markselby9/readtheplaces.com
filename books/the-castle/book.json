@@ -10,7 +10,7 @@
   "setting": {
     "city": "Frydlant",
     "country": "CZ",
-    "note": "A man called only K. arrives in a snowbound village to take up work as a land-surveyor, and spends the book trying and failing to reach the Castle on the hill that supposedly summoned him, its offices always one message further away.",
+    "note": "A man called only K. arrives in a snowbound village to take up work as a land-surveyor, and spends the book trying and failing to reach the Castle on the hill that supposedly summoned him, its offices always one message further away. Kafka sets the unfinished novel in a village modelled on Frýdlant in Bohemia: the Bridge Inn where K. first sleeps, the street that will not lead to the Castle, the school where he works as caretaker, and the inn where the Castle's officials lodge. The Castle itself stays above it all, near and unreachable.",
     "bbox": [15.068, 50.912, 15.092, 50.926]
   },
   "rights": {
@@ -26,7 +26,13 @@
     "note": "The blue-grey of a village under snow, seen from below. A cited book's colour is not a quotation; this cold slate clears WCAG AA on paper."
   },
   "characters": {
-    "k": { "name": "K., the land-surveyor", "color": "#8A2B1E" },
-    "frieda": { "name": "Frieda", "color": "#6B3B5A" }
+    "k": {
+      "name": "K., the land-surveyor",
+      "color": "#8A2B1E"
+    },
+    "frieda": {
+      "name": "Frieda",
+      "color": "#6B3B5A"
+    }
   }
 }

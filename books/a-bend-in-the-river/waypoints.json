@@ -75,6 +75,25 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "polytechnic-domain",
+    "name": "The polytechnic in the Domain",
+    "reference": "The Domain chapters",
+    "character": "ferdinand",
+    "coords": [25.21, 0.53],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "The Domain is the novel's invention for the new town, and its polytechnic stands there. The pin shares the Domain's ground, where the novel places the school.",
+    "note": "Ferdinand is sent to the polytechnic in the Domain, the new town's school, where the boy from the bush is taught to be a citizen of the new state. It is the novel's education in miniature: the Domain promises the future, and Ferdinand's schooling there is the first step of the journey that will carry him away from Salim's town.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "A Bend in the River: Ferdinand at the polytechnic in the Domain"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4,
+    "progressLabel": "The school"
+  },
+  {
     "id": "the-falls",
     "name": "The falls",
     "progressLabel": "The rapids",
@@ -83,7 +102,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The rapids just above the town are the real Boyoma (Stanley) Falls at Kisangani, the head of navigation on the Congo; sited there.",
     "reference": "The town's setting",
-    "order": 4,
+    "order": 5,
     "note": "Above the town the river breaks into the great rapids that halt navigation, the reason a settlement grew here at all. The falls, thunderous and unchanging, frame the town's whole precarious life, marking the limit where the modern world's boats stop and the deep interior begins.",
     "sources": [
       {
@@ -108,7 +127,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The distant capital from which the Big Man rules is drawn from Kinshasa, the real seat of Mobutu's power; sited there, far downriver from the town.",
     "reference": "The later chapters",
-    "order": 5,
+    "order": 6,
     "outsideSetting": true,
     "note": "From the far-off capital the Big Man's power and cult radiate outward, his portraits, his edicts, his sudden campaigns of nationalisation and terror reaching even this remote town. Naipaul lets the unseen capital stand for the whole arbitrary machinery of the new state, under which Salim's world is at last confiscated and he must flee.",
     "sources": [

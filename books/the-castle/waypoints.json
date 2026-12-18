@@ -75,6 +75,26 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "herrenhof-inn",
+    "name": "The Herrenhof, the officials' inn",
+    "progressLabel": "The officials' inn",
+    "character": "k",
+    "coords": [15.0815, 50.919],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "The Herrenhof, the inn where the Castle's officials lodge when they come down to the village, is Kafka's invention; sited in the village near the Bridge Inn.",
+    "reference": "The middle chapters",
+    "note": "At the Herrenhof, K. waits for the official Klamm, who once kept Frieda as his mistress and whose favour she gave up for K. The inn is the closest the village comes to the Castle, a place where officials eat and sleep behind doors K. cannot open. Kafka makes it the scene of K.'s nearest approach to power, and of Frieda's slow loss of faith in him.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The Castle (novel), Wikipedia, on the Herrenhof and Klamm",
+        "url": "https://en.wikipedia.org/wiki/The_Castle_(novel)"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4
+  },
+  {
     "id": "frydlant-school",
     "name": "The school where K. becomes caretaker",
     "progressLabel": "Chapter 5",
@@ -83,7 +103,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The village school is invented. It is anchored to the town of Frydlant, the real-world model for the Village, as the sort of building Kafka pictured; no specific school in the town is being identified.",
     "reference": "Chapter 5",
-    "order": 4,
+    "order": 5,
     "note": "With no surveying work to do, K. takes a humiliating post as school caretaker, and he and Frieda end up sleeping in a classroom, harried out each morning by teacher and pupils. Frieda, whom he took from the Castle official Klamm, has thrown in her lot with him, and the cold schoolroom is where that gamble slowly sours.",
     "sources": [
       {
@@ -108,7 +128,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The approach road on which K. waylays officials is fictional. It is anchored to the climbing road out of Frydlant toward the castle, the real landscape Kafka used as his model, rather than to a mapped route in the book.",
     "reference": "Chapter 8",
-    "order": 5,
+    "order": 6,
     "note": "K. keeps trying to catch officials on the road as they come and go, learning that even their comings and goings are hedged with rules he keeps breaking by accident. The unfinished novel leaves him still on this road, still not admitted, the Castle's recognition always one interview away.",
     "sources": [
       {

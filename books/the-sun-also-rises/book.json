@@ -10,7 +10,7 @@
   "setting": {
     "city": "Pamplona",
     "country": "ES",
-    "note": "A restless group of expatriates drifts from 1920s Paris to the fiesta of San Fermín in Pamplona, where the bulls, the drink and their tangled loves come to a head before scattering again.",
+    "note": "Jake Barnes, a wounded American journalist, drifts with his expatriate friends from the cafés of 1920s Montparnasse to a fishing trip in the Navarrese hills and the fiesta of San Fermín in Pamplona, where the bulls, the drink and their tangled loves come to a head. The map runs from Paris south through Burguete and Pamplona, then on to San Sebastián and Madrid, where the book ends in a taxi with Brett and the line about how pretty it would be to think so.",
     "bbox": [-1.7, 42.78, -1.3, 43.03]
   },
   "rights": {
@@ -26,8 +26,17 @@
     "note": "The red of the fiesta sashes and the bullring. A cited book's colour is not a quotation; this clears WCAG AA on paper."
   },
   "characters": {
-    "jake": { "name": "Jake Barnes", "color": "#2E5064" },
-    "brett": { "name": "Lady Brett Ashley", "color": "#6B3B5A" },
-    "cohn": { "name": "Robert Cohn", "color": "#4A4A4A" }
+    "jake": {
+      "name": "Jake Barnes",
+      "color": "#2E5064"
+    },
+    "brett": {
+      "name": "Lady Brett Ashley",
+      "color": "#6B3B5A"
+    },
+    "cohn": {
+      "name": "Robert Cohn",
+      "color": "#4A4A4A"
+    }
   }
 }

@@ -123,5 +123,26 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "kabul-afghanistan",
+    "name": "Kabul and the Afghan mountains",
+    "progressLabel": "The Afghan war",
+    "character": "lin",
+    "coords": [69.185, 34.527],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Lin follows Abdel Khader Khan into Afghanistan to fight beside the mujahideen; Kabul stands in for the war beyond Bombay, far outside the book's Mumbai setting.",
+    "reference": "Part Four",
+    "outsideSetting": true,
+    "note": "Late in the novel Lin leaves Bombay to follow his mentor Khaderbhai into the Afghan war against the Soviets, crossing the mountains to fight beside the mujahideen. The campaign ends in ambush and Khader's death, and Lin returns to Bombay carrying the guilt of having followed a man he loved into a war he did not understand. Afghanistan is the book's far horizon, the place where Bombay's underworld code of loyalty is tested against a real war.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Shantaram, Wikipedia, on the Afghanistan section",
+        "url": "https://en.wikipedia.org/wiki/Shantaram_(novel)"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 7
   }
 ]

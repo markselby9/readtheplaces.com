@@ -123,5 +123,24 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "the-riverside-fire",
+    "name": "The riverside quarter, the fire",
+    "reference": "Part 3",
+    "character": "pyotr",
+    "coords": [35.9, 56.86],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "The novel burns a quarter of the town at the end without naming the streets. The pin sits on the riverside quarter below the town centre, where the fire is set.",
+    "note": "The conspiracy ends as it began, in destruction: a fire is set in the riverside quarter and burns through the night while the town watches. It is the novel's last public act, the revolutionaries' violence turned on the town itself, and the morning after leaves the quarter in ashes and the conspirators scattered or dead.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Demons, Part 3: the fire in the riverside quarter"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 6,
+    "progressLabel": "Part 3"
   }
 ]

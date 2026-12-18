@@ -59,7 +59,7 @@
     "certaintyNote": "Washington Square and the surrounding NYU area are named in the novel; this marks the park at the heart of the district.",
     "reference": "Part Two",
     "order": 3,
-    "note": "The friends' Greenwich Village years turn on Washington Square and the NYU blocks around it, where Jude studies and the group's student life plays out before careers pull them apart. The park anchors the map's northern, university end.",
+    "note": "The friends' Greenwich Village years turn on Washington Square and the NYU blocks around it, where Jude studies and the group's student life plays out before careers pull them apart. The park anchors the map's northern, university end, and it is where the four are still simply students together, before the adult lives that will test them have begun.",
     "sources": [
       {
         "kind": "guide",
@@ -100,6 +100,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "chelsea-galleries",
+    "name": "The Chelsea galleries",
+    "reference": "Part Three",
+    "character": "jude",
+    "coords": [-74.0015, 40.7445],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel places JB's gallery world in Chelsea without naming a gallery. The pin sits on West 24th Street in the gallery district the book's art world belongs to.",
+    "note": "JB's painting career climbs through the Chelsea galleries, the art world's end of the friends' downtown map, and the openings there mark how far the four have travelled from the Lispenard Street apartment. Jude attends them dutifully, the successful lawyer among the artists, and the rooms are where his private life and his public one are hardest to keep apart.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "A Little Life, Part Three: JB's gallery career in Chelsea"
+      },
+      {
+        "kind": "guide",
+        "ref": "Chelsea gallery district, Manhattan",
+        "url": "https://en.wikipedia.org/wiki/Chelsea,_Manhattan"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 5,
+    "progressLabel": "Part Three"
+  },
+  {
     "id": "upstate-country-house",
     "name": "The house upstate",
     "progressLabel": "Part Four",
@@ -109,7 +133,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The weekend house sits upstate along the Hudson without a verifiable town, so this marks a representative point in the valley near Garrison; it lies outside the book's New York City setting on purpose.",
     "reference": "Part Four",
-    "order": 5,
+    "order": 6,
     "note": "Away from the city, Willem's weekend house upstate gives the friends a place of quiet and rare safety, a retreat where some of the book's gentler scenes unfold. The novel keeps it in the Hudson Valley without naming a town.",
     "sources": [
       {

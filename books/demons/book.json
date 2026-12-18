@@ -10,7 +10,7 @@
   "setting": {
     "city": "Tver",
     "country": "RU",
-    "note": "A conspiracy of nihilists tears through an unnamed Russian provincial town over a few feverish weeks around 1870, from the governor's drawing rooms to a country estate and a murder in the park.",
+    "note": "A conspiracy of nihilists tears through an unnamed Russian provincial town over a few feverish weeks around 1870, from the governor's drawing rooms to a country estate and a murder in the park. The town is Dostoevsky's Tver in all but name, and the novel never leaves it: every intrigue, duel and arson happens within a few streets of the Volga, until the fire at the end burns the riverside quarter down.",
     "bbox": [35.78, 56.82, 35.98, 56.94]
   },
   "rights": {
@@ -26,8 +26,17 @@
     "note": "The bruised violet of a provincial town possessed by its own bad ideas. A muted, feverish tone that clears WCAG AA on paper."
   },
   "characters": {
-    "stavrogin": { "name": "Nikolai Stavrogin", "color": "#2E5064" },
-    "pyotr": { "name": "Pyotr Verkhovensky", "color": "#8A2B1E" },
-    "stepan": { "name": "Stepan Verkhovensky", "color": "#8A6A12" }
+    "stavrogin": {
+      "name": "Nikolai Stavrogin",
+      "color": "#2E5064"
+    },
+    "pyotr": {
+      "name": "Pyotr Verkhovensky",
+      "color": "#8A2B1E"
+    },
+    "stepan": {
+      "name": "Stepan Verkhovensky",
+      "color": "#8A6A12"
+    }
   }
 }

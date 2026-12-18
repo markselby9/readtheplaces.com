@@ -50,6 +50,26 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "briony-lodge-irene-adler",
+    "name": "Briony Lodge, Irene Adler's house",
+    "progressLabel": "The woman's house",
+    "character": "irene-adler",
+    "coords": [-0.1742, 51.5317],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Briony Lodge on Serpentine Avenue, Irene Adler's house in St John's Wood, is Doyle's invention; sited in the real district named in the story.",
+    "reference": "A Scandal in Bohemia",
+    "note": "At Briony Lodge, Holmes watches Irene Adler return from church a married woman, then tricks her with a staged fire alarm into revealing where she keeps the photograph that could ruin the King of Bohemia. She outwits him in turn, leaving a letter and a portrait, and becomes the one person ever to defeat him. Doyle makes her St John's Wood house the scene of Holmes's only true defeat, and of his lasting admiration for the woman.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "A Scandal in Bohemia, Wikipedia, on Briony Lodge",
+        "url": "https://en.wikipedia.org/wiki/A_Scandal_in_Bohemia"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 3
+  },
+  {
     "id": "the-strand",
     "name": "The Strand",
     "progressLabel": "The clients",
@@ -58,7 +78,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The Strand and the surrounding West End, the real thoroughfare of Victorian London, is where clients and cases converge on Holmes; sited there.",
     "reference": "A Scandal in Bohemia and others",
-    "order": 3,
+    "order": 4,
     "note": "Through the West End's bustle come the clients with their troubles, among them the King of Bohemia and, outwitting Holmes himself, the singular Irene Adler, forever after 'the woman'. Doyle fills the Strand and its theatres and lodging-houses with the human traffic of a great city, each passer-by a case waiting to be read.",
     "sources": [
       {
@@ -83,7 +103,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The opium dens and riverside slums of the East End, drawn from the real Victorian docklands, are the setting of the darker cases such as The Man with the Twisted Lip; sited there.",
     "reference": "The Man with the Twisted Lip",
-    "order": 4,
+    "order": 5,
     "note": "Into the opium dens and grimy courts of the East End Watson ventures on the trail of a lost man, and finds Holmes in disguise among the wreckage of the docks. Doyle turns the city's poorest quarter into a place of transformation and hidden lives, where a respectable gentleman may vanish into a beggar and back.",
     "sources": [
       {
@@ -108,7 +128,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Several cases carry Holmes into the home counties, to houses such as Stoke Moran in Surrey; drawn from the real countryside south of London and sited beyond the city.",
     "reference": "The Speckled Band and others",
-    "order": 5,
+    "order": 6,
     "outsideSetting": true,
     "note": "The train carries Holmes out to lonely country houses where, he observes, worse crimes hide than in the vilest London alley, from the sinister Stoke Moran of the speckled band to the copper beeches. Doyle sets against the readable city a countryside of isolated halls, where old money and old menace fester behind respectable walls.",
     "sources": [

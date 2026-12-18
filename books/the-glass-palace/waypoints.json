@@ -125,5 +125,30 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "calcutta-umas-home",
+    "name": "Calcutta, Uma's home",
+    "progressLabel": "Part 7",
+    "character": "uma",
+    "coords": [88.3639, 22.5726],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names Calcutta as the city where Uma settles with her brother's family and where Dolly's family arrives on foot from Burma; the house itself is the novel's own, so this marks the real city.",
+    "reference": "Part 7, the return to Calcutta",
+    "order": 5.5,
+    "note": "After twenty years away, Uma comes home to Calcutta to live with her brother's family, and it is to her house that Dolly, Rajkumar and the child Jaya walk out of Burma during the famine, arriving at her door after months on the road. Calcutta becomes the family's last refuge, the Indian city where the Burmese story finally comes to rest.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Kolkata",
+        "url": "https://en.wikipedia.org/wiki/Kolkata"
+      },
+      {
+        "kind": "external",
+        "ref": "The Glass Palace, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
   }
 ]

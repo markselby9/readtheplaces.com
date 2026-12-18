@@ -1,5 +1,26 @@
 [
   {
+    "id": "macao",
+    "name": "Macao, the departure",
+    "progressLabel": "The departure",
+    "character": "rodrigues",
+    "coords": [113.5514, 22.1758],
+    "placeCertainty": "explicit",
+    "certaintyNote": "The priests sail for Japan from the Portuguese port of Macao, where Ferreira's letter reaches them; sited on the real city, outside the Japanese setting.",
+    "reference": "Opening chapters",
+    "outsideSetting": true,
+    "note": "Rodrigues and Garrpe set out from Macao, the Portuguese trading port on the China coast, carrying the letter from the apostate Ferreira that first told Europe the Japanese mission had been broken. Macao is the last Christian shore before the hidden Japan they are sailing to, and the novel opens with the priests weighing whether Ferreira's fall is true. The port frames the whole journey as a voyage from a confident Christendom into silence.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Silence (Endo novel), Wikipedia, on the Macao opening",
+        "url": "https://en.wikipedia.org/wiki/Silence_(End%C5%8D_novel)"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 1
+  },
+  {
     "id": "tomogi-sotome-coast",
     "name": "The village of Tomogi, on the Sotome coast",
     "progressLabel": "Chapters 1-2",
@@ -8,7 +29,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Tomogi is a fictional name, but Endo drew it directly from the real hidden-Christian fishing villages of the Sotome coast north of Nagasaki; this marks Shitsu, one of those villages and the site today of the museum that overlooks the sea he described.",
     "reference": "Chapters 1-2",
-    "order": 1,
+    "order": 2,
     "note": "After landing in secret, the two priests are hidden by a poor fishing community that has kept its faith alive for decades without any clergy. The village stands in for the real Christian settlements strung along the Sotome shore, a stretch of steep coast and hidden coves that made it easier to worship out of sight of the authorities.",
     "sources": [
       {
@@ -33,7 +54,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "The novel puts the priests' hiding place in a charcoal hut on the mountainside above the village, but names no spot; this marks a representative point on the wooded slope behind the Sotome villages.",
     "reference": "Chapters 1-2",
-    "order": 2,
+    "order": 3,
     "note": "To keep the priests from being seen, the villagers move them to a crude charcoal-burner's hut up in the hills, where they watch the coast for patrols and come down only under cover of dark to hear confessions. The setting reflects the terraced, forested slopes that rise steeply behind the Sotome coast.",
     "sources": [
       {
@@ -58,7 +79,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Endo names the Goto Islands; this marks Fukue, the largest and southernmost of the group, whose remote coves sheltered hidden Christians through the persecution.",
     "reference": "Chapter 4",
-    "order": 3,
+    "order": 4,
     "note": "Word reaches the priests of more hidden believers on the islands offshore, and Rodrigues crosses to the Goto group to minister to them before the two Jesuits separate. The islands were a real refuge for persecuted Christians, so isolated that a distinct underground faith survived there into the nineteenth century.",
     "sources": [
       {
@@ -83,7 +104,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Nagasaki is named throughout; this marks the historic harbour city, the centre of Japanese Christianity and of the shogunate's effort to root it out.",
     "reference": "Chapters 5-8",
-    "order": 4,
+    "order": 5,
     "note": "Betrayed and captured, Rodrigues is brought to Nagasaki, the port that had once been the heart of Christian Japan and was now the base for suppressing it. Here the story turns from hiding to interrogation, as the authorities work not to kill the priest but to break his faith.",
     "sources": [
       {
@@ -108,7 +129,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The magistrate Inoue and his office are named in the novel; this marks Tateyama, site of the Nagasaki magistrate's office (bugyosho), now reconstructed within the Nagasaki Museum of History and Culture.",
     "reference": "Chapters 7-9",
-    "order": 5,
+    "order": 6,
     "note": "The magistrate Inoue directs the campaign against the priests from his office in the city, favouring patient pressure over open execution. It is here that Rodrigues is confronted with the fumie, a bronze image of Christ, and told that a single step on it will end the suffering of the peasants held with him. The magistrate's office at Tateyama was the real seat of Tokugawa authority in Nagasaki.",
     "sources": [
       {
@@ -133,7 +154,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Nishizaka is the historic execution ground of Nagasaki, where Christians were put to death; the twenty-six martyrs of 1597 died here, and it stands as the real site behind the novel's scenes of martyrdom.",
     "reference": "Chapters 8-9",
-    "order": 6,
+    "order": 7,
     "note": "The city's hill of execution is where the persecution reached its end for many believers, and it grounds the novel's hardest fact: that ordinary peasants were tortured and killed for a faith the priests had brought them. Nishizaka is a real place, the ground where twenty-six Christians were crucified in 1597 and where later executions followed through the century of persecution.",
     "sources": [
       {

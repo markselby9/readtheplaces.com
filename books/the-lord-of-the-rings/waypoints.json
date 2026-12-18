@@ -125,5 +125,31 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "mont-saint-michel-minas-tirith",
+    "name": "Mont Saint-Michel (Minas Tirith)",
+    "progressLabel": "The White City",
+    "character": "aragorn",
+    "coords": [-1.5115, 48.636],
+    "outsideSetting": true,
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Tolkien never named a model for Minas Tirith, but Mont Saint-Michel is the most commonly cited real-world parallel for its tiered rock and white walls; this marks the abbey as the inspiration, not the place itself.",
+    "reference": "Book 5, 'Minas Tirith'",
+    "order": 6,
+    "note": "Minas Tirith, the white city of Gondor where Aragorn is crowned, rises in tiers from a rock above the plain, and Tolkien's readers have long seen its shape in the island abbey of Mont Saint-Michel off the Norman coast. The parallel is one of silhouette and feeling rather than fact: a white-walled stronghold ringed by tides, standing for the last redoubt of an older world.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Mont Saint-Michel",
+        "url": "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+      },
+      {
+        "kind": "external",
+        "ref": "Minas Tirith",
+        "url": "https://en.wikipedia.org/wiki/Minas_Tirith"
+      }
+    ],
+    "editorialStatus": "reviewed"
   }
 ]

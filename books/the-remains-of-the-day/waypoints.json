@@ -60,7 +60,7 @@
     "certaintyNote": "Taunton is named as a stop on the second day; sited at the town centre.",
     "reference": "Day Two, Morning",
     "order": 3,
-    "note": "Driving on into Somerset, Stevens breaks his journey around Taunton, taking tea and listening to the easy talk of local men in a way his own trained reserve never allowed. The town is real, the county seat of Somerset.",
+    "note": "Driving on into Somerset, Stevens breaks his journey around Taunton, taking tea and listening to the easy talk of local men in a way his own trained reserve never allowed. The town is real, the county seat of Somerset, and the stop matters because it is one of the few moments on the journey when Stevens steps out of his role and simply listens, a butler briefly allowed to be a traveller.",
     "sources": [
       {
         "kind": "guide",
@@ -116,6 +116,31 @@
         "kind": "guide",
         "ref": "The Book Trail, The Remains of the Day route through the West Country",
         "url": "https://www.thebooktrail.com/book-trails/the-remains-of-the-day-kazuo-ishiguro/"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "rose-garden-hotel-little-compton",
+    "name": "The Rose Garden Hotel, Little Compton",
+    "progressLabel": "Day Five, Evening",
+    "character": "stevens",
+    "coords": [-1.6162, 51.9733],
+    "outsideSetting": true,
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel names the Rose Garden Hotel in Little Compton, a real Cotswold village; the hotel is the novel's own, so this marks the village as its site.",
+    "reference": "Day Five, Little Compton",
+    "order": 5.5,
+    "note": "Stevens lodges at the Rose Garden Hotel in the Cotswold village of Little Compton, and it is here, over tea, that he finally meets Miss Kenton again after twenty years. The meeting is the quiet heart of the novel: two people who might have had a life together, talking carefully around everything they never said, while the evening closes in on the last day of his journey.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Little Compton, Warwickshire",
+        "url": "https://en.wikipedia.org/wiki/Little_Compton,_Warwickshire"
+      },
+      {
+        "kind": "external",
+        "ref": "The Remains of the Day, plot summary"
       }
     ],
     "editorialStatus": "reviewed"

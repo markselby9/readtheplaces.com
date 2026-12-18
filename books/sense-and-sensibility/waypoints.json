@@ -71,6 +71,27 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "berkeley-street",
+    "name": "Berkeley Street, Mrs Jennings's house",
+    "progressLabel": "The London season",
+    "character": "elinor",
+    "coords": [-0.143, 51.508],
+    "placeCertainty": "explicit",
+    "certaintyNote": "Mrs Jennings's house in Berkeley Street, Mayfair, is named in the novel as the sisters' London lodging; sited on the real street, outside the Devon setting.",
+    "reference": "The London chapters",
+    "outsideSetting": true,
+    "note": "In London the sisters lodge with the good-natured Mrs Jennings in Berkeley Street, and the season's balls, calls and morning visits become the stage for their undoing. It is in this round of town society that Willoughby dances with another woman and cuts Marianne dead, and that Elinor learns Edward Ferrars is secretly engaged. Austen moves the sisters from Devon's open hills into the crowded, watching rooms of Mayfair, where feeling must be performed or hidden.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Sense and Sensibility, Wikipedia, on the London chapters",
+        "url": "https://en.wikipedia.org/wiki/Sense_and_Sensibility"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4
+  },
+  {
     "id": "london",
     "name": "London",
     "progressLabel": "The betrayal",
@@ -79,7 +100,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "In London the sisters' hopes are dashed, Willoughby abandoning Marianne for an heiress and Elinor learning of Edward's secret engagement; sited in the real city, outside the Devon setting.",
     "reference": "The London chapters",
-    "order": 4,
+    "order": 5,
     "outsideSetting": true,
     "note": "In London society Willoughby cuts Marianne coldly and reveals he is to marry for money, while Elinor bears in silence the discovery that the man she loves is secretly engaged elsewhere. Austen brings both sisters to grief in the city, and shows the difference between them, Marianne collapsing into public despair, Elinor swallowing her pain with a self-command that is its own kind of suffering.",
     "sources": [
@@ -100,7 +121,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "Marianne's near-fatal illness at Cleveland and her eventual home at Colonel Brandon's Delaford are fictional West Country estates; sited toward Devon and Somerset in the setting.",
     "reference": "The closing chapters",
-    "order": 5,
+    "order": 6,
     "note": "At Cleveland, Marianne nearly dies of a fever brought on by her own reckless grief, and her recovery brings a chastened wisdom that at last opens her to the faithful Colonel Brandon and his home at Delaford. Austen ends by marrying sense and sensibility both, each sister tempered by the other's example into a happiness founded on more than first passion.",
     "sources": [
       {

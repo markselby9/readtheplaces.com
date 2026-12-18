@@ -102,6 +102,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "liffey-quays",
+    "name": "The Liffey quays",
+    "reference": "Chapter 5",
+    "character": "stephen",
+    "coords": [-6.26, 53.347],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Joyce names the quays without fixing the stretch. The pin sits on the south quays in the city centre, where Stephen crosses the river on his way to the university.",
+    "note": "Stephen walks the Liffey quays on his way to university, past the ships and the gulls, and the river is the city's spine in the novel's Dublin. It is the walk where the young artist rehearses his departure: the quays lead out to the sea, and the sea leads out of Ireland.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "A Portrait of the Artist as a Young Man, Chapter 5: Stephen's walks along the Liffey"
+      },
+      {
+        "kind": "guide",
+        "ref": "River Liffey quays, Dublin",
+        "url": "https://en.wikipedia.org/wiki/River_Liffey"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 5,
+    "progressLabel": "Chapter 5"
+  },
+  {
     "id": "university-college-stephens-green",
     "name": "University College, St Stephen's Green",
     "progressLabel": "Chapter 5",
@@ -110,7 +134,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "Stephen attends the Catholic University College, then housed at Newman House on the south side of St Stephen's Green; sited at that real building, where Joyce himself studied.",
     "reference": "Chapter 5",
-    "order": 5,
+    "order": 6,
     "note": "As a university student Stephen argues aesthetics on the steps and along the paths of the Green, sharpening his theory of beauty against friends like Cranly. In these debates he declares he will not serve church, country or family, and will forge in exile the uncreated conscience of his race. The college is where the boy becomes a self-appointed artist, ready to leave Ireland.",
     "sources": [
       {

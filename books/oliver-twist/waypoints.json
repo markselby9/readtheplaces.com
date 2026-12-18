@@ -120,5 +120,31 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "chertsey-maylie-house",
+    "name": "Chertsey: the Maylies' house",
+    "progressLabel": "Chertsey, Chapter 22",
+    "character": "oliver",
+    "coords": [-0.5038, 51.3923],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "Dickens names Chertsey, the Surrey market town where Sikes and Toby Crackit take Oliver for the robbery; the Maylies' house itself is fictional, so the pin sits on the town, far outside the book's London setting.",
+    "quoteAnchor": "they soon arrived at Chertsey",
+    "passage": "They crossed the bridge, and kept on towards the lights which he had seen before. They were at no great distance off; and, as they walked pretty briskly, they soon arrived at Chertsey.",
+    "note": "Sikes and Toby Crackit drag Oliver through the night to the little Surrey town of Chertsey, to break into the Maylies' house — the robbery that will end with Oliver shot and taken in by the very people he was sent to rob. Dickens turns the quiet market town into the hinge of the novel: the crime fails, Oliver is nursed back to health in the house he tried to rob, and the respectable world that has pursued him at last takes him in.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Oliver Twist, Chapter XXII",
+        "url": "https://www.gutenberg.org/ebooks/730"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Chertsey, Surrey, the market town south-west of London",
+        "url": "https://en.wikipedia.org/wiki/Chertsey"
+      }
+    ],
+    "editorialStatus": "draft"
   }
 ]

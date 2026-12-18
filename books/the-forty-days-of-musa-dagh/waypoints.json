@@ -50,6 +50,27 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "antioch-ottoman-base",
+    "name": "Antioch, the Ottoman base",
+    "progressLabel": "The power on the plain",
+    "character": "gabriel",
+    "coords": [36.1641, 36.2026],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The Ottoman forces that besiege the mountain gather on the plain toward Antioch, the old city of the region; sited on modern Antakya, at the edge of the book's coastal setting.",
+    "reference": "Book 2",
+    "note": "Down on the plain toward Antioch, the Ottoman power gathers its troops and guns for the assault on the mountain, the state machinery that has ordered the deportations and now means to finish the resistance. Werfel sets the ancient city, once the seat of empires, as the base of the force besieging the villagers, and the plain between it and Musa Dagh as the ground where the siege is decided.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The Forty Days of Musa Dagh, Wikipedia, on the 1915 resistance",
+        "url": "https://en.wikipedia.org/wiki/The_Forty_Days_of_Musa_Dagh"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 3,
+    "outsideSetting": true
+  },
+  {
     "id": "the-plateau-camp",
     "name": "The plateau camp",
     "progressLabel": "Book 2",
@@ -58,8 +79,8 @@
     "placeCertainty": "inferred",
     "certaintyNote": "On the plateau the villagers build a camp of huts, an improvised town of the besieged; sited on the real heights of Musa Dagh, the exact camp the novel's own.",
     "reference": "Book 2",
-    "order": 3,
-    "note": "The priest Ter Haigasun holds the little mountain republic together through hunger, quarrels and despair, its council, its altar and its dwindling stores. Werfel makes the camp a whole society under siege, its unity and its fractures, its faith and its fear, the moral centre of the epic.",
+    "order": 4,
+    "note": "The priest Ter Haigasun holds the little mountain republic together through hunger, quarrels and despair, its council, its altar and its dwindling stores. Werfel makes the camp a whole society under siege, its unity and its fractures, its faith and its fear, the moral centre of the epic, and the priest's steady authority the thing that keeps five thousand people from breaking.",
     "sources": [
       {
         "kind": "guide",
@@ -78,7 +99,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "As the defenders' strength gives out, French warships patrolling the eastern Mediterranean see their signal and take the survivors off the shore below Musa Dagh; the coast is the real one beneath the mountain.",
     "reference": "Book 3",
-    "order": 4,
+    "order": 5,
     "note": "At the last extremity, with ammunition and food nearly gone, the besieged raise a great banner and light fires on the shore, and French naval vessels answer and evacuate the survivors to safety in Egypt. The sea, which had seemed only a wall at their backs, becomes the road of deliverance, and Gabriel's French wife Juliette part of the world that finally reaches them.",
     "sources": [
       {
@@ -98,7 +119,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The plain below the mountain, toward Antioch, is Ottoman-held ground where the deportations proceed and death waits; sited on the real lowland between Musa Dagh and Antakya.",
     "reference": "Book 3",
-    "order": 5,
+    "order": 6,
     "note": "Gabriel's son Stephan, half his father's and half his French mother's, ventures down from the mountain onto the deadly plain and is caught and killed, the future the family hoped for destroyed. Gabriel himself, choosing to remain when the others are saved, dies alone on the mountain, the book closing on the terrible cost of even a victorious resistance.",
     "sources": [
       {

@@ -52,6 +52,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "white-horse-cellar-piccadilly",
+    "name": "The White Horse Cellar, Piccadilly",
+    "progressLabel": "The Bath journey",
+    "character": "pickwick",
+    "coords": [-0.1414, 51.5072],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names the White Horse Cellar in Piccadilly as the starting point of the Bath coach; the inn stood at the corner of Arlington Street, on the site of the present Ritz Hotel, which this marks.",
+    "reference": "Chapter 35",
+    "order": 2.5,
+    "note": "The Pickwickians set out for Bath from the White Horse Cellar in Piccadilly, the great coaching office on the site of the present Ritz, where Mr Pickwick arrives far too early and waits in the travellers' room, the last resort of human dejection. It is the novel's best picture of the coaching age: the yard, the bustle, the twelve-hour run to Bath, and a hero who treats a coach journey like an expedition.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The Ritz London, 150 Piccadilly, on the site of the White Horse Cellar"
+      },
+      {
+        "kind": "external",
+        "ref": "The Inns and Taverns of Pickwick, B. W. Matz"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "bath-pump-room",
     "name": "The Pump Room, Bath",
     "progressLabel": "Chapter 35",

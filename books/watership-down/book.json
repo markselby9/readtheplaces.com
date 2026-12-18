@@ -2,8 +2,14 @@
   "author": "Richard Adams",
   "center": [-1.292, 51.31],
   "characters": {
-    "bigwig": { "color": "#6B3A1F", "name": "Bigwig" },
-    "hazel": { "color": "#2E5D3A", "name": "Hazel" }
+    "bigwig": {
+      "color": "#6B3A1F",
+      "name": "Bigwig"
+    },
+    "hazel": {
+      "color": "#2E5D3A",
+      "name": "Hazel"
+    }
   },
   "id": "watership-down",
   "orderingKey": "chapter",
@@ -24,7 +30,7 @@
     "bbox": [-1.36, 51.21, -1.23, 51.41],
     "city": "Newbury",
     "country": "GB",
-    "note": "A group of rabbits flee their doomed warren near Newbury and seek a new home on Watership Down in Hampshire."
+    "note": "A group of rabbits flee their doomed warren near Newbury and seek a new home on Watership Down in Hampshire. The journey runs from Sandleford Warren across the River Enborne and the common, south to the high chalk ridge of Watership Down itself, with raids on Nuthanger Farm and a desperate rescue from the police-state warren of Efrafa; Adams mapped the route on real Berkshire and Hampshire ground, and the rabbits' country is walkable still."
   },
   "sourcing": "cited",
   "title": "Watership Down",

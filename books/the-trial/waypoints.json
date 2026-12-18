@@ -25,6 +25,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "prague-burstners-room",
+    "name": "Fräulein Bürstner's room, in the lodging house",
+    "progressLabel": "Chapter 1",
+    "character": "burstner",
+    "coords": [14.425, 50.088],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Fräulein Bürstner lives in the same boarding house as K., in the room across the landing; the house itself is fictional and given no address, so this shares the lodging-house pin in the Old Town.",
+    "reference": "Chapter 1",
+    "order": 2,
+    "note": "On the evening of his arrest K. waits up to speak to his neighbour Fräulein Bürstner, a typist who comes home late, and tells her what happened that morning. She is the first person he confides in, and the room across the landing becomes the one place in the house where the case is talked about like ordinary news — until she moves out, and the case follows him anyway.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The Trial, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Trial"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Old Town, Prague, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Old_Town_(Prague)"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "prague-the-bank",
     "name": "The Bank where K. is chief clerk",
     "progressLabel": "Chapter 2",
@@ -33,7 +58,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The Bank is unnamed and fictional. Kafka worked for an insurance institute in central Prague, and the novel's Bank has the same feel of a large office in the commercial heart of the city; anchored here in the New Town business district.",
     "reference": "Chapter 2",
-    "order": 2,
+    "order": 3,
     "note": "K. holds a senior post at a bank, and clings to it as proof that he is a serious, respectable man. As the case spreads, the office stops being a refuge: he finds the warders being flogged in a lumber room off his own corridor, the trial leaking into the one place he thought was solid.",
     "sources": [
       {
@@ -58,8 +83,58 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The court convenes in an attic of a shabby tenement in a poor suburb. No real address is given; anchored to Zizkov, the working-class Prague district of exactly such crowded apartment blocks, as the kind of place Kafka had in mind.",
     "reference": "Chapter 3",
-    "order": 3,
+    "order": 4,
     "note": "Summoned without a time, K. searches a poor suburb and finds the court sitting in an attic reached through a family's flat, the air thick and the public benches full. The law here has no marble and no dignity; it lives in the top rooms of a slum, which is the joke and the horror at once.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The Trial, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Trial"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Zizkov, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/%C5%BDi%C5%BEkov"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "prague-hulds-house",
+    "name": "The lawyer Huld's house",
+    "progressLabel": "Chapter 6",
+    "character": "huld",
+    "coords": [14.424, 50.086],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Huld's house is fictional and given no address; K. is taken there by his uncle, and the lawyer receives clients from his bed in a dark, airless room. Sited in the Old Town as the kind of grand, gloomy house the novel implies.",
+    "reference": "Chapter 6",
+    "order": 5,
+    "note": "K.'s uncle brings him to Huld, an old advocate who has defended men against the court for years and claims to know its officials. The lawyer works from his bed in a room full of books and stale air, with his housekeeper Leni watching every visitor. Huld promises little and delivers less, and K. keeps coming back — the court, it turns out, is best approached through waiting rooms, not arguments.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "The Trial, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Trial"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Old Town, Prague, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Old_Town_(Prague)"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "prague-titorellis-studio",
+    "name": "Titorelli's attic studio",
+    "progressLabel": "Chapter 7",
+    "character": "josefK",
+    "coords": [14.449, 50.088],
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Titorelli the painter keeps a hot attic studio in the same poor quarter as the court offices; no address is given, so this marks the same tenement district, a short walk from the court's attic.",
+    "reference": "Chapter 7",
+    "order": 6,
+    "note": "On the painter Titorelli's advice K. climbs to a stifling attic where the court painter works, painting the same judge's portrait over and over. Titorelli lays out K.'s three ways out: real acquittal, which never happens; ostensible acquittal, which is only provisional; and protraction, the endless dragging-out of the case. It is the clearest account of the law the book ever gives, and it offers no escape at all.",
     "sources": [
       {
         "kind": "guide",
@@ -83,7 +158,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The cathedral is unnamed. As the great cathedral of Kafka's Prague, St Vitus inside the Castle is the natural real-world model for the empty, darkening church where K. meets the prison chaplain; anchored to it here.",
     "reference": "Chapter 9",
-    "order": 4,
+    "order": 7,
     "note": "Sent to show a foreign client the sights, K. waits alone in a vast, darkening cathedral until a chaplain calls him by name from the pulpit. There he hears the parable of the man who waits his whole life at a door of the Law that was meant only for him, and was always about to close.",
     "sources": [
       {
@@ -108,7 +183,7 @@
     "placeCertainty": "inspired_by",
     "certaintyNote": "The execution is set in a small stone quarry beyond the last houses. Prague had working quarries on its western slopes below Strahov; this point stands for that edge-of-town waste ground where the novel ends.",
     "reference": "Chapter 10",
-    "order": 5,
+    "order": 8,
     "note": "On the eve of his thirty-first birthday two men in frock coats collect K. and walk him out to a quarry at the city's edge. He offers no fight; the book closes with him dying, as he thinks, like a dog, and the shame of it outliving him.",
     "sources": [
       {

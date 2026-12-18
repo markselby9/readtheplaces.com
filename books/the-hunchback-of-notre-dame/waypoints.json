@@ -75,6 +75,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "falourdel-house-pont-saint-michel",
+    "name": "Falourdel's house, Pont Saint-Michel",
+    "progressLabel": "The rendezvous",
+    "character": "phoebus",
+    "coords": [2.3446, 48.854],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel places Falourdel's house at the end of the Pont Saint-Michel, the bridge to the Île de la Cité; the house itself is the novel's own, so this marks the real bridge where it stood.",
+    "reference": "Book 7, ch. 7-8",
+    "order": 3.5,
+    "note": "Phoebus arranges to meet Esmeralda in a rented room in the old woman Falourdel's house at the end of the Pont Saint-Michel, a squalid lodging where he means to seduce her. Frollo, who has paid for the room, hides in the cupboard and watches; when he stabs Phoebus in a jealous rage, Esmeralda is left standing over the body, and the charge of murder and witchcraft that destroys her is made.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Pont Saint-Michel, Paris",
+        "url": "https://en.wikipedia.org/wiki/Pont_Saint-Michel"
+      },
+      {
+        "kind": "external",
+        "ref": "The Hunchback of Notre-Dame, Book 7 summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "the-parvis",
     "name": "The sanctuary",
     "progressLabel": "The rescue",

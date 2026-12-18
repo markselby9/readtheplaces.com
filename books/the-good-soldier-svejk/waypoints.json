@@ -34,7 +34,7 @@
     "certaintyNote": "Švejk is meant to travel to his regiment's garrison at České Budějovice (Budweis) in South Bohemia, a real city; he serves there as batman to the harassed Lieutenant Lukáš.",
     "reference": "Book 2",
     "order": 2,
-    "note": "Attached as servant to the decent, long-suffering Lieutenant Lukáš, Švejk turns every order into chaos with perfect willingness. The garrison at Budějovice is where the army's absurd bureaucracy and Švejk's literal-minded compliance grind against each other most productively.",
+    "note": "Attached as servant to the decent, long-suffering Lieutenant Lukáš, Švejk turns every order into chaos with perfect willingness. The garrison at Budějovice is where the army's absurd bureaucracy and Švejk's literal-minded compliance grind against each other most productively, and where the novel's comedy of orders obeyed to the letter does its sharpest work against the machinery of war.",
     "sources": [
       {
         "kind": "heritage",
@@ -45,6 +45,31 @@
         "kind": "guide",
         "ref": "The Good Soldier Švejk, Wikipedia, on Lieutenant Lukáš",
         "url": "https://en.wikipedia.org/wiki/The_Good_Soldier_%C5%A0vejk"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
+    "id": "tabor-anabasis",
+    "name": "Tábor, the anabasis begins",
+    "progressLabel": "Book 2",
+    "character": "svejk",
+    "coords": [14.6587, 49.4142],
+    "outsideSetting": true,
+    "placeCertainty": "explicit",
+    "certaintyNote": "The novel names Tábor as the town from which Švejk begins his walk to Budějovice; this marks the real town.",
+    "reference": "Book 2",
+    "order": 2.5,
+    "note": "On his anabasis, Švejk sets out on foot from Tábor toward Budějovice, walking the wrong way round Bohemia with perfect confidence and asking the way at every village. The town is the starting point of the novel's most famous march: a soldier who cannot be lost because he never knew where he was going, and an army that cannot catch him because it is looking in the wrong direction.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Tábor",
+        "url": "https://en.wikipedia.org/wiki/Tábor"
+      },
+      {
+        "kind": "external",
+        "ref": "The Good Soldier Švejk, plot summary"
       }
     ],
     "editorialStatus": "reviewed"

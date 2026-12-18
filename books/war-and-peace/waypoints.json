@@ -124,5 +124,31 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "berezina-crossing-retreat",
+    "name": "The Berezina crossing, the retreat from Moscow",
+    "progressLabel": "Volume IV",
+    "character": "napoleon",
+    "coords": [28.525, 54.2301],
+    "placeCertainty": "explicit",
+    "outsideSetting": true,
+    "certaintyNote": "Tolstoy names the Berezina, the river Napoleon crosses in the disastrous retreat from Moscow in November 1812; pinned on the river at Borisov, where the crossing was fought, deliberately outside the book's Russia bbox.",
+    "reference": "Volume IV",
+    "order": 6,
+    "note": "After the burning of Moscow, Napoleon's Grande Armée straggles west through snow and hunger, and at the Berezina the retreat nearly becomes a rout, with the army fighting its way across a half-frozen river under Russian guns. Tolstoy uses the crossing as the proof of his argument: no general's genius decided the campaign, only the cold, the hunger and the will of ordinary soldiers.",
+    "sources": [
+      {
+        "kind": "heritage",
+        "ref": "Saint Petersburg",
+        "url": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Battle of Berezina, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Berezina"
+      }
+    ],
+    "editorialStatus": "reviewed"
   }
 ]

@@ -70,6 +70,30 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "brideshead-chapel",
+    "name": "The chapel at Brideshead",
+    "reference": "Book One",
+    "character": "charles",
+    "coords": [-0.9058, 54.1214],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The chapel stands in the grounds of the house the novel's Brideshead is drawn from, Castle Howard. The pin shares the house's ground, since the novel never separates the two.",
+    "note": "The chapel at Brideshead is where the novel's Catholic thread is kept alive: the sanctuary lamp burning through the years of neglect, the altar Charles restores, and the deathbed where Lord Marchmain makes the sign of the cross. It is the book's still centre, and the lamp still burns when Charles returns at the end.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Brideshead Revisited, Book One and the Epilogue: the chapel and the sanctuary lamp"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Castle Howard, the model for Brideshead",
+        "url": "https://en.wikipedia.org/wiki/Castle_Howard"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 4,
+    "progressLabel": "Book One"
+  },
+  {
     "id": "venice-grand-canal",
     "name": "Lord Marchmain's palazzo, Venice",
     "progressLabel": "Book One",
@@ -79,7 +103,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "Waugh sets the scene in a palazzo on the Grand Canal without naming it; this marks a representative point on the canal in Venice, well outside the book's English setting.",
     "reference": "Book One",
-    "order": 4,
+    "order": 5,
     "note": "During the long vacation the two young men travel out to Venice, where Sebastian's exiled father keeps a palazzo and a mistress and lives the expatriate life he has chosen over his wife and religion. The Venetian interlude, all heat and water and easy pleasure, is the high point of the friendship before the shadows gather.",
     "sources": [
       {
@@ -99,7 +123,7 @@
     "placeCertainty": "inferred",
     "certaintyNote": "Marchmain House is a fictional town house, placed by the novel in St James's with Green Park below its windows. Sited at Bridgewater House on Cleveland Row, the grand mansion later used to stand in for it on screen.",
     "reference": "Book Two",
-    "order": 5,
+    "order": 6,
     "note": "The Flytes' London house, overlooking Green Park, is the setting for the family's society season and, later, for its slow break-up as the great mansion is sold and pulled down. Waugh gives it no real address, but its position in aristocratic St James's matches the run of private palaces there, of which Bridgewater House is the surviving type.",
     "sources": [
       {

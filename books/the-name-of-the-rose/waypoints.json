@@ -1,5 +1,30 @@
 [
   {
+    "id": "sacra-di-san-michele",
+    "name": "Sacra di San Michele (the abbey's model)",
+    "progressLabel": "The model",
+    "character": "william",
+    "coords": [7.343, 45.098],
+    "outsideSetting": true,
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "Eco drew the abbey of The Name of the Rose from the Sacra di San Michele in Piedmont; this marks the real abbey as the model, not the setting itself.",
+    "reference": "The abbey's model",
+    "order": 0.5,
+    "note": "Eco's abbey, the mountain-top monastery where William and Adso spend seven days among murder, manuscripts and a labyrinthine library, was modelled on the Sacra di San Michele, the abbey that stands on its crag above the Susa valley in Piedmont. The real abbey gives the fictional one its silhouette: a great stone pile on a height, reached by a long climb, with the plain far below.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Sacra di San Michele",
+        "url": "https://en.wikipedia.org/wiki/Sacra_di_San_Michele"
+      },
+      {
+        "kind": "external",
+        "ref": "The Name of the Rose, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "the-abbey",
     "name": "The abbey",
     "progressLabel": "First day",

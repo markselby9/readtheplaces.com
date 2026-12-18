@@ -1,5 +1,28 @@
 [
   {
+    "id": "red-center",
+    "name": "The Red Center (the Rachel and Leah Center)",
+    "progressLabel": "The Republic of Gilead",
+    "character": "offred",
+    "coords": [-71.1106, 42.3749],
+    "placeCertainty": "inferred",
+    "certaintyNote": "The novel sets the Red Center, the Rachel and Leah Center, in a former high school in Cambridge, without naming the school; this marks a real Cambridge school building as a representative site for it.",
+    "reference": "Night and Birth Day sections (Offred's memories of the training centre)",
+    "order": 0.5,
+    "note": "Before she is posted to the Commander's house, Offred is trained at the Red Center, a former school turned into a re-education centre where the Aunts drill the future Handmaids in scripture, obedience and fear. Everything she endures later was rehearsed here, in a gymnasium full of cots, under the eyes of women who had already learned to enforce the new order.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Cambridge Rindge and Latin School, Cambridge, Massachusetts"
+      },
+      {
+        "kind": "external",
+        "ref": "The Handmaid's Tale, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "harvard-square",
     "name": "Harvard Square",
     "progressLabel": "The Republic of Gilead",
@@ -34,7 +57,7 @@
     "certaintyNote": "Atwood, a Radcliffe graduate, placed the seat of Gilead's power on the Harvard campus she knew. The enclosed Yard reads through the novel as the regime's fortified core.",
     "reference": "Gilead compound scenes",
     "order": 2,
-    "note": "The old university enclosure becomes the heart of the new order, its gates and buildings turned over to the state. What was a place of study is remade into a compound of offices, ceremonies and control.",
+    "note": "The old university enclosure becomes the heart of the new order, its gates and buildings turned over to the state. What was a place of study is remade into a compound of offices, ceremonies and control, and Offred passes its walls on her daily walk, measuring how completely the world she knew has been taken over by men who now use its learning against her.",
     "sources": [
       {
         "kind": "guide",
@@ -59,7 +82,7 @@
     "certaintyNote": "The novel's Wall is the real brick wall along Massachusetts Avenue at the edge of Harvard Yard, renamed and repurposed. Atwood set Gilead in the Cambridge she knew, so this marks a point on that wall.",
     "reference": "The Wall scenes",
     "order": 3,
-    "note": "Along the avenue the regime hangs the bodies of the executed on the old campus wall as a warning to the town. Atwood took a real brick perimeter, topped with wire and glass, and made it Gilead's public scaffold.",
+    "note": "Along the avenue the regime hangs the bodies of the executed on the old campus wall as a warning to the town. Atwood took a real brick perimeter, topped with wire and glass, and made it Gilead's public scaffold, the sight Offred must pass each day on her walk to the shops, a reminder that the new order writes its laws on the bodies of those who defy it.",
     "sources": [
       {
         "kind": "guide",

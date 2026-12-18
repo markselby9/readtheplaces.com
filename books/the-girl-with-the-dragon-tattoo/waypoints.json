@@ -123,5 +123,30 @@
       }
     ],
     "editorialStatus": "reviewed"
+  },
+  {
+    "id": "sandhamn-cabin",
+    "name": "Blomkvist's summer cabin, Sandhamn",
+    "progressLabel": "Part 6",
+    "character": "blomkvist",
+    "coords": [18.9178, 59.2878],
+    "outsideSetting": true,
+    "placeCertainty": "inspired_by",
+    "certaintyNote": "The novel gives Blomkvist a summer cabin in Sandhamn, out in the Stockholm archipelago, inherited from his family; the cabin itself is the novel's own, so this marks the real island village where it stands.",
+    "reference": "Part 6, the epilogue",
+    "order": 6,
+    "note": "Disgraced and out of Stockholm, Blomkvist retreats to the small summer cabin he inherited in Sandhamn, out in the archipelago, and there he writes the book that will expose Wennerström. The island is his refuge from the city and the case alike, a quiet place at the water's edge where the investigation finally becomes a manuscript.",
+    "sources": [
+      {
+        "kind": "guide",
+        "ref": "Sandhamn, Stockholm archipelago",
+        "url": "https://en.wikipedia.org/wiki/Sandhamn"
+      },
+      {
+        "kind": "external",
+        "ref": "The Girl with the Dragon Tattoo, plot summary"
+      }
+    ],
+    "editorialStatus": "reviewed"
   }
 ]

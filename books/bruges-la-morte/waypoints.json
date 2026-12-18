@@ -50,6 +50,29 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "minnewater-lake-of-love",
+    "name": "The Minnewater, Lake of Love",
+    "reference": "The walks through the city",
+    "character": "hugues",
+    "coords": [3.224, 51.1995],
+    "placeCertainty": "explicit",
+    "note": "The Minnewater, the Lake of Love, is the still water at the edge of the old town where Hugues walks with his grief, the swans drifting on the surface that gives the novel its stillness. It is Bruges at its most dead and most beautiful at once: the lake the city keeps like a mirror, and the place where Hugues's mourning turns, fatally, toward Jane.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "Bruges-la-Morte: Hugues's walks to the Minnewater"
+      },
+      {
+        "kind": "heritage",
+        "ref": "Minnewater, Bruges",
+        "url": "https://en.wikipedia.org/wiki/Minnewater"
+      }
+    ],
+    "editorialStatus": "reviewed",
+    "order": 3,
+    "progressLabel": "The walks"
+  },
+  {
     "id": "church-of-our-lady",
     "name": "The Church of Our Lady",
     "progressLabel": "Chapter 4",
@@ -58,7 +81,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The great churches of Bruges and their perpetual bells, above all the Church of Our Lady with its towering spire, pervade the novel; they are real and central to the city's devout, funereal atmosphere.",
     "reference": "Chapter 4",
-    "order": 3,
+    "order": 4,
     "note": "The tolling of the Bruges bells and the piety embodied in the pious old servant Barbe surround Hugues with reminders of death and duty. The churches make the whole town a kind of vast tomb, and sharpen the guilt of his living passion for the dancer against his dead wife's memory.",
     "sources": [
       {
@@ -83,7 +106,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The Béguinage of Bruges, the real walled enclosure of the Beguines, appears as an emblem of withdrawal and mortification; its silence and white-clad women haunt the book's mood.",
     "reference": "Chapter 6",
-    "order": 4,
+    "order": 5,
     "note": "The hushed courts of the Béguinage, with their bowed, silent women, offer Hugues an image of the renunciation he cannot manage, torn between mourning and desire. The enclosure is the pure form of the dead city, a place where life has been given over entirely to grief and prayer.",
     "sources": [
       {
@@ -108,7 +131,7 @@
     "placeCertainty": "explicit",
     "certaintyNote": "The climax comes during the Procession of the Holy Blood, which winds through the Markt below the great Belfry of Bruges; both the belfry and the annual procession are real fixtures of the city.",
     "reference": "Chapter 15",
-    "order": 5,
+    "order": 6,
     "note": "As the Procession of the Holy Blood passes below the belfry, the dancer Jane, mocking the relic of the dead wife's hair, provokes Hugues past endurance, and he strangles her with that very plait. The sacred pageant and the private murder collide in the market square, grief curdled at last into death.",
     "sources": [
       {
