@@ -1,0 +1,25 @@
+{
+  "id": "watership-down",
+  "title": "Watership Down",
+  "author": "Richard Adams",
+  "published": 1972,
+  "orderingKey": "chapter",
+  "sourcing": "cited",
+  "center": [-1.3242, 51.402],
+  "zoom": 12.5,
+  "setting": {
+    "city": "Newbury",
+    "country": "GB",
+    "note": "A group of rabbits flee their doomed warren near Newbury and seek a new home on Watership Down in Hampshire.",
+    "bbox": [-1.353, 51.367, -1.288, 51.415]
+  },
+  "rights": {
+    "originalWork": "TODO: confirm. In copyright. Richard Adams, 1972. Mapped as a cited work: no text stored, no passages reproduced.",
+    "translation": null,
+    "textSource": "None stored. A cited book reproduces no text.",
+    "textSourceUrl": "TODO: a link to the publisher or an authoritative edition, for reference only.",
+    "territoryNotes": "Locations and original commentary only. No reproduction of the copyrighted text, in any territory.",
+    "attribution": "Watership Down, Richard Adams (1972). Locations mapped by Read the Places; not affiliated with or endorsed by the author or publisher."
+  },
+  "characters": {}
+}
