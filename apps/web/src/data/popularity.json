@@ -120,8 +120,8 @@
     "views": 589159
   },
   "atonement": {
-    "article": "Atonement",
-    "views": 27862
+    "article": "Atonement (novel)",
+    "views": 202236
   },
   "balzac-and-the-little-chinese-seamstress": {
     "article": "Balzac and the Little Chinese Seamstress",
@@ -238,6 +238,10 @@
   "crime-and-punishment": {
     "article": "Crime and Punishment",
     "views": 827003
+  },
+  "cruising": {
+    "article": "Cruising",
+    "views": 7127
   },
   "cry-the-beloved-country": {
     "article": "Cry, the Beloved Country",
@@ -429,7 +433,7 @@
   },
   "half-of-a-yellow-sun": {
     "article": "Half of a Yellow Sun",
-    "views": 100522
+    "views": 92106
   },
   "hamnet": {
     "article": "Hamnet (novel)",
@@ -536,8 +540,8 @@
     "views": 110124
   },
   "justine": {
-    "article": "Justine",
-    "views": 3184
+    "article": "Justine (de Sade novel)",
+    "views": 118026
   },
   "kartography": {
     "article": "Kamila Shamsie",
@@ -833,7 +837,7 @@
   },
   "red-sorghum": {
     "article": "Red Sorghum (novel)",
-    "views": 20435
+    "views": 20013
   },
   "rickshaw-boy": {
     "article": "Rickshaw Boy",
@@ -1189,7 +1193,7 @@
   },
   "the-handmaids-tale": {
     "article": "The Handmaid's Tale",
-    "views": 1193075
+    "views": 1286351
   },
   "the-heart-of-the-matter": {
     "article": "The Heart of the Matter",
@@ -1241,7 +1245,7 @@
   },
   "the-issa-valley": {
     "article": "The Issa Valley",
-    "views": 0
+    "views": 49
   },
   "the-jungle": {
     "article": "The Jungle",
@@ -1593,7 +1597,7 @@
   },
   "things-fall-apart": {
     "article": "Things Fall Apart",
-    "views": 363487
+    "views": 369793
   },
   "this-earth-of-mankind": {
     "article": "This Earth of Mankind",
@@ -1645,7 +1649,7 @@
   },
   "under-the-yoke": {
     "article": "Under the Yoke",
-    "views": 6435
+    "views": 6280
   },
   "vanity-fair": {
     "article": "Vanity Fair (novel)",
@@ -1674,6 +1678,10 @@
   "washington-square": {
     "article": "Washington Square (novel)",
     "views": 27046
+  },
+  "watership-down": {
+    "article": "Watership Down",
+    "views": 419387
   },
   "we-the-drowned": {
     "article": "Carsten Jensen",
