@@ -1,0 +1,34 @@
+{
+  "author": "John Williams",
+  "center": [-91.55, 38.6],
+  "characters": {
+    "william-stoner": {
+      "color": "#6B4A2B",
+      "name": "William Stoner"
+    }
+  },
+  "id": "stoner",
+  "orderingKey": "chapter",
+  "palette": {
+    "accent": "#6B4A2B",
+    "note": "Dry Missouri earth, for the farm Stoner leaves and the life he measures against it. A cited book's colour is not a quotation, because we store no text."
+  },
+  "published": 1965,
+  "rights": {
+    "attribution": "Stoner, John Williams (1965). Locations mapped by Read the Places; not affiliated with or endorsed by the author or publisher.",
+    "originalWork": "In copyright. John Williams, 1965. Mapped as a cited work: no text stored, no passages reproduced.",
+    "territoryNotes": "Locations and original commentary only. No reproduction of the copyrighted text, in any territory.",
+    "textSource": "None stored. A cited book reproduces no text.",
+    "textSourceUrl": "https://en.wikipedia.org/wiki/Stoner_(novel)",
+    "translation": null
+  },
+  "setting": {
+    "bbox": [-93.05, 37.95, -90.05, 39.05],
+    "city": "Columbia",
+    "country": "US",
+    "note": "William Stoner leaves his parents' worn-out farm near Booneville in 1910 to study agriculture at the University of Missouri, falls for literature instead, and never really leaves Columbia again. The novel's geography is deliberately small: the farm he escapes, the campus that becomes his whole world, Edith's St. Louis, one Christmas in the Ozarks, and the house in Columbia where the marriage, the daughter and the long disappointments play out."
+  },
+  "sourcing": "cited",
+  "title": "Stoner",
+  "zoom": 7
+}

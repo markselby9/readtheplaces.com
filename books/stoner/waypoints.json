@@ -1,0 +1,170 @@
+[
+  {
+    "certaintyNote": "Williams spells the village Booneville and puts the farm fifteen miles from it, some forty miles from Columbia; the real river town of Boonville, west of Columbia on the old Kansas City road, matches the name and the corridor. The farm itself is unplaced, so the pin sits in the farmland outside Boonville.",
+    "character": "william-stoner",
+    "coords": [-92.93, 38.92],
+    "editorialStatus": "reviewed",
+    "id": "the-farm-near-booneville",
+    "name": "The farm near Booneville",
+    "note": "Stoner is born in 1891 on this small, arid farm, the only child of parents already worn down by working it, and from childhood his days are chores: milking, slopping pigs, gathering eggs. It is the life he is expected to inherit, and the measure of endurance against which everything after it is quietly judged.",
+    "order": 1,
+    "placeCertainty": "inferred",
+    "progressLabel": "Ch. I",
+    "reference": "Chapter I",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Stoner, Chapter I"
+      },
+      {
+        "kind": "guide",
+        "ref": "Booneville (Stoner) — place analysis",
+        "url": "https://www.jasonsooter.com/places/booneville-(stoner)"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The University of Missouri is named outright, and Stoner walks past the Columns of Francis Quadrangle to his classes and later his office in Jesse Hall; the pin marks the quadrangle at the historic heart of the campus.",
+    "character": "william-stoner",
+    "coords": [-92.3289, 38.9461],
+    "editorialStatus": "reviewed",
+    "id": "university-of-missouri",
+    "name": "University of Missouri — Francis Quadrangle",
+    "note": "Stoner arrives in 1910 to study agriculture, working for his keep on a cousin's farm, until Archer Sloane's English course and a Shakespeare sonnet reroute his life into literature. He stays for a master's, a doctorate and nearly four decades of teaching; the campus becomes less his workplace than his entire world.",
+    "order": 2,
+    "placeCertainty": "explicit",
+    "progressLabel": "Ch. I",
+    "reference": "Chapter I",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Stoner, Chapter I"
+      },
+      {
+        "kind": "guide",
+        "ref": "Show Me Mizzou, A quiet classic",
+        "url": "https://showme.missouri.edu/2023/a-quiet-classic/"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "St. Louis is named as Edith Bostwick's home and her banker father's city; the novel gives no address, so the pin marks the city itself.",
+    "character": "william-stoner",
+    "coords": [-90.1979, 38.6273],
+    "editorialStatus": "reviewed",
+    "id": "st-louis",
+    "name": "St. Louis — the Bostwicks",
+    "note": "Stoner courts Edith, the fragile daughter of a St. Louis banker, with a haste that alarms everyone, and travels here to be questioned about his finances before her parents consent to the marriage. St. Louis stays the novel's elsewhere: Edith retreats to it, and decades later his daughter Grace settles there and drifts into drink.",
+    "order": 3,
+    "placeCertainty": "explicit",
+    "progressLabel": "Ch. IV",
+    "reference": "Chapter IV",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Stoner, Chapter IV"
+      },
+      {
+        "kind": "guide",
+        "ref": "Stoner (novel), Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stoner_(novel)"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The novel places the Stoners first in a shabby Columbia apartment and later in a house, without naming a street; the pin marks the older residential streets west of the campus, where a junior professor of the period would have lived.",
+    "character": "william-stoner",
+    "coords": [-92.345, 38.952],
+    "editorialStatus": "reviewed",
+    "id": "the-columbia-house",
+    "name": "The house in Columbia",
+    "note": "Married life happens here: the honeymoon that fails, Grace's birth, Edith's long bedridden year, and the slow campaign by which she takes his study, his daughter and his peace. When Edith is away in St. Louis after her father's ruin, Stoner alone with Grace here discovers, briefly, both fatherhood and his gift for teaching.",
+    "order": 4,
+    "placeCertainty": "inferred",
+    "progressLabel": "Ch. V",
+    "reference": "Chapter V",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Stoner, Chapter V"
+      },
+      {
+        "kind": "guide",
+        "ref": "Stoner (novel), Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stoner_(novel)"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The same unplaced farm outside Boonville as the opening stop; Stoner returns to bury his parents and sells the place in early 1929, so the pin deliberately revisits the first stop rather than inventing a new spot.",
+    "character": "william-stoner",
+    "coords": [-92.93, 38.92],
+    "editorialStatus": "reviewed",
+    "id": "the-farm-sold",
+    "name": "The farm, sold",
+    "note": "Stoner comes back only for burials, and in 1929 sells the farm for a little over two thousand dollars. It is the novel's quiet severing: the land that made him, and that he was meant to work, passes out of the family, and Columbia becomes the only place he belongs to, for whatever that is worth.",
+    "order": 5,
+    "placeCertainty": "inferred",
+    "progressLabel": "1929",
+    "reference": "The farm sold, 1929",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Stoner, the farm sold"
+      },
+      {
+        "kind": "guide",
+        "ref": "Booneville (Stoner) — place analysis",
+        "url": "https://www.jasonsooter.com/places/booneville-(stoner)"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The novel names only a resort in the Ozarks for the Christmas Stoner spends with Katherine Driscoll; the pin marks the Lake of the Ozarks resort country, the region's best-known holiday ground, without claiming the exact lodge.",
+    "character": "william-stoner",
+    "coords": [-92.617, 38.145],
+    "editorialStatus": "reviewed",
+    "id": "christmas-in-the-ozarks",
+    "name": "Christmas in the Ozarks",
+    "note": "The affair with Katherine Driscoll, the young instructor whose dissertation he reads in a library carrel and cannot put down, is the one unguarded happiness of Stoner's life, and this Christmas away from Columbia is its high point. By spring Lomax's threat of scandal ends it, and Katherine leaves town without a note.",
+    "order": 6,
+    "placeCertainty": "inferred",
+    "progressLabel": "Ch. XIII",
+    "reference": "Chapter XIII",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Stoner, Chapter XIII"
+      },
+      {
+        "kind": "guide",
+        "ref": "Stoner (novel), Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stoner_(novel)"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The novel puts the retirement dinner in the Student Union; Memorial Union, built in stages from 1923, is the campus union building, so the pin marks it. Stoner's last weeks are spent at home in Columbia, a short walk west.",
+    "character": "william-stoner",
+    "coords": [-92.3253, 38.945],
+    "editorialStatus": "reviewed",
+    "id": "memorial-union",
+    "name": "Memorial Union — the retirement dinner",
+    "note": "Diagnosed with inoperable cancer, Stoner negotiates two more weeks to finish with his students, endures the retirement dinner here, and goes home to die in the little back room, holding his own book. The colleagues who held him in no particular esteem soon stop speaking of him at all, which is where the novel began.",
+    "order": 7,
+    "placeCertainty": "inferred",
+    "progressLabel": "Ch. XVII",
+    "reference": "Chapter XVII",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Stoner, Chapter XVII"
+      },
+      {
+        "kind": "guide",
+        "ref": "Show Me Mizzou, A quiet classic",
+        "url": "https://showme.missouri.edu/2023/a-quiet-classic/"
+      }
+    ]
+  }
+]
