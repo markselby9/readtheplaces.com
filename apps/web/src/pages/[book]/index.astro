@@ -101,6 +101,11 @@ const schema = [
         (!stub || book.setting.wikivoyage) && (
           <p class="actions">
             {!stub && <a href={`/${slug}/read/`}>Open the interactive map →</a>}
+            {!stub && (
+              <a href={`/${slug}.gpx`} download>
+                Download GPX ↓
+              </a>
+            )}
             {book.setting.wikivoyage && (
               <a
                 href={wikivoyageUrl(book.setting.wikivoyage)}
