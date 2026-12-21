@@ -18,9 +18,15 @@ const plate = (era: 'now' | 'then') => `/plates/${slug}/${wp.id}-${era}.webp`;
 
 const cited = book.sourcing === 'cited';
 
-const caption = historical
-  ? `${book.setting.city} today, and ${historical.name}`
-  : `${book.setting.city} today`;
+/* An outsideSetting stop is deliberately beyond the book's setting city, so
+   captioning its plate with that city is simply wrong: Lilliput, Bristol and
+   Newark were all captioned "London today". Those plates say only "Today";
+   the place name is the heading directly above. */
+const caption = wp.outsideSetting
+  ? 'Today'
+  : historical
+    ? `${book.setting.city} today, and ${historical.name}`
+    : `${book.setting.city} today`;
 
 const progress = cited
   ? wp.progressLabel

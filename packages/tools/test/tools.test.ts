@@ -1,5 +1,6 @@
+import sharp from 'sharp';
 import { describe, expect, it } from 'vitest';
-import { deg2num, tileUrl, withRetry } from '../src/tiles.ts';
+import { deg2num, isBlankTile, tileUrl, withRetry } from '../src/tiles.ts';
 import { findPlaces } from '../src/places.ts';
 import { toPlainText } from '../src/text.ts';
 
@@ -76,6 +77,38 @@ describe('tileUrl', () => {
   it('substitutes z/x/y and the retina suffix', () => {
     expect(tileUrl('https://t/{z}/{x}/{y}{r}.png', 16, 1, 2, true)).toBe('https://t/16/1/2@2x.png');
     expect(tileUrl('https://t/{z}/{x}/{y}{r}.png', 16, 1, 2, false)).toBe('https://t/16/1/2.png');
+  });
+});
+
+describe('isBlankTile', () => {
+  // Tiles as measured from Esri on 21 Dec 2026: the "Map data not yet
+  // available" placeholder is 94.1% one grey, uniform ocean is 100% one
+  // colour, and a real London street tile is 22.6% modal colour.
+  async function tile(modalFraction: number): Promise<Buffer> {
+    const size = 100;
+    const data = Buffer.alloc(size * size * 3);
+    for (let i = 0; i < size * size; i++) {
+      const modal = i < size * size * modalFraction;
+      // Non-modal pixels vary so they cannot form a second large block.
+      data[i * 3] = modal ? 204 : i % 251;
+      data[i * 3 + 1] = modal ? 204 : (i * 7) % 251;
+      data[i * 3 + 2] = modal ? 204 : (i * 13) % 251;
+    }
+    return sharp(data, { raw: { width: size, height: size, channels: 3 } })
+      .png()
+      .toBuffer();
+  }
+
+  it('calls a uniform tile blank', async () => {
+    expect(await isBlankTile(await tile(1))).toBe(true);
+  });
+
+  it('calls the placeholder-grey tile blank', async () => {
+    expect(await isBlankTile(await tile(0.941))).toBe(true);
+  });
+
+  it('calls a street tile not blank', async () => {
+    expect(await isBlankTile(await tile(0.226))).toBe(false);
   });
 });
 

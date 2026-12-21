@@ -92,13 +92,17 @@ for (const slug of slugs) {
     const [lon, lat] = wp.coords;
     const pin = book.characters[wp.character]!.color;
     return eras.map(([era, template, ink]) => async () => {
-      const buf = await renderPlate({
+      const { buffer, zoom } = await renderPlate({
         // Measured on the built page: a plate displays at 399x249 CSS pixels, so
         // at DPR 2 it needs about 800x500. We were shipping 1280x800, which is
         // more pixels than any screen can use, on the LCP element.
         lat,
         lon,
         zoom: 16,
+        // Modern plates zoom out while the centre tile is blank (Esri has
+        // no street data at z14-16 in China/Korea, or over open ocean);
+        // historical plates keep the survey's fixed zoom.
+        minZoom: era === 'now' ? 4 : undefined,
         width: 512,
         height: 320,
         template,
@@ -106,14 +110,19 @@ for (const slug of slugs) {
         pin,
       });
 
-      writeFileSync(new URL(`${wp.id}-${era}.webp`, out), buf);
-      bytes += buf.length;
+      writeFileSync(new URL(`${wp.id}-${era}.webp`, out), buffer);
+      bytes += buffer.length;
+      return zoom;
     });
   });
 
-  await runPool(tasks);
+  const zooms = await runPool(tasks);
+  const adapted = zooms.filter((z) => z < 16).length;
 
-  console.log(`  ${waypoints.length * eras.length} plates`);
+  console.log(
+    `  ${waypoints.length * eras.length} plates` +
+      (adapted > 0 ? ` (${adapted} zoomed out from blank street tiles)` : ''),
+  );
 }
 
 console.log(

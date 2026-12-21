@@ -77,6 +77,29 @@ function fetchTile(url: string): Promise<Buffer | null> {
   return withRetry(() => fetchTileOnce(url));
 }
 
+/**
+ * Is this tile effectively blank — one colour carrying no usable geography?
+ *
+ * Measured 21 Dec 2026 against Esri World Street Map, the modern plate
+ * source. Its "Map data not yet available" placeholder (served at z14–16
+ * across China and Korea, and over open ocean at z16) is 94.1% a single
+ * grey; a uniform ocean tile is 100% one colour; the centre tile of Dal
+ * Lake is 96.2% water. Real street tiles are nowhere near: London at z16
+ * is 22.6% modal colour, Beijing at z13 (the deepest Esri serves there)
+ * is 1.9%. A tile that is at least 90% one colour tells the reader
+ * nothing, so the plate zooms out until the pin has context around it.
+ */
+export async function isBlankTile(buf: Buffer): Promise<boolean> {
+  const { data, info } = await sharp(buf).raw().toBuffer({ resolveWithObject: true });
+  const counts = new Map<string, number>();
+  for (let i = 0; i < data.length; i += info.channels) {
+    const key = `${data[i]},${data[i + 1]},${data[i + 2]}`;
+    counts.set(key, (counts.get(key) ?? 0) + 1);
+  }
+  const modal = Math.max(...counts.values());
+  return modal / (info.width * info.height) >= 0.9;
+}
+
 export interface PlateOptions {
   lat: number;
   lon: number;
@@ -94,16 +117,43 @@ export interface PlateOptions {
   ink?: boolean;
   /** Hex colour of the waypoint's character. */
   pin?: string;
+  /**
+   * Zoom out from `zoom` towards this floor while the centre tile is blank
+   * (see isBlankTile). Street zoom is right for a city stop and meaningless
+   * for Lilliput or Tiananmen Square, where the tile source has no street
+   * data: those plates used to ship as grey "Map data not yet available"
+   * placeholders, or a pin alone on uniform ocean. Modern plates pass a
+   * floor; historical plates omit it, because their tile source and zoom
+   * are fixed by the survey.
+   */
+  minZoom?: number;
 }
 
-export async function renderPlate(o: PlateOptions): Promise<Buffer> {
+export async function renderPlate(o: PlateOptions): Promise<{ buffer: Buffer; zoom: number }> {
   const retina = o.retina ?? true;
   const scale = retina ? 2 : 1;
   const W = o.width * scale;
   const H = o.height * scale;
   const tsize = TILE * scale;
 
-  const [cx, cy] = deg2num(o.lat, o.lon, o.zoom);
+  // Probe the centre tile only: one fetch per zoom level stepped, and the
+  // pin sits at the centre, so a blank centre is what makes a plate
+  // useless. A probe that fails to fetch does not step — the render below
+  // then fails on its missing tiles, as it should, rather than zooming
+  // out to mask a tile-server outage.
+  let zoom = o.zoom;
+  if (o.minZoom !== undefined) {
+    while (zoom > o.minZoom) {
+      const [px, py] = deg2num(o.lat, o.lon, zoom);
+      const probe = await fetchTile(
+        tileUrl(o.template, zoom, Math.floor(px), Math.floor(py), retina),
+      );
+      if (!probe || !(await isBlankTile(probe))) break;
+      zoom--;
+    }
+  }
+
+  const [cx, cy] = deg2num(o.lat, o.lon, zoom);
   const x0 = cx * tsize - W / 2;
   const y0 = cy * tsize - H / 2;
 
@@ -115,7 +165,7 @@ export async function renderPlate(o: PlateOptions): Promise<Buffer> {
   const requests: Promise<{ buf: Buffer | null; left: number; top: number }>[] = [];
   for (let tx = tx0; tx <= tx1; tx++) {
     for (let ty = ty0; ty <= ty1; ty++) {
-      const url = tileUrl(o.template, o.zoom, tx, ty, retina);
+      const url = tileUrl(o.template, zoom, tx, ty, retina);
       requests.push(
         fetchTile(url).then((buf) => ({
           buf,
@@ -134,7 +184,7 @@ export async function renderPlate(o: PlateOptions): Promise<Buffer> {
   const missing = fetched.filter((t) => t.buf === null).length;
   if (missing > 0) {
     throw new Error(
-      `${missing}/${fetched.length} tiles missing for ${o.template} at ${o.lat},${o.lon} z${o.zoom}. ` +
+      `${missing}/${fetched.length} tiles missing for ${o.template} at ${o.lat},${o.lon} z${zoom}. ` +
         'Refusing to ship a plate with blank regions.',
     );
   }
@@ -184,5 +234,5 @@ export async function renderPlate(o: PlateOptions): Promise<Buffer> {
       .toBuffer();
   }
 
-  return sharp(buf).webp({ quality: 82, effort: 6 }).toBuffer();
+  return { buffer: await sharp(buf).webp({ quality: 82, effort: 6 }).toBuffer(), zoom };
 }
