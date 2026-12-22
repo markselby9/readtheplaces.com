@@ -126,3 +126,13 @@ test('the sitemap lists every book and city', async ({ request }) => {
   expect(xml).toContain('/ulysses/');
   expect(xml).toContain('/places/london/');
 });
+
+test('the reader is noindexed and out of the sitemap', async ({ page, request }) => {
+  // /book/read/ duplicates the book page behind an interactive map. Asking
+  // search engines to rank both splits the signal; the book page is canonical.
+  await page.goto('/mrs-dalloway/read/');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+
+  const res = await request.get('/sitemap-0.xml');
+  expect(await res.text()).not.toContain('/read/');
+});

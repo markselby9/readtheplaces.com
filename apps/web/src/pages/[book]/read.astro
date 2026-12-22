@@ -19,6 +19,7 @@ const groups = stopGroups(waypoints);
   description={`Move through the ${waypoints.length} places of ${book.title} in the order the novel visits them.`}
   accent={accentOf(book)}
   ogImage={`/og/${slug}.png`}
+  noindex
 >
   {/* The only island in the site. Everything else ships zero JavaScript. */}
   <Reader client:load book={book} groups={groups} />

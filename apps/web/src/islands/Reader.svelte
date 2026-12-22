@@ -362,8 +362,14 @@
     background: var(--ink-3);
     box-shadow: 0 1px 5px rgb(0 0 0 / 0.32);
     cursor: pointer;
+    /* Never transition or set `transform` here: MapLibre positions a marker by
+       rewriting its inline transform on every map move, so a transform
+       transition makes pins lag and drift off their places while zooming or
+       panning, and a stylesheet transform is overridden by the inline one
+       anyway. The standalone `scale` property composes with MapLibre's
+       transform instead of fighting it. */
     transition:
-      transform 0.25s var(--ease),
+      scale 0.25s var(--ease),
       background 0.25s var(--ease);
   }
   /* The dot is 15px; the tap target must be 44. An invisible ring extends the
@@ -375,7 +381,7 @@
     border-radius: 50%;
   }
   :global(.pin:hover) {
-    transform: scale(1.35);
+    scale: 1.35;
   }
   :global(.pin.visited) {
     background: var(--c);
@@ -383,7 +389,7 @@
   }
   :global(.pin.active) {
     background: var(--c);
-    transform: scale(1.5);
+    scale: 1.5;
     box-shadow:
       0 0 0 5px color-mix(in srgb, var(--c) 22%, transparent),
       0 2px 10px rgb(0 0 0 / 0.35);

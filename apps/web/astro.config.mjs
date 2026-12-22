@@ -10,7 +10,13 @@ export default defineConfig({
   // zero JavaScript, which is what makes the walk pages indexable and fast.
   output: 'static',
 
-  integrations: [svelte(), sitemap()],
+  integrations: [
+    svelte(),
+    // The reader (/book/read/) is the interactive twin of the book page, not
+    // separate content: it carries noindex and stays out of the sitemap, so
+    // the book page is the one URL search engines are asked to rank.
+    sitemap({ filter: (page) => !page.endsWith('/read/') }),
+  ],
   build: { inlineStylesheets: 'auto' },
   devToolbar: { enabled: false },
 });
