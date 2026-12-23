@@ -1,14 +1,14 @@
-import type { LoadedBook } from './books';
+import { settingCities, type LoadedBook } from './books';
 
 /**
- * Browse facets: country, author and era.
+ * Browse facets: city, country, author and era.
  *
- * The home page and the per-city hubs answer "where". These group the same books
- * the other two ways a reader asks for them: who wrote it, and when. Each facet
- * gets its own landing page so there is a real URL to link and to rank.
+ * These group the same books the ways a reader asks for them: where, who wrote
+ * it, and when. Each facet gets its own landing page so there is a real URL to
+ * link and to rank.
  */
 
-/** Slug for a free-text value (author name, era label). Cities have their own. */
+/** Slug for a free-text value (city, author name, era label). */
 export function slugify(value: string): string {
   return value
     .toLowerCase()
@@ -78,4 +78,12 @@ export function byEra(books: LoadedBook[]): Facet[] {
     const label = centuryLabel(b.book.published);
     return [[slugify(label), label]];
   }).sort((a, b) => centuryOrder(a.label) - centuryOrder(b.label));
+}
+
+export function byCity(books: LoadedBook[]): Facet[] {
+  // A book joins the hub for its primary city and for every `aka` city its
+  // places reach, so the real Perm and Staraya Russa each get a page.
+  return collect(books, (b) =>
+    [...new Set(settingCities(b.book))].map((city) => [slugify(city), city] as [string, string]),
+  ).sort((a, b) => a.label.localeCompare(b.label));
 }

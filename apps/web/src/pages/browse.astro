@@ -1,8 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { allBooks, settingCities } from '../lib/books';
-import { byAuthor, byCountry, byEra } from '../lib/facets';
-import { slugifyCity } from './places/[city].astro';
+import { byAuthor, byCountry, byEra, slugify } from '../lib/facets';
 import { breadcrumbSchema } from '../lib/structured-data';
 
 const books = await allBooks();
@@ -73,7 +72,7 @@ const groups = [
           {
             cities.map((c) => (
               <li>
-                <a href={`/places/${slugifyCity(c)}/`}>{c}</a>
+                <a href={`/places/${slugify(c)}/`}>{c}</a>
               </li>
             ))
           }

@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { accentOf, allBooks, isStub, settingCities } from '../lib/books';
 import { websiteSchema } from '../lib/structured-data';
-import { slugifyCity } from './places/[city].astro';
+import { slugify } from '../lib/facets';
 import popularity from '../data/popularity.json';
 
 const books = await allBooks();
@@ -121,7 +121,7 @@ const schema = [websiteSchema(mapped.length, cities.length)];
           {
             cityLinks.map((c) => (
               <li data-search={c.toLowerCase()}>
-                <a href={`/places/${slugifyCity(c)}/`}>{c}</a>
+                <a href={`/places/${slugify(c)}/`}>{c}</a>
               </li>
             ))
           }

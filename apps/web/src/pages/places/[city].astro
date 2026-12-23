@@ -1,42 +1,24 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { accentOf, allBooks, isStub, settingCities, type LoadedBook } from '../../lib/books';
+import { accentOf, allBooks, isStub, type LoadedBook } from '../../lib/books';
+import { byCity } from '../../lib/facets';
 import { breadcrumbSchema, citySchema } from '../../lib/structured-data';
 
 /**
  * A hub page per city.
  *
- * Six novels are set in London and four in Paris. Somebody searching for
- * "literary places in London" wants all six, not one, and there was nowhere on
+ * Many novels share a city — London and Paris above all. Somebody searching
+ * for "literary places in London" wants all of them, not one, and there was nowhere on
  * the site that answered that. These pages are the answer, and they also give
  * the book pages something to be linked from, which is the whole reason internal
  * linking exists.
  */
 
-export function slugifyCity(city: string): string {
-  return city
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
-
 export async function getStaticPaths() {
   const books = await allBooks();
-
-  const byCity = new Map<string, LoadedBook[]>();
-  for (const b of books) {
-    // A book joins the hub for its primary city and for every `aka` city its
-    // places reach, so the real Perm and Staraya Russa each get a page.
-    for (const key of settingCities(b.book)) {
-      byCity.set(key, [...(byCity.get(key) ?? []), b]);
-    }
-  }
-
-  return [...byCity.entries()].map(([city, list]) => ({
-    params: { city: slugifyCity(city) },
-    props: { city, books: list },
+  return byCity(books).map((f) => ({
+    params: { city: f.slug },
+    props: { city: f.label, books: f.books },
   }));
 }
 
@@ -57,12 +39,17 @@ const schema = [
   citySchema(city, country, books),
   breadcrumbSchema([
     { name: 'Read the Places', url: '/' },
-    { name: city, url: `/places/${slugifyCity(city)}/` },
+    { name: city, url: `/places/${Astro.params.city}/` },
   ]),
 ];
 ---
 
-<Base title={title} description={description} schema={schema}>
+<Base
+  title={title}
+  description={description}
+  ogImage={`/og/places/${Astro.params.city}.png`}
+  schema={schema}
+>
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb">
       <a href="/">Read the Places</a>

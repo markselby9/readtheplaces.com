@@ -111,6 +111,24 @@ test('an author hub shares as a rich card, not bare text', async ({ page, reques
   expect(res.headers()['content-type']).toContain('image/png');
 });
 
+test('a city hub shares as a rich card, not bare text', async ({ page, request }) => {
+  // City hubs are the search landing pages; they were the last hub type with
+  // no og:image, so a shared /places/… link previewed as plain text.
+  await page.goto('/places/london/');
+
+  const og = page.locator('meta[property="og:image"]');
+  await expect(og).toHaveCount(1);
+  await expect(og).toHaveAttribute('content', /\/og\/places\/london\.png$/);
+  await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute(
+    'content',
+    'summary_large_image',
+  );
+
+  const res = await request.get(new URL((await og.getAttribute('content'))!).pathname);
+  expect(res.ok()).toBe(true);
+  expect(res.headers()['content-type']).toContain('image/png');
+});
+
 test('robots.txt points at the sitemap', async ({ request }) => {
   const res = await request.get('/robots.txt');
   expect(res.ok()).toBe(true);
