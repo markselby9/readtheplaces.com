@@ -38,7 +38,12 @@ const schema = [
 ];
 ---
 
-<Base title={title} description={description} schema={schema}>
+<Base
+  title={title}
+  description={description}
+  schema={schema}
+  ogImage={`/og/countries/${Astro.params.country}.png`}
+>
   <BrowseList
     kicker={`${books.length} book${books.length === 1 ? '' : 's'}`}
     lead="Books set in"

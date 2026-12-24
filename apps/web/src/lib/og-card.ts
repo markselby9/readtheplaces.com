@@ -1,5 +1,5 @@
 /**
- * The link-preview card shared by hub pages (authors, cities).
+ * The link-preview card shared by hub pages (authors, cities, countries, eras).
  *
  * A hub is a share surface: somebody sends "literary places in London" to a
  * friend, and a bare URL in a chat window is a wasted impression. The card is
@@ -17,6 +17,12 @@ export interface OgCard {
   subtitle: string;
   /** Accent bar colour, from a book on the hub. */
   accent: string;
+}
+
+/** Counts line under the rule; stub-only hubs invite adoption instead. */
+export function hubCardSubtitle(places: number, books: number, noun: string): string {
+  if (places === 0) return 'Listed and open for adoption';
+  return `${places} real place${places === 1 ? '' : 's'} across ${books} ${noun}${books === 1 ? '' : 's'}`;
 }
 
 const escapeXml = (s: string) =>

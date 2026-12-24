@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { emphasisSize, ogCardSvg } from '../src/lib/og-card.ts';
+import { emphasisSize, hubCardSubtitle, ogCardSvg } from '../src/lib/og-card.ts';
 
 describe('ogCardSvg', () => {
   it('sets the hub name large with its counts under the rule', () => {
@@ -30,5 +30,19 @@ describe('ogCardSvg', () => {
     expect(emphasisSize('London')).toBe(80);
     expect(emphasisSize('Cold Mountain, North Carolina')).toBeLessThan(80);
     expect(emphasisSize('a'.repeat(200))).toBe(40);
+  });
+});
+
+describe('hubCardSubtitle', () => {
+  it('counts mapped places across every book on the hub', () => {
+    expect(hubCardSubtitle(15, 3, 'book')).toBe('15 real places across 3 books');
+  });
+
+  it('keeps the singulars for a one-place, one-book hub and honours the noun', () => {
+    expect(hubCardSubtitle(1, 1, 'novel')).toBe('1 real place across 1 novel');
+  });
+
+  it('invites adoption when nothing on the hub is mapped yet', () => {
+    expect(hubCardSubtitle(0, 2, 'book')).toBe('Listed and open for adoption');
   });
 });

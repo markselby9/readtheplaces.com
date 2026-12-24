@@ -129,6 +129,29 @@ test('a city hub shares as a rich card, not bare text', async ({ page, request }
   expect(res.headers()['content-type']).toContain('image/png');
 });
 
+test('country and era hubs share as rich cards, not bare text', async ({ page, request }) => {
+  // The last hub types with no og:image: a shared /countries/… or /eras/…
+  // link previewed as plain text while books, authors and cities had cards.
+  for (const [hub, card] of [
+    ['/countries/gb/', /\/og\/countries\/gb\.png$/],
+    ['/eras/20th-century/', /\/og\/eras\/20th-century\.png$/],
+  ] as const) {
+    await page.goto(hub);
+
+    const og = page.locator('meta[property="og:image"]');
+    await expect(og).toHaveCount(1);
+    await expect(og).toHaveAttribute('content', card);
+    await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute(
+      'content',
+      'summary_large_image',
+    );
+
+    const res = await request.get(new URL((await og.getAttribute('content'))!).pathname);
+    expect(res.ok()).toBe(true);
+    expect(res.headers()['content-type']).toContain('image/png');
+  }
+});
+
 test('robots.txt points at the sitemap', async ({ request }) => {
   const res = await request.get('/robots.txt');
   expect(res.ok()).toBe(true);

@@ -38,7 +38,12 @@ const schema = [
 ];
 ---
 
-<Base title={title} description={description} schema={schema}>
+<Base
+  title={title}
+  description={description}
+  schema={schema}
+  ogImage={`/og/eras/${Astro.params.era}.png`}
+>
   <BrowseList
     kicker={`${label}`}
     lead="Books from the"
