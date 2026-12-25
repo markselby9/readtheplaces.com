@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { emphasisSize, hubCardSubtitle, ogCardSvg } from '../src/lib/og-card.ts';
+import { adoptionSubtitle, emphasisSize, hubCardSubtitle, ogCardSvg } from '../src/lib/og-card.ts';
 
 describe('ogCardSvg', () => {
   it('sets the hub name large with its counts under the rule', () => {
@@ -44,5 +44,16 @@ describe('hubCardSubtitle', () => {
 
   it('invites adoption when nothing on the hub is mapped yet', () => {
     expect(hubCardSubtitle(0, 2, 'book')).toBe('Listed and open for adoption');
+  });
+});
+
+describe('adoptionSubtitle', () => {
+  it('counts the books waiting to be adopted', () => {
+    expect(adoptionSubtitle(12)).toBe('12 books listed and open for adoption');
+    expect(adoptionSubtitle(1)).toBe('1 book listed and open for adoption');
+  });
+
+  it('invites a proposal instead of promising zero open books', () => {
+    expect(adoptionSubtitle(0)).toBe('Propose a book that is not here yet');
   });
 });

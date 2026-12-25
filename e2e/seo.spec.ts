@@ -152,6 +152,41 @@ test('country and era hubs share as rich cards, not bare text', async ({ page, r
   }
 });
 
+test('browse, map and contribute share as rich cards, not bare text', async ({ page, request }) => {
+  // The last shareable pages with no og:image: every book and hub had a card,
+  // while these three previewed as plain text.
+  for (const [path, card] of [
+    ['/browse/', /\/og\/browse\.png$/],
+    ['/map/', /\/og\/map\.png$/],
+    ['/contribute/', /\/og\/contribute\.png$/],
+  ] as const) {
+    await page.goto(path);
+
+    const og = page.locator('meta[property="og:image"]');
+    await expect(og).toHaveCount(1);
+    await expect(og).toHaveAttribute('content', card);
+    await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute(
+      'content',
+      'summary_large_image',
+    );
+
+    const res = await request.get(new URL((await og.getAttribute('content'))!).pathname);
+    expect(res.ok()).toBe(true);
+    expect(res.headers()['content-type']).toContain('image/png');
+  }
+});
+
+test('contribute never promises open books that are not there', async ({ page }) => {
+  // With every listed book mapped, this page used to read "0 books are listed
+  // and waiting" and link to a homepage section that no longer renders.
+  await page.goto('/contribute/');
+
+  await expect(page.locator('body')).not.toContainText('0 books are listed');
+  await expect(page.locator('a[href="/#open"]')).toHaveCount(
+    (await page.locator('body').innerText()).includes('listed and waiting') ? 1 : 0,
+  );
+});
+
 test('robots.txt points at the sitemap', async ({ request }) => {
   const res = await request.get('/robots.txt');
   expect(res.ok()).toBe(true);

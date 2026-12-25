@@ -25,6 +25,12 @@ export function hubCardSubtitle(places: number, books: number, noun: string): st
   return `${places} real place${places === 1 ? '' : 's'} across ${books} ${noun}${books === 1 ? '' : 's'}`;
 }
 
+/** Contribute card line; with nothing listed, the invitation is to propose. */
+export function adoptionSubtitle(open: number): string {
+  if (open === 0) return 'Propose a book that is not here yet';
+  return `${open} book${open === 1 ? '' : 's'} listed and open for adoption`;
+}
+
 const escapeXml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 

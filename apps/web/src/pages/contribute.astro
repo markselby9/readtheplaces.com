@@ -20,7 +20,10 @@ const schema = [
 
 <Base
   title="Add a book — Read the Places"
-  description="How to put a novel on the atlas. Adopt one of the books already listed, or propose a new one. No code required."
+  description={open.length > 0
+    ? 'How to put a novel on the atlas. Adopt one of the books already listed, or propose a new one. No code required.'
+    : 'How to put a novel on the atlas. Every listed book is mapped, so propose a new one. No code required.'}
+  ogImage="/og/contribute.png"
   schema={schema}
 >
   <div class="wrap">
@@ -44,12 +47,30 @@ const schema = [
       <section class="path">
         <p class="num">1</p>
         <h2>Adopt a book already listed</h2>
-        <p>
-          {open.length} books are listed and waiting, each chosen because it can be done: the text is
-          public domain, the city is real, and the places in it are findable. Open one and it walks you
-          through fetching the text, working the place queue, and writing an honest waypoint.
-        </p>
-        <p class="go"><a class="primary" href="/#open">Browse the {open.length} open books →</a></p>
+        {
+          open.length > 0 ? (
+            <>
+              <p>
+                {open.length} book{open.length === 1 ? ' is' : 's are'} listed and waiting, each
+                chosen because it can be done: the text is public domain, the city is real, and the
+                places in it are findable. Open one and it walks you through fetching the text,
+                working the place queue, and writing an honest waypoint.
+              </p>
+              <p class="go">
+                <a class="primary" href="/#open">
+                  Browse the {open.length} open book{open.length === 1 ? '' : 's'} →
+                </a>
+              </p>
+            </>
+          ) : (
+            <p>
+              None are waiting right now: every book on the atlas is mapped. When a new one is
+              listed it appears here, chosen because it can be done — the text is public domain, the
+              city is real, and the places in it are findable. Until then, the way in is to propose
+              a book below.
+            </p>
+          )
+        }
       </section>
 
       <section class="path">
