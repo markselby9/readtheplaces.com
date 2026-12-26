@@ -26,6 +26,17 @@ export function hubCardSubtitle(places: number, books: number, noun: string): st
 }
 
 /** Contribute card line; with nothing listed, the invitation is to propose. */
+/**
+ * Homepage card line: the whole atlas in one line — places, books and cities,
+ * the same three counts the homepage colophon leads with.
+ */
+export function atlasSubtitle(places: number, books: number, cities: number): string {
+  return (
+    `${places} real place${places === 1 ? '' : 's'} in ${books} book${books === 1 ? '' : 's'} ` +
+    `across ${cities} ${cities === 1 ? 'city' : 'cities'}`
+  );
+}
+
 export function adoptionSubtitle(open: number): string {
   if (open === 0) return 'Propose a book that is not here yet';
   return `${open} book${open === 1 ? '' : 's'} listed and open for adoption`;

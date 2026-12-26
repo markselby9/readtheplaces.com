@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { adoptionSubtitle, emphasisSize, hubCardSubtitle, ogCardSvg } from '../src/lib/og-card.ts';
+import {
+  adoptionSubtitle,
+  atlasSubtitle,
+  emphasisSize,
+  hubCardSubtitle,
+  ogCardSvg,
+} from '../src/lib/og-card.ts';
 
 describe('ogCardSvg', () => {
   it('sets the hub name large with its counts under the rule', () => {
@@ -55,5 +61,15 @@ describe('adoptionSubtitle', () => {
 
   it('invites a proposal instead of promising zero open books', () => {
     expect(adoptionSubtitle(0)).toBe('Propose a book that is not here yet');
+  });
+});
+
+describe('atlasSubtitle', () => {
+  it('counts places, books and cities in one line', () => {
+    expect(atlasSubtitle(2396, 426, 298)).toBe('2396 real places in 426 books across 298 cities');
+  });
+
+  it('keeps the singulars, city included', () => {
+    expect(atlasSubtitle(1, 1, 1)).toBe('1 real place in 1 book across 1 city');
   });
 });

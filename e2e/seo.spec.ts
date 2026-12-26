@@ -152,10 +152,14 @@ test('country and era hubs share as rich cards, not bare text', async ({ page, r
   }
 });
 
-test('browse, map and contribute share as rich cards, not bare text', async ({ page, request }) => {
-  // The last shareable pages with no og:image: every book and hub had a card,
-  // while these three previewed as plain text.
+test('home, browse, map and contribute share as rich cards, not bare text', async ({
+  page,
+  request,
+}) => {
+  // The site pages: browse, map and contribute once previewed as plain text,
+  // and the homepage borrowed the Mrs Dalloway card, previewing as one novel.
   for (const [path, card] of [
+    ['/', /\/og\/home\.png$/],
     ['/browse/', /\/og\/browse\.png$/],
     ['/map/', /\/og\/map\.png$/],
     ['/contribute/', /\/og\/contribute\.png$/],

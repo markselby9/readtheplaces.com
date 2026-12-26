@@ -1,7 +1,13 @@
 import sharp from 'sharp';
-import { accentOf, allBooks, DEFAULT_ACCENT, isStub } from './books';
+import { accentOf, allBooks, DEFAULT_ACCENT, isStub, settingCities } from './books';
 import type { Facet } from './facets';
-import { adoptionSubtitle, hubCardSubtitle, ogCardSvg, type OgCard } from './og-card';
+import {
+  adoptionSubtitle,
+  atlasSubtitle,
+  hubCardSubtitle,
+  ogCardSvg,
+  type OgCard,
+} from './og-card';
 
 /**
  * The link-preview card for a browse hub (author, city, country, era).
@@ -41,18 +47,28 @@ export async function hubCardResponse(
 }
 
 /**
- * The three site pages that are not a book or a hub — browse, the whole-atlas
- * map, and contribute — share as rich cards too. No single book owns these
+ * The site pages that are not a book or a hub — the homepage, browse, the
+ * whole-atlas map, and contribute — share as rich cards too. The homepage
+ * used to borrow the Mrs Dalloway card, so a shared link previewed as that
+ * one novel rather than the atlas. No single book owns these
  * pages, so they take the default ink accent, and their counts come from the
  * same corpus the pages themselves render.
  */
-export async function siteCardResponse(page: 'browse' | 'map' | 'contribute'): Promise<Response> {
+export async function siteCardResponse(
+  page: 'home' | 'browse' | 'map' | 'contribute',
+): Promise<Response> {
   const books = await allBooks();
   const mapped = books.filter((b) => !isStub(b));
   const places = mapped.reduce((n, b) => n + b.waypoints.length, 0);
   const atlas = hubCardSubtitle(places, mapped.length, 'book');
+  const cities = new Set(mapped.flatMap((b) => settingCities(b.book))).size;
 
   const card = {
+    home: {
+      lead: 'A book you can',
+      emphasis: 'walk through',
+      subtitle: atlasSubtitle(places, mapped.length, cities),
+    },
     browse: { lead: 'Browse', emphasis: 'the atlas', subtitle: atlas },
     map: { lead: 'Every place,', emphasis: 'one map', subtitle: atlas },
     contribute: {
