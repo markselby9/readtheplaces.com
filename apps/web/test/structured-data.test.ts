@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { serializeJsonLd } from '../src/lib/structured-data.ts';
+import { mapSchema, serializeJsonLd } from '../src/lib/structured-data.ts';
 
 /**
  * JSON-LD is written into an inline <script> with set:html, so JSON.stringify
@@ -18,5 +18,20 @@ describe('serializeJsonLd', () => {
   it('still parses back to the original object', () => {
     const obj = { a: 1, name: 'x</script>y', nested: { b: '<b>note</b>' } };
     expect(JSON.parse(serializeJsonLd(obj))).toEqual(obj);
+  });
+});
+
+/**
+ * /map/ was the one indexable page with no structured data: a full-viewport
+ * island a search engine could not file as anything. It now describes itself
+ * as the Map it is, with counts taken from the corpus, never typed by hand.
+ */
+describe('mapSchema', () => {
+  it('describes the atlas as a Map with corpus counts', () => {
+    const schema = mapSchema(2396, 426);
+    expect(schema['@type']).toBe('Map');
+    expect(schema.url).toBe('https://readtheplaces.com/map/');
+    expect(schema.description).toContain('2,396 real places from 426 novels');
+    expect(schema.isPartOf).toEqual({ '@id': 'https://readtheplaces.com/#website' });
   });
 });

@@ -79,6 +79,28 @@ export function websiteSchema(bookCount: number, cityCount: number): Json {
   };
 }
 
+/**
+ * The whole-atlas map page. It was the one indexable page with no structured
+ * data at all: a full-viewport island, so a search engine saw a title, a
+ * description and nothing it could file. schema.org has a Map type for
+ * exactly this; the counts come from the corpus at build time, like every
+ * other number on the site.
+ */
+export function mapSchema(placeCount: number, bookCount: number): Json {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Map',
+    '@id': `${SITE}/map/#map`,
+    url: `${SITE}/map/`,
+    name: 'The whole atlas — every place in every mapped novel',
+    description: `${placeCount.toLocaleString('en-GB')} real places from ${bookCount} novels on one map. Each pin opens its book, read in the order the story visits them.`,
+    inLanguage: 'en',
+    isAccessibleForFree: true,
+    license: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    isPartOf: { '@id': `${SITE}/#website` },
+  };
+}
+
 export function breadcrumbSchema(trail: Array<{ name: string; url: string }>): Json {
   return {
     '@context': 'https://schema.org',

@@ -1,16 +1,41 @@
 ---
 import Base from '../layouts/Base.astro';
 import Atlas from '../islands/Atlas.svelte';
+import { allBooks, isStub } from '../lib/books';
+import { breadcrumbSchema, mapSchema } from '../lib/structured-data';
+
+const mapped = (await allBooks()).filter((b) => !isStub(b));
+const places = mapped.reduce((n, b) => n + b.waypoints.length, 0);
+
+const schema = [
+  mapSchema(places, mapped.length),
+  breadcrumbSchema([
+    { name: 'Read the Places', url: '/' },
+    { name: 'Map', url: '/map/' },
+  ]),
+];
 ---
 
 <Base
   title="The whole atlas — Read the Places"
-  description="Every real place from every mapped novel on one map. Click a pin to read its book in the order the story happens."
+  description={`Every real place from every mapped novel on one map: ${places.toLocaleString('en-GB')} places across ${mapped.length} books. Click a pin to read its book in the order the story happens.`}
   ogImage="/og/map.png"
   ogType="website"
+  schema={schema}
 >
-  {/* Like the reader, this is a full-viewport map island; the rest of the site ships no JS. */}
-  <Atlas client:load />
+  {
+    /* Like the reader, this is a full-viewport map island; the rest of the site ships no JS.
+      The heading is visually hidden because the map is the page, but the page
+      still needs one: without it the skip link pointed nowhere and a screen
+      reader (or a search engine) got a canvas and a caption. */
+  }
+  <main id="main">
+    <h1 class="visually-hidden">
+      The whole atlas: {places.toLocaleString('en-GB')} real places from {mapped.length} novels on one
+      map
+    </h1>
+    <Atlas client:load />
+  </main>
 </Base>
 
 <style is:global>

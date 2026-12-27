@@ -180,6 +180,22 @@ test('home, browse, map and contribute share as rich cards, not bare text', asyn
   }
 });
 
+test('the atlas map has a heading, a main landmark and Map structured data', async ({ page }) => {
+  // /map/ is a full-viewport island: it shipped with no h1, no #main (so the
+  // skip link pointed nowhere) and no JSON-LD — the one indexable page a
+  // search engine could not file as anything.
+  await page.goto('/map/');
+
+  await expect(page.locator('main#main')).toHaveCount(1);
+  await expect(page.locator('h1')).toHaveCount(1);
+  await expect(page.locator('h1')).toContainText('real places');
+
+  const blocks = await jsonLd(page);
+  const types = blocks.map((b) => (b as { '@type': string })['@type']);
+  expect(types).toContain('Map');
+  expect(types).toContain('BreadcrumbList');
+});
+
 test('contribute never promises open books that are not there', async ({ page }) => {
   // With every listed book mapped, this page used to read "0 books are listed
   // and waiting" and link to a homepage section that no longer renders.
