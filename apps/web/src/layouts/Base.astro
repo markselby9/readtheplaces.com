@@ -31,6 +31,8 @@ const {
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const og = ogImage ? new URL(ogImage, Astro.site) : undefined;
 const repo = 'https://github.com/markselby9/readtheplaces.com';
+const here = Astro.url.pathname;
+const current = (path: string) => (here === path ? 'page' : undefined);
 ---
 
 <!doctype html>
@@ -100,9 +102,9 @@ const repo = 'https://github.com/markselby9/readtheplaces.com';
         </form>
         <nav aria-label="Primary">
           <a href="/#mapped">Books</a>
-          <a href="/map/">Map</a>
-          <a href="/browse/">Browse</a>
-          <a href="/contribute/">Add a book</a>
+          <a href="/map/" aria-current={current('/map/')}>Map</a>
+          <a href="/browse/" aria-current={current('/browse/')}>Browse</a>
+          <a href="/contribute/" aria-current={current('/contribute/')}>Add a book</a>
         </nav>
       </div>
     </header>

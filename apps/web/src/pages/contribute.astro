@@ -39,13 +39,15 @@ const schema = [
       <p class="standfirst">
         The software is a weekend; the dataset is the asset. The most valuable work here needs no
         code. You read a novel you already love, and answer, for a dozen of its places, the one
-        question a machine cannot: why does this place matter?
+        question a machine cannot: why does this place matter? Proposing and correcting happen
+        through GitHub issues, so you will need a free GitHub account; mapping a book is roughly an
+        evening's reading and note-taking.
       </p>
     </header>
 
     <main id="main" class="paths">
-      <section class="path">
-        <p class="num">1</p>
+      <section class:list={['path', { muted: open.length === 0 }]}>
+        <p class="num" aria-hidden="true">1</p>
         <h2>Adopt a book already listed</h2>
         {
           open.length > 0 ? (
@@ -74,7 +76,7 @@ const schema = [
       </section>
 
       <section class="path">
-        <p class="num">2</p>
+        <p class="num" aria-hidden="true">2</p>
         <h2>Propose a book that is not here</h2>
         <p>There are two kinds, and they are mapped differently.</p>
         <dl class="kinds">
@@ -100,7 +102,7 @@ const schema = [
       </section>
 
       <section class="path">
-        <p class="num">3</p>
+        <p class="num" aria-hidden="true">3</p>
         <h2>Fix something that is wrong</h2>
         <p>
           A coordinate in the wrong place, a certainty that should read <em>inferred</em>, a rights
@@ -111,7 +113,7 @@ const schema = [
       </section>
 
       <section class="path">
-        <p class="num">4</p>
+        <p class="num" aria-hidden="true">4</p>
         <h2>What happens next</h2>
         <p>
           Mark Feng, the maintainer, reads every proposal and every pull request. A good proposal
@@ -203,6 +205,12 @@ const schema = [
   }
   .go .primary:hover {
     background: var(--accent);
+  }
+  .path.muted {
+    opacity: 0.72;
+  }
+  .path.muted h2 {
+    font-size: var(--step-1);
   }
   .depth {
     margin-top: var(--s7);

@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { accentOf, allBooks, isStub, settingCities } from '../lib/books';
 import { websiteSchema } from '../lib/structured-data';
-import { slugify } from '../lib/facets';
+import { countryName, slugify } from '../lib/facets';
 import popularity from '../data/popularity.json';
 
 const books = await allBooks();
@@ -58,10 +58,14 @@ const schema = [websiteSchema(mapped.length, cities.length)];
           <dt>Places mapped</dt>
           <dd>{places}</dd>
         </div>
-        <div>
-          <dt>Open for adoption</dt>
-          <dd>{open.length}</dd>
-        </div>
+        {
+          open.length > 0 && (
+            <div>
+              <dt>Open for adoption</dt>
+              <dd>{open.length}</dd>
+            </div>
+          )
+        }
       </dl>
     </header>
 
@@ -89,13 +93,16 @@ const schema = [websiteSchema(mapped.length, cities.length)];
             mapped.map(({ slug, book, waypoints }) => (
               <li
                 style={`--accent: ${accentOf(book)}`}
-                data-search={`${book.title} ${book.author} ${book.setting.city} ${book.setting.country}`.toLowerCase()}
+                data-search={`${book.title} ${book.author} ${settingCities(book).join(' ')} ${countryName(book.setting.country)} ${book.setting.country}`.toLowerCase()}
                 data-popularity={viewsOf(slug)}
                 data-places={waypoints.length}
                 data-year={book.published ?? 0}
                 data-title={book.title.toLowerCase()}
               >
-                <a href={`/${slug}/`}>
+                <a
+                  href={`/${slug}/`}
+                  aria-label={`${book.title} by ${book.author}, set in ${book.setting.city}, ${waypoints.length} places mapped`}
+                >
                   <span class="meta">
                     {book.setting.city} · {book.published} ·{' '}
                     <span
@@ -172,7 +179,7 @@ const schema = [websiteSchema(mapped.length, cities.length)];
             <ul class="books stubs">
               {open.map(({ slug, book }) => (
                 <li
-                  data-search={`${book.title} ${book.author} ${book.setting.city} ${book.setting.country}`.toLowerCase()}
+                  data-search={`${book.title} ${book.author} ${settingCities(book).join(' ')} ${countryName(book.setting.country)} ${book.setting.country}`.toLowerCase()}
                 >
                   <a href={`/${slug}/`}>
                     <span class="meta">
@@ -366,7 +373,7 @@ const schema = [websiteSchema(mapped.length, cities.length)];
   }
   .sortbar select {
     font-family: var(--sans);
-    font-size: var(--step--1);
+    font-size: max(var(--step--1), 16px);
     color: var(--ink);
     background: var(--paper-2);
     border: 1px solid var(--rule);
@@ -389,7 +396,7 @@ const schema = [websiteSchema(mapped.length, cities.length)];
   .books {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
     gap: var(--s4);
     padding: 0;
   }

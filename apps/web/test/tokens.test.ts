@@ -50,3 +50,21 @@ describe('design tokens', () => {
     });
   }
 });
+
+describe('font faces', () => {
+  // The preloads in Base.astro once pointed at files no @font-face ever
+  // declared, so the whole site rendered in fallback fonts. Guard the pairing.
+  it('declares every family the tokens name', () => {
+    for (const family of [
+      'Literata',
+      'Literata Fallback',
+      'Atkinson Hyperlegible',
+      'Atkinson Fallback',
+    ]) {
+      expect(css).toContain(`font-family: '${family}'`);
+    }
+    expect(css.match(/@font-face/g)?.length).toBeGreaterThanOrEqual(6);
+    expect(css).toContain("url('/fonts/literata-normal.woff2')");
+    expect(css).toContain("url('/fonts/atkinson-normal.woff2')");
+  });
+});

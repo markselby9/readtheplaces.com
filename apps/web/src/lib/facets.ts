@@ -1,4 +1,7 @@
 import { settingCities, type LoadedBook } from './books';
+import { surnameKey } from './names';
+
+export { surnameKey } from './names';
 
 /**
  * Browse facets: city, country, author and era.
@@ -68,7 +71,7 @@ export function byCountry(books: LoadedBook[]): Facet[] {
 
 export function byAuthor(books: LoadedBook[]): Facet[] {
   return collect(books, (b) => [[slugify(b.book.author), b.book.author]]).sort((a, b) =>
-    a.label.localeCompare(b.label),
+    surnameKey(a.label).localeCompare(surnameKey(b.label)),
   );
 }
 

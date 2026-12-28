@@ -57,7 +57,10 @@ const open = books.filter(isStub);
           <ul class="books">
             {mapped.map(({ slug, book, waypoints }) => (
               <li style={`--accent: ${accentOf(book)}`}>
-                <a href={`/${slug}/`}>
+                <a
+                  href={`/${slug}/`}
+                  aria-label={`${book.title} by ${book.author}, set in ${book.setting.city}, ${waypoints.length} places mapped`}
+                >
                   <span class="meta">
                     {book.setting.city} · {book.published} ·{' '}
                     <span
@@ -147,7 +150,7 @@ const open = books.filter(isStub);
   .books {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
     gap: var(--s4);
     padding: 0;
     margin-bottom: var(--s8);

@@ -1,3 +1,49 @@
+/* The fonts. Literata (variable, optical size + weight) is what the novel is
+   set in; Atkinson Hyperlegible is the apparatus. These @font-face rules were
+   missing while Base.astro preloaded the files, so the site silently rendered
+   in Georgia/system-ui and ~120 KB was preloaded for nothing. The named
+   fallbacks carry metric overrides so the swap does not reflow the page. */
+@font-face {
+  font-family: 'Literata';
+  src: url('/fonts/literata-normal.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Literata';
+  src: url('/fonts/literata-italic.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Literata Fallback';
+  src: local('Georgia');
+  size-adjust: 102%;
+  ascent-override: 92%;
+  descent-override: 24%;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  src: url('/fonts/atkinson-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  src: url('/fonts/atkinson-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Atkinson Fallback';
+  src: local('system-ui'), local('Segoe UI'), local('Roboto');
+  size-adjust: 96%;
+}
+
 /* Read the Places: design tokens.
 
    The page is a page of a book that happens to contain a living map. Paper,
@@ -56,6 +102,9 @@
 
 html {
   scroll-behavior: smooth;
+}
+[id] {
+  scroll-margin-top: 5rem;
 }
 
 body {
@@ -541,18 +590,29 @@ blockquote::after {
   border-bottom-color: var(--accent);
 }
 
-@media (max-width: 460px) {
-  .site-nav .wrap {
-    flex-direction: column;
-    align-items: stretch;
-    gap: var(--s2);
+@media (max-width: 640px) {
+  /* Under 16px, iOS Safari zooms the page when the field takes focus. */
+  .nav-search input {
+    font-size: 16px;
   }
-  .nav-search {
-    max-width: none;
-    margin-inline: 0;
+}
+@media (max-width: 460px) {
+  /* Brand + links on one row, search full-width beneath: two rows of sticky
+     chrome, not three. */
+  .site-nav .wrap {
+    flex-wrap: wrap;
+    gap: var(--s1) var(--s4);
+    padding-block: var(--s2);
   }
   .site-nav nav {
+    margin-left: auto;
     gap: var(--s4);
+  }
+  .nav-search {
+    order: 3;
+    flex-basis: 100%;
+    max-width: none;
+    margin-inline: 0;
   }
 }
 

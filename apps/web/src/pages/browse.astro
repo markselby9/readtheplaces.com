@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-import { allBooks, settingCities } from '../lib/books';
-import { byAuthor, byCountry, byEra, slugify } from '../lib/facets';
+import { allBooks } from '../lib/books';
+import { byAuthor, byCity, byCountry, byEra } from '../lib/facets';
 import { breadcrumbSchema } from '../lib/structured-data';
 
 const books = await allBooks();
@@ -9,12 +9,10 @@ const books = await allBooks();
 const countries = byCountry(books);
 const authors = byAuthor(books);
 const eras = byEra(books);
-const cities = [...new Set(books.flatMap((b) => settingCities(b.book)))].sort((a, b) =>
-  a.localeCompare(b),
-);
+const cities = byCity(books);
 
 const title = 'Browse the atlas — by country, author, era or city';
-const description = `Browse ${books.length} books across ${countries.length} countries, ${authors.length} authors and ${cities.length} cities. Every place is anchored to a line from the text.`;
+const description = `Browse ${books.length} books across ${countries.length} countries, ${authors.length} authors and ${cities.length} cities, every place labelled with how sure we are it is the right one.`;
 
 const schema = [
   breadcrumbSchema([
@@ -47,6 +45,12 @@ const groups = [
     </header>
 
     <main id="main">
+      <nav class="jump" aria-label="Browse sections">
+        <a href="#country">Country</a>
+        <a href="#author">Author</a>
+        <a href="#era">Era</a>
+        <a href="#city">City</a>
+      </nav>
       {
         groups.map((g) => (
           <section aria-labelledby={g.id}>
@@ -56,8 +60,14 @@ const groups = [
             <ul class="chips">
               {g.facets.map((f) => (
                 <li>
-                  <a href={`${g.base}/${f.slug}/`}>
-                    {f.label} <span class="count">{f.books.length}</span>
+                  <a
+                    href={`${g.base}/${f.slug}/`}
+                    aria-label={`${f.label}, ${f.books.length} book${f.books.length === 1 ? '' : 's'}`}
+                  >
+                    {f.label}{' '}
+                    <span class="count" aria-hidden="true">
+                      {f.books.length}
+                    </span>
                   </a>
                 </li>
               ))}
@@ -72,7 +82,15 @@ const groups = [
           {
             cities.map((c) => (
               <li>
-                <a href={`/places/${slugify(c)}/`}>{c}</a>
+                <a
+                  href={`/places/${c.slug}/`}
+                  aria-label={`${c.label}, ${c.books.length} book${c.books.length === 1 ? '' : 's'}`}
+                >
+                  {c.label}{' '}
+                  <span class="count" aria-hidden="true">
+                    {c.books.length}
+                  </span>
+                </a>
               </li>
             ))
           }
@@ -83,6 +101,26 @@ const groups = [
 </Base>
 
 <style>
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s2) var(--s5);
+    padding-block: var(--s4);
+    border-block: 1px solid var(--rule);
+    font-family: var(--sans);
+    font-size: var(--step--1);
+    font-weight: 600;
+  }
+  .jump a {
+    padding-block: 0.5rem;
+    color: var(--ink-2);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+  }
+  .jump a:hover {
+    color: var(--ink);
+    border-bottom-color: var(--accent);
+  }
   .crumbs {
     padding-top: var(--s6);
     font-family: var(--sans);
@@ -132,7 +170,7 @@ const groups = [
     text-decoration: none;
     border: 1px solid var(--rule);
     border-radius: 2px;
-    padding: 0.25rem 0.6rem;
+    padding: 0.55rem 0.7rem;
     transition: border-color 0.2s var(--ease);
   }
   .chips a:hover {
