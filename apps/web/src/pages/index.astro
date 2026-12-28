@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { accentOf, allBooks, isStub, settingCities } from '../lib/books';
 import { websiteSchema } from '../lib/structured-data';
 import { countryName, slugify } from '../lib/facets';
+import { heroClassicFor } from '../lib/hero';
 import popularity from '../data/popularity.json';
 
 const books = await allBooks();
@@ -19,6 +20,10 @@ const cities = [...new Set(mapped.flatMap((b) => settingCities(b.book)))];
 const places = mapped.reduce((n, b) => n + b.waypoints.length, 0);
 
 const cityLinks = [...new Set(mapped.flatMap((b) => settingCities(b.book)))].sort();
+
+// The hero walks a different classic each day, picked at build time from a
+// curated list (lib/hero.ts) — the daily rebuild rotates it, no client JS.
+const hero = heroClassicFor(new Date());
 const schema = [websiteSchema(mapped.length, cities.length)];
 ---
 
@@ -40,7 +45,7 @@ const schema = [websiteSchema(mapped.length, cities.length)];
       </p>
 
       <p class="hero-actions">
-        <a class="primary" href="/mrs-dalloway/read/">Walk Mrs Dalloway's London →</a>
+        <a class="primary" href={`/${hero.slug}/read/`}>{hero.label}</a>
         <a href="/map/">See every place on one map</a>
         <a href="#mapped">Browse {mapped.length} books ↓</a>
       </p>
