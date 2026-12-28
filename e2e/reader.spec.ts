@@ -11,10 +11,10 @@ test('the noon simultaneity fires, and does not fire at ten', async ({ page }) =
   // At ten, Clarissa's doorstep and Big Ben share a label. Same character, two
   // hundred metres apart. An early version of the reader wrongly announced that as
   // a simultaneity, because it keyed off group size instead of the data.
-  await page.getByRole('button', { name: '10:00' }).click();
+  await page.getByRole('button', { name: /Clarissa's house, Westminster \(10:00\)/ }).click();
   await expect(page.locator('.simul')).toHaveCount(0);
 
-  await page.getByRole('button', { name: '12:00' }).click();
+  await page.getByRole('button', { name: /green dress.*12:00/ }).click();
   await expect(page.locator('.simul')).toBeVisible();
   await expect(page.locator('.stops .stop')).toHaveCount(2);
   await expect(page.getByText('Westminster: the green dress')).toBeVisible();
@@ -35,7 +35,7 @@ test('both pins pulse at a declared simultaneity', async ({ page }) => {
   await page.goto('/mrs-dalloway/read/');
   await page.waitForSelector('.pin');
 
-  await page.getByRole('button', { name: '12:00' }).click();
+  await page.getByRole('button', { name: /green dress.*12:00/ }).click();
   await expect(page.locator('.pin.active.paired')).toHaveCount(4); // 2 waypoints × 2 maps
 });
 
@@ -111,4 +111,32 @@ test('the map does not fly when the reader asks for reduced motion', async ({ br
   await page.getByRole('button', { name: /Next stop/ }).click();
   await expect(page.getByRole('heading', { name: 'Victoria Street' })).toBeVisible();
   await context.close();
+});
+
+test('a coarse progress label does not collapse a book into two stops', async ({ page }) => {
+  // The Stranger's six places carry only "Part One"/"Part Two". Grouping by
+  // label made the reader offer "Stop 1 of 2" with four pins as one moment.
+  await page.goto('/the-stranger/read/');
+  await expect(page.locator('.pos')).toHaveText(/Stop 1 of 6/);
+  await expect(page.locator('.stops .stop')).toHaveCount(1);
+});
+
+test('?stop= deep-links into the reader at that place, and the URL follows', async ({ page }) => {
+  await page.goto('/the-stranger/read/?stop=beach-west-of-algiers');
+  await expect(page.getByRole('heading', { name: 'The beach beyond the bay' })).toBeVisible();
+  await expect(page.locator('.pos')).toHaveText(/Stop 4 of 6/);
+
+  await page.waitForSelector('.pin');
+  await page.getByRole('button', { name: /Next stop/ }).click();
+  await expect(page).toHaveURL(/stop=palais-de-justice-algiers/);
+});
+
+test('the wipe slider keeps its arrow keys', async ({ page }) => {
+  await page.goto('/mrs-dalloway/read/');
+  await page.waitForSelector('.pin');
+  const handle = page.getByRole('slider', { name: /Compare the modern map/ });
+  await handle.focus();
+  await page.keyboard.press('ArrowRight');
+  // Wipe moved; the stop did not.
+  await expect(page.locator('.pos')).toHaveText(/Stop 1 of/);
 });

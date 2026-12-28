@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Spine from '../../components/Spine.astro';
 import Adopt from '../../components/Adopt.astro';
-import { accentOf, allBooks, isStub, loadBook, stopGroups } from '../../lib/books';
+import { accentOf, allBooks, isStub, loadBook, settingCities, stopGroups } from '../../lib/books';
 import { slugify } from '../../lib/facets';
 import { bookSchema, breadcrumbSchema } from '../../lib/structured-data';
 import { settingLede, wikivoyageUrl } from '@rtp/schema';
@@ -21,6 +21,22 @@ const groups = stopGroups(waypoints);
 const historical = book.layers?.historical;
 
 const citySlug = slugify(book.setting.city);
+
+// Where to go next: other mapped books in the same city, then by the same
+// author. A book page used to be a dead end apart from the correction box.
+const corpus = await allBooks();
+const relatedCity = corpus
+  .filter(
+    (b) =>
+      b.slug !== slug &&
+      !isStub(b) &&
+      settingCities(b.book).some((c) => settingCities(book).includes(c)),
+  )
+  .slice(0, 4);
+const relatedAuthor = corpus
+  .filter((b) => b.slug !== slug && !isStub(b) && b.book.author === book.author)
+  .slice(0, 4);
+const hasUncertain = waypoints.some((w) => w.placeCertainty !== 'explicit');
 
 const repo = 'https://github.com/markselby9/readtheplaces.com';
 // Keep the curated issue templates (they are the contribution model); only the
@@ -97,6 +113,16 @@ const schema = [
       </dl>
 
       {
+        hasUncertain && (
+          <p class="legend">
+            A place name in <em class="legend-sample">italic with a dotted line</em> is one the book
+            does not name outright — inferred, inspired by a real place, or disputed. The note under
+            each place says why it is pinned where it is.
+          </p>
+        )
+      }
+
+      {
         (!stub || book.setting.wikivoyage) && (
           <p class="actions">
             {!stub && <a href={`/${slug}/read/`}>Open the interactive map →</a>}
@@ -126,11 +152,74 @@ const schema = [
         <Adopt slug={slug} book={book} />
       </main>
     ) : (
-      <main id="main" class="wrap timeline" data-ordering={book.orderingKey}>
-        {groups.map((group, i) => (
-          <Spine book={book} slug={slug} group={group} first={i === 0} />
-        ))}
-      </main>
+      <>
+        <div class="wrap">
+          <nav class="contents" aria-label="Places in this book, in story order">
+            <p class="contents-head">
+              {waypoints.length} places, in the order the story visits them
+            </p>
+            <ol>
+              {waypoints.map((w, i) => (
+                <li>
+                  <a href={`#${w.id}`}>
+                    <span class="n">{i + 1}</span> {w.name}
+                    <span class="contents-label">{w.progressLabel}</span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        </div>
+        <main id="main" class="wrap timeline" data-ordering={book.orderingKey}>
+          {groups.map((group, i) => (
+            <Spine book={book} slug={slug} group={group} first={i === 0} />
+          ))}
+        </main>
+      </>
+    )
+  }
+
+  {
+    !stub && (relatedCity.length > 0 || relatedAuthor.length > 0) && (
+      <aside class="wrap related" aria-label="Keep reading">
+        {relatedCity.length > 0 && (
+          <>
+            <h2>More of {book.setting.city}</h2>
+            <ul>
+              {relatedCity.map((b) => (
+                <li style={`--accent: ${accentOf(b.book)}`}>
+                  <a href={`/${b.slug}/`}>
+                    <em>{b.book.title}</em>
+                    <span>
+                      {b.book.author} · {b.waypoints.length} places →
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p class="related-more">
+              <a href={`/places/${citySlug}/`}>Every book set in {book.setting.city} →</a>
+            </p>
+          </>
+        )}
+        {relatedAuthor.length > 0 && (
+          <>
+            <h2>More by {book.author}</h2>
+            <ul>
+              {relatedAuthor.map((b) => (
+                <li style={`--accent: ${accentOf(b.book)}`}>
+                  <a href={`/${b.slug}/`}>
+                    <em>{b.book.title}</em>
+                    <span>
+                      {b.book.setting.city} · {b.waypoints.length} places →
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+      </aside>
     )
   }
 
@@ -149,6 +238,115 @@ const schema = [
 </Base>
 
 <style>
+  .legend {
+    max-width: 38rem;
+    margin-top: var(--s5);
+    font-family: var(--sans);
+    font-size: var(--step--1);
+    line-height: 1.65;
+    color: var(--ink-3);
+  }
+  .legend-sample {
+    font-style: italic;
+    text-decoration: underline dotted 1px;
+    text-underline-offset: 0.28em;
+    color: var(--ink-2);
+  }
+  .contents {
+    padding-block: var(--s6);
+    border-block: 1px solid var(--rule);
+  }
+  .contents-head {
+    font-family: var(--sans);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: var(--s4);
+  }
+  .contents ol {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: var(--s1) var(--s5);
+    padding: 0;
+  }
+  .contents a {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    padding-block: 0.45rem;
+    color: var(--ink-2);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+  .contents a:hover {
+    color: var(--ink);
+    border-bottom-color: var(--accent);
+  }
+  .contents .n {
+    flex: none;
+    width: 1.6rem;
+    font-family: var(--sans);
+    font-size: var(--step--1);
+    font-variant-numeric: tabular-nums;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .contents-label {
+    margin-left: auto;
+    flex: none;
+    font-family: var(--sans);
+    font-size: 0.68rem;
+    color: var(--ink-3);
+  }
+  .related {
+    padding-block: var(--s7) var(--s2);
+  }
+  .related h2 {
+    font-size: var(--step-2);
+    font-weight: 400;
+    margin-block: var(--s6) var(--s4);
+  }
+  .related ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: var(--s4);
+    padding: 0;
+  }
+  .related li a {
+    display: block;
+    height: 100%;
+    padding: var(--s4) var(--s5);
+    background: var(--paper-2);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--accent);
+    color: inherit;
+    text-decoration: none;
+    transition: border-color 0.2s var(--ease);
+  }
+  .related li a:hover {
+    border-color: var(--accent);
+  }
+  .related li em {
+    display: block;
+    font-size: var(--step-1);
+    line-height: 1.25;
+  }
+  .related li span {
+    display: block;
+    margin-top: var(--s2);
+    font-family: var(--sans);
+    font-size: var(--step--1);
+    color: var(--ink-3);
+  }
+  .related-more {
+    margin-top: var(--s4);
+    font-family: var(--sans);
+    font-size: var(--step--1);
+  }
   .correction {
     padding-block: var(--s6) var(--s8);
     font-family: var(--sans);

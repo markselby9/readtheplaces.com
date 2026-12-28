@@ -10,7 +10,7 @@ function loaded(over: {
   author?: string;
   city?: string;
   accent?: string;
-  waypoints?: { coords: [number, number]; name: string; certainty?: string }[];
+  waypoints?: { id?: string; coords: [number, number]; name: string; certainty?: string }[];
 }): LoadedBook {
   return {
     slug: over.slug,
@@ -20,7 +20,8 @@ function loaded(over: {
       setting: { city: over.city ?? 'London' },
       palette: over.accent ? { accent: over.accent } : undefined,
     },
-    waypoints: (over.waypoints ?? []).map((w) => ({
+    waypoints: (over.waypoints ?? []).map((w, i) => ({
+      id: w.id ?? `wp-${i}`,
       coords: w.coords,
       name: w.name,
       placeCertainty: w.certainty ?? 'explicit',
@@ -61,7 +62,14 @@ describe('waypointsFeatureCollection', () => {
         title: 'Mrs Dalloway',
         author: 'Virginia Woolf',
         city: 'London',
-        waypoints: [{ coords: [-0.1435, 51.5079], name: 'Bond Street', certainty: 'inferred' }],
+        waypoints: [
+          {
+            id: 'bond-street',
+            coords: [-0.1435, 51.5079],
+            name: 'Bond Street',
+            certainty: 'inferred',
+          },
+        ],
       }),
     ]);
     const f = fc.features[0]!;
@@ -73,7 +81,7 @@ describe('waypointsFeatureCollection', () => {
       author: 'Virginia Woolf',
       city: 'London',
       certainty: 'inferred',
-      href: '/mrs-dalloway/read/',
+      href: '/mrs-dalloway/read/?stop=bond-street',
     });
   });
 

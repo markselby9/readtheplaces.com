@@ -3,6 +3,8 @@ import { dirname, join, resolve } from 'node:path';
 import { getCollection } from 'astro:content';
 import { validateBook, type Book, type BuiltWaypoint } from '@rtp/schema';
 
+export { groupIndexOf, isSimultaneous, stopGroups } from './stops';
+
 /**
  * Book data lives at the repo root, outside the app, so it is usable without it.
  *
@@ -147,33 +149,6 @@ export function allBooks(): Promise<LoadedBook[]> {
     return Promise.all([...books.keys()].map(loadBook));
   })();
   return allBooksCache;
-}
-
-/**
- * Waypoints sharing a progressLabel form one stop.
- *
- * At noon, Mrs Dalloway has two, in different postcodes. The group, not the
- * waypoint, is the unit the reader moves through.
- */
-export function stopGroups(waypoints: BuiltWaypoint[]): BuiltWaypoint[][] {
-  const groups = new Map<string, BuiltWaypoint[]>();
-  for (const w of waypoints) {
-    const g = groups.get(w.progressLabel) ?? [];
-    g.push(w);
-    groups.set(w.progressLabel, g);
-  }
-  return [...groups.values()].sort((a, b) => a[0]!.position - b[0]!.position);
-}
-
-/**
- * True only where the author deliberately holds two places in one moment.
- *
- * Several waypoints at the same label usually means nothing: Clarissa's doorstep
- * and Big Ben are both at ten, same person, two hundred metres apart. Only the
- * data saying so earns the paired treatment.
- */
-export function isSimultaneous(group: BuiltWaypoint[]): boolean {
-  return group.length > 1 && group.some((w) => (w.simultaneousWith ?? []).length > 0);
 }
 
 /** Rough great-circle distance, good enough to say "1.7 miles apart". */

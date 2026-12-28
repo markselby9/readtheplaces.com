@@ -13,6 +13,7 @@
   const INK = '#4a453d';
 
   let count = $state<number | null>(null);
+  let failed = $state(false);
 
   const reduceMotion =
     typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -49,13 +50,31 @@
     const resize = new ResizeObserver(() => map.resize());
     resize.observe(container);
 
-    const data = fetch('/waypoints.geojson').then((r) => r.json() as Promise<WaypointCollection>);
-    data.then((fc) => {
-      count = fc.features.length;
+    const data = fetch('/waypoints.geojson').then((r) => {
+      if (!r.ok) throw new Error(`waypoints.geojson ${r.status}`);
+      return r.json() as Promise<WaypointCollection>;
+    });
+    data.then(
+      (fc) => {
+        count = fc.features.length;
+      },
+      () => {
+        failed = true;
+      },
+    );
+
+    map.on('error', () => {
+      if (count === null) failed = true;
     });
 
     map.on('load', async () => {
-      const fc = await data;
+      let fc: WaypointCollection;
+      try {
+        fc = await data;
+      } catch {
+        failed = true;
+        return;
+      }
       if (destroyed) return;
       map.addSource('waypoints', {
         type: 'geojson',
@@ -92,6 +111,16 @@
         paint: { 'text-color': PAPER },
       });
 
+      // A 6px dot is a 12px tap target. An invisible fat circle underneath
+      // takes the clicks; the visible dot stays an illustration.
+      map.addLayer({
+        id: 'unclustered-hit',
+        type: 'circle',
+        source: 'waypoints',
+        filter: ['!', ['has', 'point_count']],
+        paint: { 'circle-radius': 18, 'circle-opacity': 0 },
+      });
+
       map.addLayer({
         id: 'unclustered-point',
         type: 'circle',
@@ -110,11 +139,16 @@
       for (const f of fc.features) bounds.extend(f.geometry.coordinates as [number, number]);
       if (!bounds.isEmpty()) map.fitBounds(bounds, { padding: 48, maxZoom: 11, duration: 0 });
 
-      const popup = new maplibregl.Popup({
+      const hover = new maplibregl.Popup({
         closeButton: false,
         closeOnClick: false,
         offset: 12,
       });
+      // Clicking a place used to teleport to stop 1 of an unidentified book.
+      // Now it opens a card that says what the place is, how sure we are, and
+      // offers the two honest destinations: the reader at this place, or the
+      // book page. Essential on touch, where there is no hover to identify.
+      const card = new maplibregl.Popup({ closeButton: true, offset: 14, maxWidth: '300px' });
 
       map.on('click', 'clusters', (e) => {
         const f = map.queryRenderedFeatures(e.point, { layers: ['clusters'] })[0];
@@ -130,25 +164,48 @@
         });
       });
 
-      // A point is a place in a book; clicking it opens that book's reader.
-      map.on('click', 'unclustered-point', (e) => {
-        const href = e.features?.[0]?.properties?.href as string | undefined;
-        if (href) window.location.href = href;
+      map.on('click', 'unclustered-hit', (e) => {
+        const f = e.features?.[0];
+        if (!f) return;
+        hover.remove();
+        const p = f.properties as {
+          name: string;
+          title: string;
+          author: string;
+          city: string;
+          certainty: string;
+          slug: string;
+          href: string;
+        };
+        const certainty =
+          p.certainty === 'explicit'
+            ? 'Named in the book'
+            : `${p.certainty.replace('_', ' ')} place — see the note`;
+        card
+          .setLngLat((f.geometry as GeoJSON.Point).coordinates as [number, number])
+          .setHTML(
+            `<strong>${esc(p.name)}</strong>` +
+              `<span class="card-book">${esc(p.title)} · ${esc(p.author)}</span>` +
+              `<span>${esc(p.city)} · ${esc(certainty)}</span>` +
+              `<span class="card-actions"><a href="${esc(p.href)}">Read from here →</a>` +
+              `<a href="/${esc(p.slug)}/">Book page</a></span>`,
+          )
+          .addTo(map);
       });
 
-      map.on('mouseenter', 'unclustered-point', (e) => {
+      map.on('mouseenter', 'unclustered-hit', (e) => {
         map.getCanvas().style.cursor = 'pointer';
         const f = e.features?.[0];
         if (!f) return;
         const p = f.properties as { name: string; title: string; city: string };
-        popup
+        hover
           .setLngLat((f.geometry as GeoJSON.Point).coordinates as [number, number])
           .setHTML(`<strong>${esc(p.name)}</strong><span>${esc(p.title)} · ${esc(p.city)}</span>`)
           .addTo(map);
       });
-      map.on('mouseleave', 'unclustered-point', () => {
+      map.on('mouseleave', 'unclustered-hit', () => {
         map.getCanvas().style.cursor = '';
-        popup.remove();
+        hover.remove();
       });
       map.on('mouseenter', 'clusters', () => {
         map.getCanvas().style.cursor = 'pointer';
@@ -173,10 +230,13 @@
   <div class="caption">
     <a class="home" href="/">← Read the Places</a>
     <p>
-      {#if count === null}
+      {#if failed}
+        The atlas data could not load. <a href="/browse/">Browse the books instead →</a>
+      {:else if count === null}
         Loading the whole atlas…
       {:else}
-        {count.toLocaleString()} places across every mapped book. Click a pin to read its book.
+        {count.toLocaleString()} places across every mapped book. Tap a pin to see its place; clusters
+        zoom in. Prefer a list? <a href="/browse/">Browse by city, author or era</a>.
       {/if}
     </p>
   </div>
@@ -233,7 +293,26 @@
     color: #2b2822;
   }
   :global(.maplibregl-popup-content span) {
+    display: block;
     font-size: 0.78rem;
     color: #6b655c;
+  }
+  :global(.maplibregl-popup-content .card-book) {
+    font-style: italic;
+    color: #4a453d;
+  }
+  :global(.maplibregl-popup-content .card-actions) {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.45rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  :global(.maplibregl-popup-content .card-actions a) {
+    color: #40634a;
+    padding-block: 0.35rem;
+  }
+  .caption a {
+    color: var(--ink-2, #4a453d);
   }
 </style>

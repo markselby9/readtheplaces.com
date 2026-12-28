@@ -5,6 +5,7 @@
   import type { Book, BuiltWaypoint } from '@rtp/schema';
   import { historicalStyle, modernStyle } from '../lib/mapstyle';
   import { googleMaps, streetView } from '../lib/links';
+  import { groupIndexOf } from '../lib/stops';
 
   interface Props {
     book: Book;
@@ -12,9 +13,17 @@
   }
   const { book, groups }: Props = $props();
 
-  let cursor = $state(0);
+  // ?stop=<waypoint-id> lands the reader on that place (the atlas, the book
+  // page and shared links all point here). Read once at startup; the cursor
+  // effect below keeps the URL in step as the reader moves.
+  const initialStop =
+    typeof location !== 'undefined'
+      ? groupIndexOf(groups, new URLSearchParams(location.search).get('stop'))
+      : -1;
+  let cursor = $state(initialStop >= 0 ? initialStop : 0);
   let wipe = $state(52);
   let ready = $state(false);
+  let mapFailed = $state(false);
 
   // A reader who asks for less motion should not get 1.5s camera flights. CSS
   // handles the pins; the map camera is JavaScript, so it has to be checked here.
@@ -42,7 +51,11 @@
         (acc, w) => acc.extend(w.coords),
         new maplibregl.LngLatBounds(g[0]!.coords, g[0]!.coords),
       );
-      now.fitBounds(bounds, { padding: 110, duration: reduceMotion ? 0 : 1600, maxZoom: 14.4 });
+      now.fitBounds(bounds, {
+        padding: Math.min(110, now.getContainer().clientWidth / 5),
+        duration: reduceMotion ? 0 : 1600,
+        maxZoom: 14.4,
+      });
     } else {
       now.flyTo({ center: g[0]!.coords, zoom: 15.6, duration: reduceMotion ? 0 : 1500 });
     }
@@ -53,6 +66,16 @@
 
     now = new maplibregl.Map({ container: 'map-now', style: modernStyle(), ...view });
     now.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
+    now.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+    // A dead map must not look like a slow one. The text never waits for the
+    // map, and if the map never arrives the stage says so and points at the
+    // static plates on the book page.
+    now.on('error', () => {
+      if (!ready) mapFailed = true;
+    });
+    setTimeout(() => {
+      if (!ready) mapFailed = true;
+    }, 15000);
 
     if (historical) {
       then = new maplibregl.Map({
@@ -78,8 +101,10 @@
     for (const w of groups.flat()) {
       const maps = [now, then].filter((m): m is maplibregl.Map => m !== undefined);
       const twins = maps.map((map) => {
-        const el = document.createElement('div');
+        const el = document.createElement('button');
+        el.type = 'button';
         el.className = 'pin';
+        el.setAttribute('aria-label', `Go to ${w.name} (${w.progressLabel})`);
         el.style.setProperty('--c', book.characters[w.character]!.color);
         el.title = `${w.progressLabel} · ${w.name}`;
         el.addEventListener('click', () => {
@@ -133,6 +158,18 @@
       }
     }
     frame(group);
+
+    // Keep the URL shareable and Back-proof without a history entry per stop.
+    if (typeof history !== 'undefined') {
+      const url = new URL(location.href);
+      url.searchParams.set('stop', group[0]!.id);
+      history.replaceState(null, '', url);
+    }
+    // A new stop starts at its beginning, and its tick stays visible.
+    document.querySelector('.stops')?.scrollTo({ top: 0 });
+    document
+      .querySelector('.tick[aria-current]')
+      ?.scrollIntoView({ inline: 'nearest', block: 'nearest' });
   });
 
   function startDrag(e: PointerEvent) {
@@ -153,6 +190,11 @@
   }
 
   function onKey(e: KeyboardEvent) {
+    // Arrows belong to whatever has focus first: the wipe slider, the map
+    // canvas (keyboard panning), a text field, or a modified shortcut.
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const t = e.target as HTMLElement | null;
+    if (t?.closest('#wipe-handle, input, select, textarea, .maplibregl-canvas')) return;
     if (e.key === 'ArrowRight') cursor = Math.min(groups.length - 1, cursor + 1);
     if (e.key === 'ArrowLeft') cursor = Math.max(0, cursor - 1);
   }
@@ -161,8 +203,17 @@
 <svelte:window onkeydown={onKey} />
 
 <div class="reader">
-  <section id="stage" style={`--wipe:${wipe}%`}>
+  <section id="stage" style={`--wipe:${wipe}%`} aria-label="Map of the current stop">
     <div id="map-now" class="map"></div>
+    {#if mapFailed && !ready}
+      <div class="map-failed" role="status">
+        <p>The live map could not load.</p>
+        <p>
+          The places still read in order here, and every stop has a static map on
+          <a href={`/${book.id}/`}>the book page</a>.
+        </p>
+      </div>
+    {/if}
 
     {#if historical}
       <div id="map-then" class="map"></div>
@@ -199,6 +250,7 @@
         <button
           class="tick"
           aria-current={i === cursor ? 'true' : undefined}
+          aria-label={`Stop ${i + 1}: ${g.map((w) => w.name).join(' and ')} (${g[0]!.progressLabel})`}
           onclick={() => (cursor = i)}
         >
           {g[0]!.progressLabel}
@@ -225,6 +277,9 @@
           <h2 class="place-name" data-certainty={w.placeCertainty}>{w.name}</h2>
           <p class="when">
             {w.progressLabel}{cited ? '' : ` · ${Math.round(w.position * 100)}% through the novel`}
+            {#if w.placeCertainty !== 'explicit'}
+              <span class="certainty-inline">{w.placeCertainty.replace('_', ' ')} place</span>
+            {/if}
           </p>
           {#if w.passage}
             <blockquote>{w.passage}</blockquote>
@@ -250,10 +305,14 @@
 
     <footer class="nav">
       <button disabled={cursor === 0} onclick={() => cursor--}>← Back</button>
-      <span class="pos" aria-live="polite">Stop {cursor + 1} of {groups.length}</span>
-      <button class="primary" disabled={cursor === groups.length - 1} onclick={() => cursor++}>
-        {cursor === groups.length - 1 ? 'The end' : 'Next stop →'}
-      </button>
+      <span class="pos" aria-live="polite">
+        Stop {cursor + 1} of {groups.length}: {group.map((w) => w.name).join(' and ')}
+      </span>
+      {#if cursor === groups.length - 1}
+        <a class="primary end-link" href={`/${book.id}/`}>The end — back to the book →</a>
+      {:else}
+        <button class="primary" onclick={() => cursor++}>Next stop →</button>
+      {/if}
     </footer>
   </aside>
 </div>
@@ -355,6 +414,8 @@
 
   :global(.pin) {
     position: relative;
+    padding: 0;
+    appearance: none;
     width: 15px;
     height: 15px;
     border-radius: 50%;
@@ -535,8 +596,10 @@
     border-top: 1px solid var(--rule);
     background: var(--paper);
   }
-  .nav button {
+  .nav button,
+  .nav .end-link {
     flex: 1;
+    min-height: 44px;
     padding: 0.5rem;
     border: 1px solid var(--rule);
     background: var(--paper-2);
@@ -561,6 +624,49 @@
     background: var(--ink);
     border-color: var(--ink);
     color: var(--paper);
+  }
+  .nav .end-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--ink);
+    font-family: var(--sans);
+    font-size: 12px;
+    text-decoration: none;
+    text-align: center;
+  }
+  .pos {
+    max-width: 12rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .certainty-inline {
+    margin-left: 0.5rem;
+    padding: 0.05rem 0.4rem;
+    border: 1px dotted var(--ink-3);
+    border-radius: 999px;
+    font-size: 0.68rem;
+    font-variant-caps: all-small-caps;
+    letter-spacing: 0.08em;
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+  .map-failed {
+    position: absolute;
+    inset: auto var(--s5) var(--s5) var(--s5);
+    z-index: 6;
+    padding: var(--s4) var(--s5);
+    background: var(--paper-2);
+    border: 1px solid var(--rule);
+    font-family: var(--sans);
+    font-size: var(--step--1);
+    color: var(--ink-2);
+  }
+  .map-failed p + p {
+    margin-top: var(--s2);
+  }
+  .tick {
+    min-height: 44px;
   }
 
   @media (max-width: 900px) {

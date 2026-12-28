@@ -11,7 +11,7 @@
   --paper-3: #ede8dc;
   --ink: #1b1917;
   --ink-2: #4a453d;
-  --ink-3: #6f6a5c;
+  --ink-3: #655f52;
   --rule: #d9d2c4;
 
   /* The accent is set per book, from the book's own text. See Base.astro. */
@@ -25,6 +25,7 @@
   --serif: 'Literata', 'Literata Fallback', Georgia, serif;
   --sans: 'Atkinson Hyperlegible', 'Atkinson Fallback', system-ui, sans-serif;
 
+  --step--2: clamp(0.68rem, 0.66rem + 0.1vw, 0.74rem);
   --step--1: clamp(0.78rem, 0.76rem + 0.1vw, 0.84rem);
   --step-0: clamp(1.02rem, 0.98rem + 0.2vw, 1.12rem);
   --step-1: clamp(1.24rem, 1.14rem + 0.5vw, 1.5rem);
@@ -281,6 +282,21 @@ h1 em {
 
 .stop {
   --c: var(--ink-3);
+  scroll-margin-top: 5.5rem;
+}
+.stop:target .place-name {
+  text-decoration-color: var(--accent);
+}
+.certainty-inline {
+  margin-left: 0.5rem;
+  padding: 0.05rem 0.4rem;
+  border: 1px dotted var(--ink-3);
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+  color: var(--ink-2);
+  white-space: nowrap;
 }
 
 .who {
@@ -336,8 +352,29 @@ h1 em {
   background: var(--rule);
   border: 1px solid var(--rule);
 }
-.plates:has(img:only-of-type) {
+.plates:has(> a:only-of-type) {
   grid-template-columns: 1fr;
+}
+.plate-link {
+  position: relative;
+  display: block;
+}
+.plate-link:hover img {
+  filter: brightness(1.03);
+}
+.plate-link .era-label {
+  position: absolute;
+  top: var(--s2);
+  left: var(--s2);
+  padding: 0.2rem 0.5rem;
+  background: rgb(245 242 234 / 0.92);
+  border: 1px solid var(--rule);
+  font-family: var(--sans);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-2);
 }
 .plates img {
   width: 100%;
@@ -418,7 +455,7 @@ blockquote::after {
 .actions a {
   text-decoration: none;
   border-bottom: 1px solid var(--accent-soft);
-  padding-bottom: 2px;
+  padding-block: 0.45rem 2px;
 }
 .actions a:hover {
   border-bottom-color: var(--accent);
@@ -496,7 +533,7 @@ blockquote::after {
   font-size: var(--step--1);
   color: var(--ink-2);
   text-decoration: none;
-  padding-block: 2px;
+  padding-block: 0.65rem;
   border-bottom: 1px solid transparent;
 }
 .site-nav nav a:hover {
@@ -587,6 +624,9 @@ blockquote::after {
 /* --------------------------------------------------------------- responsive */
 
 @media (max-width: 780px) {
+  .mast {
+    padding-block: var(--s7) var(--s6);
+  }
   .timeline::before {
     left: 1.25rem;
   }

@@ -161,10 +161,15 @@ const open = books.filter(isStub);
     border-left: 3px solid var(--accent);
     color: inherit;
     text-decoration: none;
-    transition: border-color 0.2s var(--ease);
+    transition:
+      border-color 0.2s var(--ease),
+      transform 0.2s var(--ease),
+      box-shadow 0.2s var(--ease);
   }
   .books a:hover {
     border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgb(27 25 23 / 0.08);
   }
   .books .meta,
   .books .by,
@@ -199,6 +204,13 @@ const open = books.filter(isStub);
     color: var(--ink-2);
     font-size: var(--step--1);
     line-height: 1.55;
+    /* Same clamp as the homepage cards: uniform, scannable, full note on the
+       book page. Hub cards used to run to whatever length the note was. */
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
   .books .count {
     margin-top: var(--s3);

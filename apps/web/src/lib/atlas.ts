@@ -22,6 +22,7 @@ export interface WaypointFeature {
     author: string;
     city: string;
     certainty: string;
+    /** Deep link into the reader at this exact place, not the book's first stop. */
     href: string;
     color?: string;
   };
@@ -46,7 +47,7 @@ export function waypointsFeatureCollection(books: LoadedBook[]): WaypointCollect
           author: book.author,
           city: book.setting.city,
           certainty: w.placeCertainty,
-          href: `/${slug}/read/`,
+          href: `/${slug}/read/?stop=${w.id}`,
           ...(book.palette?.accent ? { color: book.palette.accent } : {}),
         },
       });

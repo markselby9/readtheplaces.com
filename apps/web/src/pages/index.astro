@@ -39,6 +39,12 @@ const schema = [websiteSchema(mapped.length, cities.length)];
         Always with how sure we are.
       </p>
 
+      <p class="hero-actions">
+        <a class="primary" href="/mrs-dalloway/read/">Walk Mrs Dalloway's London →</a>
+        <a href="/map/">See every place on one map</a>
+        <a href="#mapped">Browse {mapped.length} books ↓</a>
+      </p>
+
       <dl class="colophon">
         <div>
           <dt>Books</dt>
@@ -208,6 +214,16 @@ const schema = [websiteSchema(mapped.length, cities.length)];
     const count = document.getElementById('search-count')!;
     const empty = document.querySelector<HTMLElement>('.no-results')!;
     const items = [...document.querySelectorAll<HTMLElement>('[data-search]')];
+    // "miserables" must find Les Misérables, and "woolf london" must find the
+    // book that is both. Normalise accents away and require every token.
+    const norm = (t: string) =>
+      t
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/\p{Diacritic}/gu, '');
+    for (const el of items) el.dataset.search = norm(el.dataset.search!);
+    const matches = (el: HTMLElement, tokens: string[]) =>
+      tokens.every((t) => el.dataset.search!.includes(t));
     const bookCount = mappedGrid.querySelectorAll('[data-search]').length;
 
     const more = document.createElement('button');
@@ -224,20 +240,20 @@ const schema = [websiteSchema(mapped.length, cities.length)];
     });
 
     refresh = () => {
-      const q = input.value.trim().toLowerCase();
-      const searching = q.length > 0;
+      const tokens = norm(input.value).split(/\s+/).filter(Boolean);
+      const searching = tokens.length > 0;
       document.body.classList.toggle('is-searching', searching);
 
       // City links and stub cards: filtered by search only, never capped.
       for (const el of items) {
         if (mappedGrid.contains(el)) continue;
-        el.hidden = searching && !el.dataset.search!.includes(q);
+        el.hidden = searching && !matches(el, tokens);
       }
 
       // Mapped grid: every match when searching, else just the first `shown`.
       const cards = [...mappedGrid.children] as HTMLElement[];
       cards.forEach((el, i) => {
-        const matched = !searching || el.dataset.search!.includes(q);
+        const matched = !searching || matches(el, tokens);
         el.hidden = searching ? !matched : i >= shown;
       });
       const remaining = cards.length - shown;
@@ -286,6 +302,37 @@ const schema = [websiteSchema(mapped.length, cities.length)];
 </script>
 
 <style>
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s3) var(--s5);
+    margin-top: var(--s6);
+    font-family: var(--sans);
+    font-size: var(--step--1);
+    font-weight: 600;
+  }
+  .hero-actions a {
+    padding-block: 0.65rem;
+    color: var(--ink-2);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+  }
+  .hero-actions a:hover {
+    color: var(--ink);
+    border-bottom-color: var(--accent);
+  }
+  .hero-actions .primary {
+    padding: 0.8rem 1.1rem;
+    background: var(--ink);
+    border: 1px solid var(--ink);
+    color: var(--paper);
+  }
+  .hero-actions .primary:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--paper);
+  }
   .no-results {
     margin-top: var(--s6);
     font-family: var(--sans);
@@ -361,10 +408,19 @@ const schema = [websiteSchema(mapped.length, cities.length)];
     border-left: 3px solid var(--accent);
     color: inherit;
     text-decoration: none;
-    transition: border-color 0.2s var(--ease);
+    transition:
+      border-color 0.2s var(--ease),
+      transform 0.2s var(--ease),
+      box-shadow 0.2s var(--ease);
   }
   .books a:hover {
     border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgb(27 25 23 / 0.08);
+  }
+  .books a:focus-visible {
+    border-color: var(--accent);
+    outline-offset: 2px;
   }
   .books .meta,
   .books .by,

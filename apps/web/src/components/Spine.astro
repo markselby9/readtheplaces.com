@@ -21,7 +21,11 @@ const apart = paired && group[1] ? milesApart(head.coords, group[1].coords) : nu
 <section class="hour" data-paired={paired ? '' : undefined}>
   <div class="strike">
     <span class="label">{head.progressLabel}</span>
-    <span class="pct">{Math.round(head.position * 100)}% in</span>
+    {
+      /* A cited book's position is rank among our stops, not a share of the
+         novel — printing "80% in" would invent precision we do not have. */
+      book.sourcing !== 'cited' && <span class="pct">{Math.round(head.position * 100)}% in</span>
+    }
   </div>
 
   {

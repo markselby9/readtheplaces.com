@@ -83,3 +83,24 @@ test('a mapped book offers correction and add-a-place paths', async ({ page }) =
   await expect(addPlace).toBeVisible();
   await expect(addPlace).toHaveAttribute('href', /issues\/new.*Waypoint/);
 });
+
+test('search is accent-insensitive and matches every token', async ({ page }) => {
+  await page.goto('/');
+  const box = page.getByRole('searchbox');
+
+  await box.fill('miserables');
+  await expect(page.getByRole('link', { name: /Les Misérables/ })).toBeVisible();
+
+  await box.fill('woolf london');
+  await expect(page.getByRole('link', { name: /Mrs Dalloway/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: /Les Misérables/ })).toBeHidden();
+});
+
+test('a book page lists its places in story order and anchors each stop', async ({ page }) => {
+  await page.goto('/the-stranger/');
+  const contents = page.getByRole('navigation', { name: /Places in this book/ });
+  await expect(contents.getByRole('link')).toHaveCount(6);
+  await contents.getByRole('link', { name: /The beach beyond the bay/ }).click();
+  await expect(page).toHaveURL(/#beach-west-of-algiers$/);
+  await expect(page.locator('#beach-west-of-algiers')).toBeInViewport();
+});

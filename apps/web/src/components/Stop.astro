@@ -1,6 +1,7 @@
 ---
 import type { Book, BuiltWaypoint } from '@rtp/schema';
 import { googleMaps, streetView } from '../lib/links';
+import { distanceKm } from '../lib/stops';
 
 interface Props {
   book: Book;
@@ -22,11 +23,17 @@ const cited = book.sourcing === 'cited';
    captioning its plate with that city is simply wrong: Lilliput, Bristol and
    Newark were all captioned "London today". Those plates say only "Today";
    the place name is the heading directly above. */
-const caption = wp.outsideSetting
-  ? 'Today'
-  : historical
-    ? `${book.setting.city} today, and ${historical.name}`
-    : `${book.setting.city} today`;
+/* The flag is authored, but authors forget it: Marengo is 80 km from Algiers
+   with no flag, and was captioned "Algiers today". Distance from the setting
+   centre is the same fact, computed — beyond a day-trip radius the city name
+   stops being a caption and becomes an error. */
+const farFromSetting = distanceKm(wp.coords, book.center) > 40;
+const caption =
+  wp.outsideSetting || farFromSetting
+    ? 'Today'
+    : historical
+      ? `${book.setting.city} today, and ${historical.name}`
+      : `${book.setting.city} today`;
 
 const progress = cited
   ? wp.progressLabel
@@ -35,11 +42,18 @@ const progress = cited
 const certaintyFallback = cited ? 'Named in the book.' : 'Named directly in the text.';
 ---
 
-<article class="stop" style={`--c: ${character.color}`}>
+<article class="stop" id={wp.id} style={`--c: ${character.color}`}>
   <span class="who">{character.name}</span>
 
   <h2 class="place-name" data-certainty={wp.placeCertainty}>{wp.name}</h2>
-  <p class="when">{progress}</p>
+  <p class="when">
+    {progress}
+    {
+      wp.placeCertainty !== 'explicit' && (
+        <span class="certainty-inline">{wp.placeCertainty.replace('_', ' ')} place</span>
+      )
+    }
+  </p>
 
   {
     /*
@@ -50,25 +64,39 @@ const certaintyFallback = cited ? 'Named in the book.' : 'Named directly in the 
   */
   }
   <figure class="plates">
-    <img
-      src={plate('now')}
-      width="512"
-      height="320"
-      loading={eager ? 'eager' : 'lazy'}
-      fetchpriority={eager ? 'high' : undefined}
-      decoding="async"
-      alt={`Map of ${wp.name} today`}
-    />
+    <a
+      class="plate-link"
+      href={`/${slug}/read/?stop=${wp.id}`}
+      aria-label={`Open ${wp.name} on the interactive map`}
+    >
+      <img
+        src={plate('now')}
+        width="512"
+        height="320"
+        loading={eager ? 'eager' : 'lazy'}
+        fetchpriority={eager ? 'high' : undefined}
+        decoding="async"
+        alt={`Map of ${wp.name} today`}
+      />
+      {historical && <span class="era-label">Today</span>}
+    </a>
     {
       historical && (
-        <img
-          src={plate('then')}
-          width="512"
-          height="320"
-          loading="lazy"
-          decoding="async"
-          alt={`${wp.name} on the ${historical.name}`}
-        />
+        <a
+          class="plate-link"
+          href={`/${slug}/read/?stop=${wp.id}`}
+          aria-label={`Open ${wp.name} on the interactive map, then and now`}
+        >
+          <img
+            src={plate('then')}
+            width="512"
+            height="320"
+            loading="lazy"
+            decoding="async"
+            alt={`${wp.name} on the ${historical.name}`}
+          />
+          <span class="era-label">{historical.name}</span>
+        </a>
       )
     }
     <figcaption>{caption}</figcaption>
@@ -88,6 +116,8 @@ const certaintyFallback = cited ? 'Named in the book.' : 'Named directly in the 
   </p>
 
   <p class="actions">
+    <a href={`/${slug}/read/?stop=${wp.id}`}>Read from here →</a>
+    <a href={`#${wp.id}`} aria-label={`Link to ${wp.name} on this page`}># Link to this place</a>
     <a href={googleMaps(wp.coords)} target="_blank" rel="noopener">Open in Google Maps ↗</a>
     <a href={streetView(wp.coords)} target="_blank" rel="noopener">Street View ↗</a>
   </p>
