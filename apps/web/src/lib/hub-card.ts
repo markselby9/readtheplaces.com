@@ -55,7 +55,7 @@ export async function hubCardResponse(
  * same corpus the pages themselves render.
  */
 export async function siteCardResponse(
-  page: 'home' | 'browse' | 'map' | 'contribute',
+  page: 'home' | 'browse' | 'map' | 'contribute' | 'commons',
 ): Promise<Response> {
   const books = await allBooks();
   const mapped = books.filter((b) => !isStub(b));
@@ -75,6 +75,11 @@ export async function siteCardResponse(
       lead: 'Add a book',
       emphasis: 'to the atlas',
       subtitle: adoptionSubtitle(books.length - mapped.length),
+    },
+    commons: {
+      lead: 'Built on',
+      emphasis: 'the commons',
+      subtitle: 'OpenStreetMap, Wikipedia, Project Gutenberg — and where to give back',
     },
   }[page];
 

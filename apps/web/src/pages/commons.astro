@@ -1,0 +1,119 @@
+---
+import Base from '../layouts/Base.astro';
+import { COMMONS } from '../lib/commons';
+import { breadcrumbSchema } from '../lib/structured-data';
+
+const schema = [
+  breadcrumbSchema([
+    { name: 'Read the Places', url: '/' },
+    { name: 'Built on the commons', url: '/commons/' },
+  ]),
+];
+---
+
+<Base
+  title="Built on the commons — Read the Places"
+  description="This atlas runs on open, donation-funded work: OpenStreetMap, Wikipedia, Project Gutenberg and the Internet Archive. It earns nothing and collects nothing; here is where to give instead."
+  ogImage="/og/commons.png"
+  schema={schema}
+>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Read the Places</a>
+      <span aria-hidden="true">/</span>
+      <span>Built on the commons</span>
+    </nav>
+
+    <header class="mast">
+      <p class="kicker">The commons</p>
+      <h1>Built on the commons.</h1>
+      <p class="standfirst">
+        This atlas is not self-made. Its maps, its texts and much of its knowledge come from open,
+        donation-funded work that anyone may use and nobody owns. This page says what each of them
+        gives the site, and where to give back.
+      </p>
+    </header>
+
+    <main id="main" class="orgs">
+      {
+        COMMONS.map((org) => (
+          <section class="org">
+            <h2>{org.name}</h2>
+            <p>{org.gives}</p>
+            <p class="go">
+              <a href={org.donateUrl} rel="noopener">
+                {org.donateLabel} →
+              </a>
+            </p>
+          </section>
+        ))
+      }
+
+      <section class="money">
+        <h2>About money here</h2>
+        <p>
+          Read the Places earns nothing. It carries no advertising, sells nothing, and collects no
+          donations itself — there is no donate button for this site, and there will not be one
+          quietly added later. If reading here makes you want to give, give directly to the people
+          above, through their own pages. If this site ever does earn, a share of it will go to
+          these same commons.
+        </p>
+        <p>
+          A few books on the atlas also carry a charity link of their own, where the novel points at
+          one plainly — <em>Watership Down</em> to rabbit welfare, <em>A Christmas Carol</em> to homelessness,
+          <em>Moby-Dick</em> to the whales. Those links, like these, go straight to the charity.
+        </p>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+  .orgs {
+    max-width: 44rem;
+    padding-block: var(--s6) var(--s9);
+  }
+  .org {
+    padding: var(--s6) 0;
+    border-top: 1px solid var(--rule);
+  }
+  .org h2 {
+    font-size: var(--step-2);
+    font-weight: 400;
+    margin-bottom: var(--s3);
+  }
+  .org p {
+    color: var(--ink-2);
+    max-width: 40rem;
+  }
+  .go {
+    margin-top: var(--s4);
+    font-family: var(--sans);
+    font-size: var(--step--1);
+  }
+  .go a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent-soft);
+    padding-bottom: 2px;
+  }
+  .go a:hover {
+    border-bottom-color: var(--accent);
+  }
+  .money {
+    margin-top: var(--s7);
+    padding-top: var(--s6);
+    border-top: 1px solid var(--rule);
+  }
+  .money h2 {
+    font-size: var(--step-2);
+    font-weight: 400;
+    margin-bottom: var(--s3);
+  }
+  .money p {
+    color: var(--ink-2);
+    max-width: 40rem;
+  }
+  .money p + p {
+    margin-top: var(--s4);
+  }
+</style>

@@ -5,6 +5,7 @@ import Adopt from '../../components/Adopt.astro';
 import { accentOf, allBooks, isStub, loadBook, settingCities, stopGroups } from '../../lib/books';
 import { slugify } from '../../lib/facets';
 import { bookSchema, breadcrumbSchema } from '../../lib/structured-data';
+import { charityForBook } from '../../lib/commons';
 import { settingLede, wikivoyageUrl } from '@rtp/schema';
 
 export async function getStaticPaths() {
@@ -37,6 +38,7 @@ const relatedAuthor = corpus
   .filter((b) => b.slug !== slug && !isStub(b) && b.book.author === book.author)
   .slice(0, 4);
 const hasUncertain = waypoints.some((w) => w.placeCertainty !== 'explicit');
+const charity = charityForBook(slug);
 
 const repo = 'https://github.com/markselby9/readtheplaces.com';
 // Keep the curated issue templates (they are the contribution model); only the
@@ -224,6 +226,19 @@ const schema = [
   }
 
   {
+    !stub && charity && (
+      <aside class="wrap charity" aria-label="Give back">
+        <p>
+          If this book moved you: {charity.why}{' '}
+          <a href={charity.donateUrl} rel="noopener">
+            Support {charity.charity} →
+          </a>
+        </p>
+      </aside>
+    )
+  }
+
+  {
     !stub && (
       <aside class="wrap correction">
         <p>
@@ -346,6 +361,24 @@ const schema = [
     margin-top: var(--s4);
     font-family: var(--sans);
     font-size: var(--step--1);
+  }
+  .charity {
+    padding-block: var(--s6) 0;
+    font-family: var(--sans);
+    font-size: var(--step--1);
+    line-height: 1.7;
+    color: var(--ink-3);
+  }
+  .charity p {
+    max-width: 42rem;
+  }
+  .charity a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent-soft);
+    padding-bottom: 2px;
+  }
+  .charity a:hover {
+    border-bottom-color: var(--accent);
   }
   .correction {
     padding-block: var(--s6) var(--s8);
