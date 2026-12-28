@@ -196,6 +196,20 @@ test('the atlas map has a heading, a main landmark and Map structured data', asy
   expect(types).toContain('BreadcrumbList');
 });
 
+test('the reader and the 404 keep the skip link honest', async ({ page }) => {
+  // Base.astro puts a "Skip to content" link to #main on every page. The
+  // reader and the 404 were the last page types with no main landmark, so
+  // the link pointed nowhere there — and the reader is the page a keyboard
+  // user most needs to skip into.
+  for (const path of ['/mrs-dalloway/read/', '/not-a-place-we-know/']) {
+    await page.goto(path);
+
+    await expect(page.locator('a.skip')).toHaveAttribute('href', '#main');
+    await expect(page.locator('main#main')).toHaveCount(1);
+    await expect(page.locator('h1')).toHaveCount(1);
+  }
+});
+
 test('contribute never promises open books that are not there', async ({ page }) => {
   // With every listed book mapped, this page used to read "0 books are listed
   // and waiting" and link to a homepage section that no longer renders.

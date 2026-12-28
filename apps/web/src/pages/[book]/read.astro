@@ -21,8 +21,14 @@ const groups = stopGroups(waypoints);
   ogImage={`/og/${slug}.png`}
   noindex
 >
-  {/* The only island in the site. Everything else ships zero JavaScript. */}
-  <Reader client:load book={book} groups={groups} />
+  {
+    /* The only island in the site. Everything else ships zero JavaScript.
+      The main landmark is what the skip link points at; the reader's own
+      panel carries the h1, so this page needs no hidden heading. */
+  }
+  <main id="main">
+    <Reader client:load book={book} groups={groups} />
+  </main>
 </Base>
 
 <style is:global>
