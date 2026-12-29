@@ -34,6 +34,9 @@ function booksToRender(): string[] {
   return readdirSync(BOOKS)
     .filter((slug) => {
       try {
+        // A directory mid-deletion can hold waypoints without a book.json;
+        // rendering it would crash the whole build on the missing file.
+        readFileSync(new URL(`${slug}/book.json`, BOOKS), 'utf8');
         const raw = readFileSync(new URL(`${slug}/waypoints.json`, BOOKS), 'utf8');
         return (JSON.parse(raw) as unknown[]).length > 0;
       } catch {
