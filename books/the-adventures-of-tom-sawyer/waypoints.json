@@ -50,6 +50,31 @@
     "editorialStatus": "reviewed"
   },
   {
+    "id": "the-schoolhouse",
+    "name": "The schoolhouse",
+    "progressLabel": "Ch. 6",
+    "character": "tom",
+    "coords": [-91.361, 39.711],
+    "placeCertainty": "inferred",
+    "certaintyNote": "Twain never names the school's site. The little frame school-house is drawn from the one-room schools of Hannibal; the pin sits in the village, a short walk from Aunt Polly's.",
+    "quoteAnchor": "little isolated frame school-house",
+    "passage": "When Tom reached the little isolated frame school-house, he strode in briskly, with the manner of one who had come with all honest speed.",
+    "note": "Monday morning, and Tom arrives late on purpose: Becky Thatcher, the new girl, has the only vacant place on the girls' side, and he confesses to talking with Huckleberry Finn to be sent to sit beside her. The schoolhouse is where the summer's small romance runs, through spelling-bees, switchings and the whipping Tom takes for her.",
+    "sources": [
+      {
+        "kind": "passage",
+        "ref": "The Adventures of Tom Sawyer, Chapter VI",
+        "url": "https://www.gutenberg.org/ebooks/74"
+      },
+      {
+        "kind": "guide",
+        "ref": "The Adventures of Tom Sawyer, Wikipedia, on Becky Thatcher",
+        "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer"
+      }
+    ],
+    "editorialStatus": "reviewed"
+  },
+  {
     "id": "the-village-graveyard",
     "name": "The village graveyard (Old Baptist Cemetery)",
     "progressLabel": "Ch. 9",
