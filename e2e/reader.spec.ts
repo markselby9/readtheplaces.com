@@ -20,8 +20,10 @@ test('the noon simultaneity fires, and does not fire at ten', async ({ page }) =
   await page.getByRole('button', { name: /^Stop \d+: .*green dress.*\(12:00\)/ }).click();
   await expect(page.locator('.simul')).toBeVisible();
   await expect(page.locator('.stops .stop')).toHaveCount(2);
-  await expect(page.getByText('Westminster: the green dress')).toBeVisible();
-  await expect(page.getByText('Harley Street: the appointment')).toBeVisible();
+  // Place names also appear in the aria-live announcement ("Stop 10 of 14:
+  // Westminster: the green dress and …"), so match the headings, not text.
+  await expect(page.getByRole('heading', { name: 'Westminster: the green dress' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Harley Street: the appointment' })).toBeVisible();
 });
 
 test('pins exist on both maps, so they survive the wipe seam', async ({ page }) => {
