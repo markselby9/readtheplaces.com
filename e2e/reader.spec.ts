@@ -11,10 +11,13 @@ test('the noon simultaneity fires, and does not fire at ten', async ({ page }) =
   // At ten, Clarissa's doorstep and Big Ben share a label. Same character, two
   // hundred metres apart. An early version of the reader wrongly announced that as
   // a simultaneity, because it keyed off group size instead of the data.
-  await page.getByRole('button', { name: /Clarissa's house, Westminster \(10:00\)/ }).click();
+  // Ticks are named "Stop N: …"; pins are "Go to …", so anchor on the tick.
+  await page
+    .getByRole('button', { name: /^Stop \d+: Clarissa's house, Westminster \(10:00\)/ })
+    .click();
   await expect(page.locator('.simul')).toHaveCount(0);
 
-  await page.getByRole('button', { name: /green dress.*12:00/ }).click();
+  await page.getByRole('button', { name: /^Stop \d+: .*green dress.*\(12:00\)/ }).click();
   await expect(page.locator('.simul')).toBeVisible();
   await expect(page.locator('.stops .stop')).toHaveCount(2);
   await expect(page.getByText('Westminster: the green dress')).toBeVisible();
@@ -35,7 +38,7 @@ test('both pins pulse at a declared simultaneity', async ({ page }) => {
   await page.goto('/mrs-dalloway/read/');
   await page.waitForSelector('.pin');
 
-  await page.getByRole('button', { name: /green dress.*12:00/ }).click();
+  await page.getByRole('button', { name: /^Stop \d+: .*green dress.*\(12:00\)/ }).click();
   await expect(page.locator('.pin.active.paired')).toHaveCount(4); // 2 waypoints × 2 maps
 });
 
@@ -79,8 +82,10 @@ test('arrow keys move through the novel', async ({ page }) => {
   // once mount has run. Without this the keypress can land before hydration.
   await page.waitForSelector('.pin');
 
+  // One place per stop: Big Ben is its own stop now, not folded into the
+  // doorstep's 10:00 group, so the first step lands there.
   await page.keyboard.press('ArrowRight');
-  await expect(page.getByRole('heading', { name: 'Victoria Street' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Big Ben' })).toBeVisible();
 });
 
 test('the reader offers a clear way back to the book', async ({ page }) => {
@@ -109,7 +114,7 @@ test('the map does not fly when the reader asks for reduced motion', async ({ br
   await page.goto('/mrs-dalloway/read/');
   await page.waitForSelector('.pin');
   await page.getByRole('button', { name: /Next stop/ }).click();
-  await expect(page.getByRole('heading', { name: 'Victoria Street' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Big Ben' })).toBeVisible();
   await context.close();
 });
 

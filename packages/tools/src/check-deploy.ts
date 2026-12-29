@@ -37,12 +37,27 @@ function expectedCommit(): string {
 }
 
 async function liveStamp(): Promise<BuildStamp | null> {
-  const res = await fetch(`${SITE}/build-info.json`, { headers: { 'cache-control': 'no-cache' } });
+  // Cache-bust with a query string, not just a header. The freshness workflow
+  // polls this from GitHub runners and reported "never caught up" on every
+  // commit while production had in fact updated minutes after each push: an
+  // edge cache answering with the previous build's stamp is indistinguishable
+  // from a stuck deploy unless the URL itself is new every time.
+  const url = `${SITE}/build-info.json?check=${Date.now()}`;
+  const res = await fetch(url, {
+    headers: { 'cache-control': 'no-cache', accept: 'application/json' },
+  });
   // A 404 is the expected answer from any build predating the stamp, and it is a
   // real result rather than an error: that build is definitionally not current.
   if (res.status === 404) return null;
-  if (!res.ok) throw new Error(`${SITE}/build-info.json returned ${res.status}`);
-  return (await res.json()) as BuildStamp;
+  if (!res.ok) throw new Error(`${url} returned ${res.status}`);
+  const text = await res.text();
+  try {
+    return JSON.parse(text) as BuildStamp;
+  } catch {
+    // A bot challenge or error page served as 200 HTML would otherwise die as
+    // an opaque JSON parse error and look exactly like a stuck deploy.
+    throw new Error(`${url} returned non-JSON: ${text.slice(0, 120).replace(/\s+/g, ' ')}`);
+  }
 }
 
 const expected = { commit: expectedCommit(), books: bookCount() };
@@ -56,6 +71,7 @@ if (fresh) {
 
 console.error(`${SITE} is not serving the current build:`);
 for (const r of reasons) console.error(`  - ${r}`);
+if (live) console.error(`  live stamp: ${JSON.stringify(live)}`);
 console.error(
   "\nThe site deploys from Cloudflare's git-connected build, not from CI, so check\n" +
     'the Builds tab for the readtheplaces-com Worker: the build either failed, never\n' +

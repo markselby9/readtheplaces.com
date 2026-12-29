@@ -57,7 +57,8 @@ test('the reader works for a cited book', async ({ page }) => {
   await expect(page.locator('.stops blockquote')).toHaveCount(0);
 
   // Jumping to the last chapter reaches the last place, still without a quote.
-  await page.getByRole('button', { name: /Chapter 6/ }).click();
+  // Anchor on the tick ("Stop N: …"); the pin is "Go to … (Chapter 6)" too.
+  await page.getByRole('button', { name: /^Stop \d+: .*\(Chapter 6\)/ }).click();
   await expect(page.getByRole('heading', { name: "King's Cross, Platform 9¾" })).toBeVisible();
   await expect(page.locator('.stops blockquote')).toHaveCount(0);
 });
