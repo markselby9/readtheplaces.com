@@ -56,6 +56,10 @@ test('the passage renders even when WebGL is unavailable', async ({ browser }) =
 
   await expect(page.getByText('buy the flowers herself')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Next stop →' })).toBeEnabled();
+  // And the stage must say the map died, not sit blank: MapLibre's
+  // constructor throws on WebGL failure before any error handler exists,
+  // which once left a silent paper-coloured pane (Imperium, 30 Dec 2026).
+  await expect(page.locator('.map-failed')).toBeVisible();
 
   await context.close();
 });

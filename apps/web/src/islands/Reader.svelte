@@ -64,28 +64,45 @@
   onMount(() => {
     const view = { center: book.center, zoom: book.zoom, attributionControl: false as const };
 
-    now = new maplibregl.Map({ container: 'map-now', style: modernStyle(), ...view });
-    now.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
-    now.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     // A dead map must not look like a slow one. The text never waits for the
     // map, and if the map never arrives the stage says so and points at the
-    // static plates on the book page.
-    now.on('error', () => {
-      if (!ready) mapFailed = true;
-    });
+    // static plates on the book page. The watchdog starts before the map is
+    // constructed, and construction itself is guarded: when WebGL context
+    // creation fails, MapLibre's constructor throws ("Failed to initialize
+    // WebGL") before any error handler exists, which used to leave a silent
+    // blank stage — no tiles, no pins, no controls, no explanation.
     setTimeout(() => {
       if (!ready) mapFailed = true;
     }, 15000);
 
+    try {
+      now = new maplibregl.Map({ container: 'map-now', style: modernStyle(), ...view });
+    } catch {
+      mapFailed = true;
+      return;
+    }
+    now.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
+    now.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+    now.on('error', () => {
+      if (!ready) mapFailed = true;
+    });
+
     if (historical) {
-      then = new maplibregl.Map({
-        container: 'map-then',
-        style: historicalStyle(historical.tiles, historical.attribution),
-        ...view,
-        interactive: false,
-      });
+      // The second WebGL context is the likelier one to fail. Losing the
+      // historical layer degrades the wipe; losing the whole reader to an
+      // uncaught throw would be worse, so guard it separately.
+      try {
+        then = new maplibregl.Map({
+          container: 'map-then',
+          style: historicalStyle(historical.tiles, historical.attribution),
+          ...view,
+          interactive: false,
+        });
+      } catch {
+        then = undefined;
+      }
       now.on('move', () =>
-        then!.jumpTo({
+        then?.jumpTo({
           center: now!.getCenter(),
           zoom: now!.getZoom(),
           bearing: now!.getBearing(),

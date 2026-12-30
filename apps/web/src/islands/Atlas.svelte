@@ -30,13 +30,22 @@
     // Creating it after an `await` (e.g. behind the data fetch) leaves it in a
     // broken sizing state during hydration and the 'load' event can be missed,
     // so the data is fetched in parallel and joined inside the load handler.
-    const map = new maplibregl.Map({
-      container: 'map-atlas',
-      style: modernStyle(),
-      center: [-2, 40],
-      zoom: 2,
-      attributionControl: false,
-    });
+    // Guarded construction: when WebGL context creation fails, MapLibre's
+    // constructor throws before any error handler exists, which used to
+    // leave a silent blank stage instead of the failure notice.
+    let map: maplibregl.Map;
+    try {
+      map = new maplibregl.Map({
+        container: 'map-atlas',
+        style: modernStyle(),
+        center: [-2, 40],
+        zoom: 2,
+        attributionControl: false,
+      });
+    } catch {
+      failed = true;
+      return;
+    }
     map.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
 
