@@ -1,0 +1,34 @@
+{
+  "author": "Ryszard Kapuściński",
+  "center": [82, 55],
+  "characters": {
+    "ryszard-kapuscinski": {
+      "color": "#8C2B1B",
+      "name": "Ryszard Kapuściński"
+    }
+  },
+  "id": "imperium",
+  "orderingKey": "chapter",
+  "palette": {
+    "accent": "#8C2B1B",
+    "note": "A deep, weathered red: the empire's colour, faded by distance and memory. A cited book's colour is not a quotation, because we store no text."
+  },
+  "published": 1993,
+  "rights": {
+    "attribution": "Imperium, Ryszard Kapuściński (1993). Locations mapped by Read the Places; not affiliated with or endorsed by the author or publisher.",
+    "originalWork": "In copyright. Ryszard Kapuściński, first published 1993. Mapped as a cited work: no text stored, no passages reproduced.",
+    "territoryNotes": "Locations and original commentary only. No reproduction of the copyrighted text, in any territory.",
+    "textSource": "None stored. A cited book reproduces no text.",
+    "textSourceUrl": "https://en.wikipedia.org/wiki/Imperium_(Kapu%C5%9Bci%C5%84ski_book)",
+    "translation": null
+  },
+  "setting": {
+    "bbox": [23, 38, 156, 70],
+    "city": "Moscow",
+    "country": "RU",
+    "note": "Kapuściński's empire has no single city: the book begins in his childhood Pinsk in 1939, crosses Siberia by train in 1958, tours the Soviet south in 1967, then criss-crosses the collapsing USSR in 1989-1991, from Vorkuta and Magadan to the Caucasus and the dying Aral Sea. The map is the whole journey, a continent wide."
+  },
+  "sourcing": "cited",
+  "title": "Imperium",
+  "zoom": 2.5
+}

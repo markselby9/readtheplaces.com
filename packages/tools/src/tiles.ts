@@ -88,6 +88,13 @@ function fetchTile(url: string): Promise<Buffer | null> {
  * is 22.6% modal colour, Beijing at z13 (the deepest Esri serves there)
  * is 1.9%. A tile that is at least 90% one colour tells the reader
  * nothing, so the plate zooms out until the pin has context around it.
+ *
+ * Measured 30 Dec 2026 adding Imperium: over Belarus and the Caucasus
+ * Esri serves shaded relief with no streets or labels at z16. That tile
+ * is not one colour — Pinsk is 20% modal — but it carries almost no
+ * information: 55 distinct colours, Yerevan 77, against thousands for
+ * any real street tile (London z16: 11,442; Vorkuta z16: 5,249). Fewer
+ * than 500 distinct colours is relief or water, not a street map.
  */
 export async function isBlankTile(buf: Buffer): Promise<boolean> {
   const { data, info } = await sharp(buf).raw().toBuffer({ resolveWithObject: true });
@@ -97,7 +104,7 @@ export async function isBlankTile(buf: Buffer): Promise<boolean> {
     counts.set(key, (counts.get(key) ?? 0) + 1);
   }
   const modal = Math.max(...counts.values());
-  return modal / (info.width * info.height) >= 0.9;
+  return modal / (info.width * info.height) >= 0.9 || counts.size < 500;
 }
 
 export interface PlateOptions {

@@ -1,0 +1,266 @@
+[
+  {
+    "certaintyNote": "Pinsk is named in the chapter title and is Kapuściński's home town; the pin marks the town centre on the Pina river.",
+    "character": "ryszard-kapuscinski",
+    "coords": [26.073, 52.122],
+    "editorialStatus": "reviewed",
+    "id": "pinsk",
+    "name": "Pinsk",
+    "note": "The book opens in September 1939, when the Red Army enters the Polish town where Kapuściński, aged seven, is starting school. Soviet rule arrives as poverty, fear and the disappearance of neighbours, and the child's first encounter with the empire becomes the measure for everything he reports fifty years later.",
+    "order": 1,
+    "placeCertainty": "explicit",
+    "progressLabel": "Pińsk, '39",
+    "reference": "Part One, Pińsk, '39",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part One, Pińsk, '39"
+      },
+      {
+        "kind": "guide",
+        "ref": "Wikipedia, Imperium (Kapuściński book)",
+        "url": "https://en.wikipedia.org/wiki/Imperium_(Kapu%C5%9Bci%C5%84ski_book)"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "Reviews of the chapter list Chita among the route's stages (Zabaykalsk, Chita, Ulan-Ude, Krasnoyarsk, Novosibirsk, Omsk, Chelyabinsk, Kazan, Moscow); the pin marks the city on the line.",
+    "character": "ryszard-kapuscinski",
+    "coords": [113.501, 52.034],
+    "editorialStatus": "reviewed",
+    "id": "chita-trans-siberian",
+    "name": "Chita — the Trans-Siberian",
+    "note": "In 1958 the young correspondent rides the Trans-Siberian from Peking toward Moscow, reading the passing geography off a map and scarcely believing a scrap of paper can contain such spaces. The journey teaches him the empire's true scale: distance itself is a form of power, and the train is a country in motion.",
+    "order": 2,
+    "placeCertainty": "explicit",
+    "progressLabel": "The Trans-Siberian, '58",
+    "reference": "Part One, The Trans-Siberian, '58",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part One, The Trans-Siberian, '58"
+      },
+      {
+        "kind": "guide",
+        "ref": "Scenes from Life in the Empire, review of Imperium",
+        "url": "https://kapuscinski.info/en/books/imperium/scenes-from-life-in-the-empire-a-review-of-imperium/"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "Bukhara features in the southern journey; Kapuściński's earlier Bukhara reportage was folded into this part of the book. The pin marks the old city.",
+    "character": "ryszard-kapuscinski",
+    "coords": [64.4286, 39.767],
+    "editorialStatus": "reviewed",
+    "id": "bukhara",
+    "name": "Bukhara",
+    "note": "The 1967 southern journey overturns the grey stereotype of the empire: in Uzbekistan, Georgia, Armenia and Azerbaijan he finds colour, memory and peoples who have outlasted every conqueror. Bukhara, an ancient Silk Road city, stands for a civilisation older than the Imperium that now rules it, and quietly indifferent to it.",
+    "order": 3,
+    "placeCertainty": "explicit",
+    "progressLabel": "The South, '67",
+    "reference": "Part One, The South, '67",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part One, The South, '67"
+      },
+      {
+        "kind": "guide",
+        "ref": "Kapuściński.info, Imperium table of contents",
+        "url": "https://kapuscinski.info/en/books/imperium/imperium/"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The chapter concerns Moscow's Cathedral of Christ the Saviour, demolished under Stalin; the pin marks the cathedral site by the Moskva river.",
+    "character": "ryszard-kapuscinski",
+    "coords": [37.6055, 55.7447],
+    "editorialStatus": "reviewed",
+    "id": "moscow-temple-palace",
+    "name": "Moscow — the Temple and the Palace",
+    "note": "Returning in 1989, Kapuściński reads Moscow through one site: the great cathedral raised after 1812, blown up on Stalin's orders for a palace that was never built, and left for decades as an open-air swimming pool. The empire's capital is a palimpsest of faith, terror and improvisation, and its centre is crumbling.",
+    "order": 4,
+    "placeCertainty": "explicit",
+    "progressLabel": "The Temple and the Palace",
+    "reference": "Part Two, The Temple and the Palace",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part Two, The Temple and the Palace"
+      },
+      {
+        "kind": "guide",
+        "ref": "Kapuściński.info, Imperium table of contents",
+        "url": "https://kapuscinski.info/en/books/imperium/imperium/"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The Armenia chapter is set largely in Yerevan; the pin marks the city centre.",
+    "character": "ryszard-kapuscinski",
+    "coords": [44.5152, 40.1872],
+    "editorialStatus": "reviewed",
+    "id": "yerevan",
+    "name": "Yerevan",
+    "note": "In Armenia he finds a nation remaking itself as Soviet power loosens: manuscripts rescued from genocide, a language and church reasserting themselves, and the shadow of the coming war over Nagorno-Karabakh. Yerevan shows what the book keeps discovering at the empire's edges — the periphery remembering who it was before the centre arrived.",
+    "order": 5,
+    "placeCertainty": "explicit",
+    "progressLabel": "We Look, We Cry",
+    "reference": "Part Two, We Look, We Cry",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part Two, We Look, We Cry"
+      },
+      {
+        "kind": "guide",
+        "ref": "Wikipedia, Imperium (Kapuściński book)",
+        "url": "https://en.wikipedia.org/wiki/Imperium_(Kapu%C5%9Bci%C5%84ski_book)"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The Georgia chapter is set in Tbilisi; the pin marks the old town above the Mtkvari river.",
+    "character": "ryszard-kapuscinski",
+    "coords": [44.8271, 41.7151],
+    "editorialStatus": "reviewed",
+    "id": "tbilisi",
+    "name": "Tbilisi",
+    "note": "Georgia's capital in 1990 is a city of demonstrations, sit-ins and sudden national confidence, its ancient streets filling with people who no longer believe the centre can rule them. Kapuściński watches the Caucasus, always the empire's most diverse and volatile frontier, begin to come apart along lines far older than the USSR.",
+    "order": 6,
+    "placeCertainty": "explicit",
+    "progressLabel": "The Man on the Asphalt Mountain",
+    "reference": "Part Two, The Man on the Asphalt Mountain",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part Two, The Man on the Asphalt Mountain"
+      },
+      {
+        "kind": "guide",
+        "ref": "Wikipedia, Imperium (Kapuściński book)",
+        "url": "https://en.wikipedia.org/wiki/Imperium_(Kapu%C5%9Bci%C5%84ski_book)"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The Azerbaijan chapter opens with his arrival in Baku amid unrest; the pin marks the city on the Caspian shore.",
+    "character": "ryszard-kapuscinski",
+    "coords": [49.8671, 40.4093],
+    "editorialStatus": "reviewed",
+    "id": "baku",
+    "name": "Baku",
+    "note": "He reaches Baku in the aftermath of riots and the Soviet army's bloody intervention of January 1990, in a city of oil wealth, refugees and fear. Azerbaijan becomes his study of a people caught between empire and independence, where the violence of the centre only deepens the wish to escape it.",
+    "order": 7,
+    "placeCertainty": "explicit",
+    "progressLabel": "Fleeing from Oneself",
+    "reference": "Part Two, Fleeing from Oneself",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part Two, Fleeing from Oneself"
+      },
+      {
+        "kind": "guide",
+        "ref": "Kapuściński.info, Imperium table of contents",
+        "url": "https://kapuscinski.info/en/books/imperium/imperium/"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "Vorkuta is named in the chapter title; the pin marks the Arctic coal-mining town built by Gulag prisoners.",
+    "character": "ryszard-kapuscinski",
+    "coords": [64.0431, 67.4977],
+    "editorialStatus": "reviewed",
+    "id": "vorkuta",
+    "name": "Vorkuta",
+    "note": "Above the Arctic Circle, Vorkuta's coal was mined by prisoners and the town stands on their graves. Kapuściński finds striking miners, abandoned camps and people who will not leave the place that was built to kill them — the empire's coldest secret, and the moral centre of the book's northern journey.",
+    "order": 8,
+    "placeCertainty": "explicit",
+    "progressLabel": "Vorkuta — to Freeze in Fire",
+    "reference": "Part Two, Vorkuta — to Freeze in Fire",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part Two, Vorkuta — to Freeze in Fire"
+      },
+      {
+        "kind": "guide",
+        "ref": "Wikipedia, Imperium (Kapuściński book)",
+        "url": "https://en.wikipedia.org/wiki/Imperium_(Kapu%C5%9Bci%C5%84ski_book)"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "The chapter is set in Yakutsk, following a child through the spring thaw; the pin marks the city on the Lena river.",
+    "character": "ryszard-kapuscinski",
+    "coords": [129.7331, 62.0355],
+    "editorialStatus": "reviewed",
+    "id": "yakutsk",
+    "name": "Yakutsk",
+    "note": "In Yakutsk, a city rich in diamonds and poor in everything else, the spring thaw turns streets to mud and a ten-year-old picks her way over the puddles. Siberia here is not empty space on a map but a lived-in extremity, where the empire extracted wealth and left its people to improvise survival.",
+    "order": 9,
+    "placeCertainty": "explicit",
+    "progressLabel": "Jumping over Puddles",
+    "reference": "Part Two, Jumping over Puddles",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part Two, Jumping over Puddles"
+      },
+      {
+        "kind": "guide",
+        "ref": "Kapuściński.info, Imperium table of contents",
+        "url": "https://kapuscinski.info/en/books/imperium/imperium/"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "Magadan is the gateway city of the Kolyma chapter; the pin marks the port on the Sea of Okhotsk.",
+    "character": "ryszard-kapuscinski",
+    "coords": [150.802, 59.565],
+    "editorialStatus": "reviewed",
+    "id": "magadan-kolyma",
+    "name": "Magadan — Kolyma",
+    "note": "Kolyma was the Gulag's farthest hell, its road from Magadan laid, in the famous phrase, over bones. Kapuściński flies in through fog to a port built by prisoners, where the camps are gone but their geography remains: a whole region organised around punishment, now stranded at the end of the empire that made it.",
+    "order": 10,
+    "placeCertainty": "explicit",
+    "progressLabel": "Kolyma, Fog and More Fog",
+    "reference": "Part Two, Kolyma, Fog and More Fog",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part Two, Kolyma, Fog and More Fog"
+      },
+      {
+        "kind": "guide",
+        "ref": "Wikipedia, Imperium (Kapuściński book)",
+        "url": "https://en.wikipedia.org/wiki/Imperium_(Kapu%C5%9Bci%C5%84ski_book)"
+      }
+    ]
+  },
+  {
+    "certaintyNote": "Muynak is named in the chapter as the former fishing port left stranded by the Aral Sea's retreat; the pin marks the town and its ship graveyard.",
+    "character": "ryszard-kapuscinski",
+    "coords": [59.035, 43.772],
+    "editorialStatus": "reviewed",
+    "id": "muynak-aral-sea",
+    "name": "Muynak — the Aral Sea",
+    "note": "The empire diverted the Amu Darya and Syr Darya to grow cotton, and the Aral Sea died. At Muynak, once a fishing port, ships rust in desert where the water used to be, and the Karakalpak fishermen have neither river nor sea. It is the book's clearest image of what the Imperium did to the land itself.",
+    "order": 11,
+    "placeCertainty": "explicit",
+    "progressLabel": "Central Asia — the Destruction of the Sea",
+    "reference": "Part Two, Central Asia — the Destruction of the Sea",
+    "sources": [
+      {
+        "kind": "author",
+        "ref": "Imperium, Part Two, Central Asia — the Destruction of the Sea"
+      },
+      {
+        "kind": "guide",
+        "ref": "Post Conflict Research Center, The Aral Sea Crisis",
+        "url": "https://p-crc.org/2019/10/07/the-aral-sea-crisis/"
+      }
+    ]
+  }
+]

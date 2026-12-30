@@ -89,10 +89,11 @@ describe('isBlankTile', () => {
     const data = Buffer.alloc(size * size * 3);
     for (let i = 0; i < size * size; i++) {
       const modal = i < size * size * modalFraction;
-      // Non-modal pixels vary so they cannot form a second large block.
-      data[i * 3] = modal ? 204 : i % 251;
-      data[i * 3 + 1] = modal ? 204 : (i * 7) % 251;
-      data[i * 3 + 2] = modal ? 204 : (i * 13) % 251;
+      // Non-modal pixels vary so they cannot form a second large block,
+      // with the thousands of distinct colours a real street tile has.
+      data[i * 3] = modal ? 204 : i % 256;
+      data[i * 3 + 1] = modal ? 204 : Math.floor(i / 256) % 256;
+      data[i * 3 + 2] = modal ? 204 : (i * 31) % 256;
     }
     return sharp(data, { raw: { width: size, height: size, channels: 3 } })
       .png()
@@ -109,6 +110,23 @@ describe('isBlankTile', () => {
 
   it('calls a street tile not blank', async () => {
     expect(await isBlankTile(await tile(0.226))).toBe(false);
+  });
+
+  it('calls a shaded-relief tile with no streets blank', async () => {
+    // Esri over Pinsk at z16 (30 Dec 2026): relief only, ~20% modal
+    // colour but just 55 distinct colours in the whole tile.
+    const size = 100;
+    const data = Buffer.alloc(size * size * 3);
+    for (let i = 0; i < size * size; i++) {
+      const shade = 200 + (i % 55);
+      data[i * 3] = shade;
+      data[i * 3 + 1] = shade;
+      data[i * 3 + 2] = shade;
+    }
+    const relief = await sharp(data, { raw: { width: size, height: size, channels: 3 } })
+      .png()
+      .toBuffer();
+    expect(await isBlankTile(relief)).toBe(true);
   });
 });
 
