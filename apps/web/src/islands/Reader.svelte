@@ -138,10 +138,9 @@
       frame(group);
     });
 
-    // maplibre only tracks window resize, not the container's own size. On this
-    // page the grid row can still be zero-height when the map is created, so the
-    // canvas falls back to its 300px default and the pane renders blank. Observing
-    // the stage resizes both maps once it settles, and on every later change.
+    // MapLibre only tracks window resize, not the container's own size, so
+    // observe the stage and resize both maps whenever it changes (rotation,
+    // split-view, the mobile breakpoint flipping the grid).
     const stage = document.getElementById('stage')!;
     resize = new ResizeObserver(() => {
       now?.resize();
@@ -347,7 +346,15 @@
     background: var(--paper-3);
   }
 
-  :global(.map) {
+  /* ID selectors, not the .map class: MapLibre adds .maplibregl-map to the
+     container, and its stylesheet (position: relative) is bundled after this
+     one, so an equal-specificity class rule loses. The container then sits
+     in flow with height auto, collapses to zero around its absolutely
+     positioned canvas/controls/pins, and overflow: hidden clips the lot —
+     a blank paper stage with a fully working DOM (Imperium, 30 Dec 2026).
+     The atlas never had this bug because #map-atlas is an ID. */
+  #map-now,
+  #map-then {
     position: absolute;
     inset: 0;
   }

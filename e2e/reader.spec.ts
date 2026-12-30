@@ -26,6 +26,41 @@ test('the noon simultaneity fires, and does not fire at ten', async ({ page }) =
   await expect(page.getByRole('heading', { name: 'Harley Street: the appointment' })).toBeVisible();
 });
 
+test('the map actually fills the stage at tablet size', async ({ browser }) => {
+  // Regression (Imperium, 30 Dec 2026): the container was sized by a .map
+  // class rule, but MapLibre's own .maplibregl-map rule (position: relative)
+  // is bundled later at equal specificity and won. The container collapsed
+  // to zero height and clipped its canvas, pins and controls, leaving a
+  // blank paper stage whose DOM looked perfectly healthy — every other
+  // reader test passed. Only a bounding box tells the truth.
+  const context = await browser.newContext({ viewport: { width: 1180, height: 820 } });
+  const page = await context.newPage();
+  await page.goto('/imperium/read/');
+  await page.waitForSelector('.pin');
+
+  const stage = await page.locator('#stage').boundingBox();
+  const map = await page.locator('#map-now').boundingBox();
+  const canvas = await page.locator('#map-now canvas').boundingBox();
+  expect(stage).not.toBeNull();
+  expect(map).not.toBeNull();
+  expect(canvas).not.toBeNull();
+  expect(map!.width).toBeGreaterThan(stage!.width * 0.95);
+  expect(map!.height).toBeGreaterThan(stage!.height * 0.95);
+  expect(canvas!.width).toBeGreaterThan(stage!.width * 0.95);
+  expect(canvas!.height).toBeGreaterThan(stage!.height * 0.95);
+
+  // Controls live inside the container, so a collapsed container clips them
+  // even though they exist and are "visible" to the accessibility tree.
+  const zoom = await page.getByRole('button', { name: 'Zoom in' }).boundingBox();
+  expect(zoom).not.toBeNull();
+  expect(zoom!.x).toBeGreaterThanOrEqual(stage!.x);
+  expect(zoom!.x + zoom!.width).toBeLessThanOrEqual(stage!.x + stage!.width + 1);
+  expect(zoom!.y).toBeGreaterThanOrEqual(stage!.y);
+  expect(zoom!.y + zoom!.height).toBeLessThanOrEqual(stage!.y + stage!.height + 1);
+
+  await context.close();
+});
+
 test('pins exist on both maps, so they survive the wipe seam', async ({ page }) => {
   // A marker lives inside its own map's container, and the historical map paints
   // above the modern one. A pin added only to the modern map vanishes wherever
