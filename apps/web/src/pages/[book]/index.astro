@@ -6,6 +6,7 @@ import { accentOf, allBooks, isStub, loadBook, settingCities, stopGroups } from 
 import { slugify } from '../../lib/facets';
 import { bookSchema, breadcrumbSchema } from '../../lib/structured-data';
 import { charityForBook } from '../../lib/commons';
+import { bookPageTitle, stubPageTitle } from '../../lib/page-title';
 import { settingLede, wikivoyageUrl } from '@rtp/schema';
 
 export async function getStaticPaths() {
@@ -49,10 +50,12 @@ const addPlaceUrl = `${repo}/issues/new?template=add-a-place.md&title=${encodeUR
 // The H1 keeps the editorial "The {city} of {book}" line; the <title> targets
 // what people actually search — the book's name and "places / locations" — since
 // the page sits at position 8–9 for those queries with nothing in the snippet to
-// earn the click. Stubs have nothing mapped, so they keep the plainer form.
+// earn the click. Long titles shed the keyword phrase in steps rather than
+// truncating in search results (see lib/page-title). Stubs have nothing
+// mapped, so they keep the plainer form.
 const title = stub
-  ? `${settingLede(book.setting.city)} of ${book.title} — Read the Places`
-  : `${book.title}: real places & locations, mapped — Read the Places`;
+  ? stubPageTitle(settingLede(book.setting.city), book.title)
+  : bookPageTitle(book.title);
 const description = stub
   ? `${book.title} by ${book.author}, set in ${book.setting.city}. Listed and open for adoption: nobody has mapped its places yet.`
   : `${waypoints.length} real places from ${book.title} by ${book.author}, mapped in the order the novel visits them.`;
