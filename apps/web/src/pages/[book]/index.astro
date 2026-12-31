@@ -7,6 +7,7 @@ import { slugify } from '../../lib/facets';
 import { bookSchema, breadcrumbSchema } from '../../lib/structured-data';
 import { charityForBook } from '../../lib/commons';
 import { bookPageTitle, stubPageTitle } from '../../lib/page-title';
+import { bookMetaDescription } from '../../lib/meta-description';
 import { settingLede, wikivoyageUrl } from '@rtp/schema';
 
 export async function getStaticPaths() {
@@ -58,7 +59,12 @@ const title = stub
   : bookPageTitle(book.title);
 const description = stub
   ? `${book.title} by ${book.author}, set in ${book.setting.city}. Listed and open for adoption: nobody has mapped its places yet.`
-  : `${waypoints.length} real places from ${book.title} by ${book.author}, mapped in the order the novel visits them.`;
+  : bookMetaDescription({
+      title: book.title,
+      author: book.author,
+      city: book.setting.city,
+      stopNames: waypoints.map((w) => w.name),
+    });
 const schema = [
   bookSchema(loaded),
   breadcrumbSchema([
