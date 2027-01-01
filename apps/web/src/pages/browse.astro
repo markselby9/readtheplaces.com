@@ -29,7 +29,7 @@ const groups = [
 ---
 
 <Base title={title} description={description} ogImage="/og/browse.png" schema={schema}>
-  <div class="wrap">
+  <main id="main" class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb">
       <a href="/">Read the Places</a>
       <span aria-hidden="true">/</span>
@@ -44,7 +44,7 @@ const groups = [
       </p>
     </header>
 
-    <main id="main">
+    <div>
       <nav class="jump" aria-label="Browse sections">
         <a href="#country">Country</a>
         <a href="#author">Author</a>
@@ -96,8 +96,8 @@ const groups = [
           }
         </ul>
       </section>
-    </main>
-  </div>
+    </div>
+  </main>
 </Base>
 
 <style>

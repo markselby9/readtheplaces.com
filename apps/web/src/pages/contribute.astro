@@ -26,7 +26,7 @@ const schema = [
   ogImage="/og/contribute.png"
   schema={schema}
 >
-  <div class="wrap">
+  <main id="main" class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb">
       <a href="/">Read the Places</a>
       <span aria-hidden="true">/</span>
@@ -45,7 +45,7 @@ const schema = [
       </p>
     </header>
 
-    <main id="main" class="paths">
+    <div class="paths">
       <section class:list={['path', { muted: open.length === 0 }]}>
         <p class="num" aria-hidden="true">1</p>
         <h2>Adopt a book already listed</h2>
@@ -131,8 +131,8 @@ const schema = [
         back. You will never be asked to upload a photograph. You write data: a coordinate, a
         verbatim quote, a source, and an honest label saying how sure you are.
       </p>
-    </main>
-  </div>
+    </div>
+  </main>
 </Base>
 
 <style>

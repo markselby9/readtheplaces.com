@@ -34,7 +34,7 @@ const schema = [websiteSchema(mapped.length, cities.length)];
   ogType="website"
   schema={schema}
 >
-  <div class="wrap">
+  <main id="main" class="wrap">
     <header class="mast">
       <h1>Not a map of books.<br /><em>A book you can walk through.</em></h1>
       <p class="standfirst">
@@ -74,7 +74,7 @@ const schema = [websiteSchema(mapped.length, cities.length)];
       </dl>
     </header>
 
-    <main id="main">
+    <div>
       <p class="no-results" hidden>
         Nothing matches that. Try a city or an author, or <a href="/browse/">browse all books</a>.
       </p>
@@ -200,8 +200,8 @@ const schema = [websiteSchema(mapped.length, cities.length)];
           </section>
         )
       }
-    </main>
-  </div>
+    </div>
+  </main>
 </Base>
 
 <script>

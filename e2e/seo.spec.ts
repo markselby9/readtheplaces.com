@@ -210,6 +210,27 @@ test('the reader and the 404 keep the skip link honest', async ({ page }) => {
   }
 });
 
+test('the page heading sits inside the main landmark', async ({ page }) => {
+  // The masthead used to render outside <main> on every page type but the
+  // reader and the 404, so the skip link jumped past the h1 and the
+  // standfirst, and a screen-reader user landing on the main landmark
+  // started mid-page with no heading. One main, heading inside it.
+  for (const path of [
+    '/',
+    '/mrs-dalloway/',
+    '/places/london/',
+    '/browse/',
+    '/authors/virginia-woolf/',
+    '/commons/',
+    '/contribute/',
+  ]) {
+    await page.goto(path);
+
+    await expect(page.locator('main#main')).toHaveCount(1);
+    await expect(page.locator('main#main h1')).toHaveCount(1);
+  }
+});
+
 test('contribute never promises open books that are not there', async ({ page }) => {
   // With every listed book mapped, this page used to read "0 books are listed
   // and waiting" and link to a homepage section that no longer renders.

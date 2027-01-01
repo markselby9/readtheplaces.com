@@ -83,112 +83,116 @@ const schema = [
   schema={schema}
   preloadImage={stub ? undefined : `/plates/${slug}/${waypoints[0]!.id}-now.webp`}
 >
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb">
-      <a href="/">Read the Places</a>
-      <span aria-hidden="true">/</span>
-      <a href={`/places/${citySlug}/`}>{book.setting.city}</a>
-      <span aria-hidden="true">/</span>
-      <span>{book.title}</span>
-    </nav>
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Read the Places</a>
+        <span aria-hidden="true">/</span>
+        <a href={`/places/${citySlug}/`}>{book.setting.city}</a>
+        <span aria-hidden="true">/</span>
+        <span>{book.title}</span>
+      </nav>
 
-    <header class="mast">
-      <h1>{settingLede(book.setting.city)} of <em>{book.title}</em></h1>
-      <p class="standfirst">{book.setting.note}</p>
+      <header class="mast">
+        <h1>{settingLede(book.setting.city)} of <em>{book.title}</em></h1>
+        <p class="standfirst">{book.setting.note}</p>
 
-      <dl class="colophon">
-        <div>
-          <dt>Author</dt>
-          <dd><a href={`/authors/${slugify(book.author)}/`}>{book.author}</a>, {book.published}</dd>
-        </div>
-        <div>
-          <dt>Places</dt>
-          <dd>{stub ? 'none yet' : waypoints.length}</dd>
-        </div>
+        <dl class="colophon">
+          <div>
+            <dt>Author</dt>
+            <dd>
+              <a href={`/authors/${slugify(book.author)}/`}>{book.author}</a>, {book.published}
+            </dd>
+          </div>
+          <div>
+            <dt>Places</dt>
+            <dd>{stub ? 'none yet' : waypoints.length}</dd>
+          </div>
+          {
+            historical && (
+              <div>
+                <dt>Historical map</dt>
+                <dd>{historical.name}</dd>
+              </div>
+            )
+          }
+          {
+            book.palette?.accentSourceQuote && (
+              <div>
+                <dt>Accent colour</dt>
+                <dd>“{book.palette.accentSourceQuote}”</dd>
+              </div>
+            )
+          }
+        </dl>
+
         {
-          historical && (
-            <div>
-              <dt>Historical map</dt>
-              <dd>{historical.name}</dd>
-            </div>
-          )
-        }
-        {
-          book.palette?.accentSourceQuote && (
-            <div>
-              <dt>Accent colour</dt>
-              <dd>“{book.palette.accentSourceQuote}”</dd>
-            </div>
-          )
-        }
-      </dl>
-
-      {
-        hasUncertain && (
-          <p class="legend">
-            A place name in <em class="legend-sample">italic with a dotted line</em> is one the book
-            does not name outright — inferred, inspired by a real place, or disputed. The note under
-            each place says why it is pinned where it is.
-          </p>
-        )
-      }
-
-      {
-        (!stub || book.setting.wikivoyage) && (
-          <p class="actions">
-            {!stub && <a href={`/${slug}/read/`}>Open the interactive map →</a>}
-            {!stub && (
-              <a href={`/${slug}.gpx`} download>
-                Download GPX ↓
-              </a>
-            )}
-            {book.setting.wikivoyage && (
-              <a
-                href={wikivoyageUrl(book.setting.wikivoyage)}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Visit {book.setting.city} on Wikivoyage ↗
-              </a>
-            )}
-          </p>
-        )
-      }
-    </header>
-  </div>
-
-  {
-    stub ? (
-      <main id="main" class="wrap">
-        <Adopt slug={slug} book={book} />
-      </main>
-    ) : (
-      <>
-        <div class="wrap">
-          <nav class="contents" aria-label="Places in this book, in story order">
-            <p class="contents-head">
-              {waypoints.length} places, in the order the story visits them
+          hasUncertain && (
+            <p class="legend">
+              A place name in <em class="legend-sample">italic with a dotted line</em> is one the
+              book does not name outright — inferred, inspired by a real place, or disputed. The
+              note under each place says why it is pinned where it is.
             </p>
-            <ol>
-              {waypoints.map((w, i) => (
-                <li>
-                  <a href={`#${w.id}`}>
-                    <span class="n">{i + 1}</span> {w.name}
-                    <span class="contents-label">{w.progressLabel}</span>
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </nav>
+          )
+        }
+
+        {
+          (!stub || book.setting.wikivoyage) && (
+            <p class="actions">
+              {!stub && <a href={`/${slug}/read/`}>Open the interactive map →</a>}
+              {!stub && (
+                <a href={`/${slug}.gpx`} download>
+                  Download GPX ↓
+                </a>
+              )}
+              {book.setting.wikivoyage && (
+                <a
+                  href={wikivoyageUrl(book.setting.wikivoyage)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Visit {book.setting.city} on Wikivoyage ↗
+                </a>
+              )}
+            </p>
+          )
+        }
+      </header>
+    </div>
+
+    {
+      stub ? (
+        <div class="wrap">
+          <Adopt slug={slug} book={book} />
         </div>
-        <main id="main" class="wrap timeline" data-ordering={book.orderingKey}>
-          {groups.map((group, i) => (
-            <Spine book={book} slug={slug} group={group} first={i === 0} />
-          ))}
-        </main>
-      </>
-    )
-  }
+      ) : (
+        <>
+          <div class="wrap">
+            <nav class="contents" aria-label="Places in this book, in story order">
+              <p class="contents-head">
+                {waypoints.length} places, in the order the story visits them
+              </p>
+              <ol>
+                {waypoints.map((w, i) => (
+                  <li>
+                    <a href={`#${w.id}`}>
+                      <span class="n">{i + 1}</span> {w.name}
+                      <span class="contents-label">{w.progressLabel}</span>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          </div>
+          <div class="wrap timeline" data-ordering={book.orderingKey}>
+            {groups.map((group, i) => (
+              <Spine book={book} slug={slug} group={group} first={i === 0} />
+            ))}
+          </div>
+        </>
+      )
+    }
+  </main>
 
   {
     !stub && (relatedCity.length > 0 || relatedAuthor.length > 0) && (

@@ -17,7 +17,7 @@ const schema = [
   ogImage="/og/commons.png"
   schema={schema}
 >
-  <div class="wrap">
+  <main id="main" class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb">
       <a href="/">Read the Places</a>
       <span aria-hidden="true">/</span>
@@ -34,7 +34,7 @@ const schema = [
       </p>
     </header>
 
-    <main id="main" class="orgs">
+    <div class="orgs">
       {
         COMMONS.map((org) => (
           <section class="org">
@@ -64,8 +64,8 @@ const schema = [
           <em>Moby-Dick</em> to the whales. Those links, like these, go straight to the charity.
         </p>
       </section>
-    </main>
-  </div>
+    </div>
+  </main>
 </Base>
 
 <style>

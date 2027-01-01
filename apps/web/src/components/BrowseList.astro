@@ -29,7 +29,7 @@ const mapped = books.filter((b) => !isStub(b));
 const open = books.filter(isStub);
 ---
 
-<div class="wrap">
+<main id="main" class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb">
     {
       crumbs.map((c, i) => (
@@ -47,7 +47,7 @@ const open = books.filter(isStub);
     <p class="standfirst">{standfirst}</p>
   </header>
 
-  <main id="main">
+  <div>
     {
       mapped.length > 0 && (
         <section aria-labelledby="mapped">
@@ -110,8 +110,8 @@ const open = books.filter(isStub);
         </section>
       )
     }
-  </main>
-</div>
+  </div>
+</main>
 
 <style>
   .crumbs {
