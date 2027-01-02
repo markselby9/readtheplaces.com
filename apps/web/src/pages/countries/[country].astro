@@ -4,6 +4,8 @@ import BrowseList from '../../components/BrowseList.astro';
 import { allBooks, isStub } from '../../lib/books';
 import { byCountry } from '../../lib/facets';
 import { breadcrumbSchema, collectionSchema } from '../../lib/structured-data';
+import { hubMetaDescription } from '../../lib/meta-description';
+import { mostReadTitles } from '../../lib/popularity';
 
 export async function getStaticPaths() {
   const books = await allBooks();
@@ -25,7 +27,10 @@ const cities = new Set(books.map((b) => b.book.setting.city)).size;
 const title = `Books set in ${label}: a literary atlas`;
 const description =
   mapped.length > 0
-    ? `${books.length} book${books.length === 1 ? '' : 's'} set in ${label}, across ${cities} ${cities === 1 ? 'city' : 'cities'}, their real places mapped in narrative order.`
+    ? hubMetaDescription(
+        `${books.length} book${books.length === 1 ? '' : 's'} set in ${label} across ${cities} ${cities === 1 ? 'city' : 'cities'}, ${books.length === 1 ? 'its' : 'their'} real places mapped in narrative order`,
+        mostReadTitles(mapped),
+      )
     : `Books set in ${label}, listed and waiting for someone to map their places.`;
 
 const schema = [

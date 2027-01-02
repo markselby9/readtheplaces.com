@@ -3,6 +3,8 @@ import Base from '../../layouts/Base.astro';
 import { accentOf, allBooks, isStub, type LoadedBook } from '../../lib/books';
 import { byCity } from '../../lib/facets';
 import { breadcrumbSchema, citySchema } from '../../lib/structured-data';
+import { hubMetaDescription } from '../../lib/meta-description';
+import { mostReadTitles } from '../../lib/popularity';
 
 /**
  * A hub page per city.
@@ -32,7 +34,10 @@ const places = mapped.reduce((n, b) => n + b.waypoints.length, 0);
 const title = `Literary places in ${city}: ${books.length} novel${books.length === 1 ? '' : 's'} mapped`;
 const description =
   mapped.length > 0
-    ? `${places} real places from ${mapped.length} novel${mapped.length === 1 ? '' : 's'} set in ${city}, each anchored to a verbatim line from the book and mapped in the order the story visits it.`
+    ? hubMetaDescription(
+        `${places} real places from ${mapped.length} novel${mapped.length === 1 ? '' : 's'} set in ${city}, mapped in the order each story visits them`,
+        mostReadTitles(mapped),
+      )
     : `${books.length} novel${books.length === 1 ? '' : 's'} set in ${city}, listed and waiting for someone to map their places.`;
 
 const schema = [

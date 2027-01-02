@@ -1,7 +1,11 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { DESCRIPTION_MAX_LENGTH, bookMetaDescription } from '../src/lib/meta-description.ts';
+import {
+  DESCRIPTION_MAX_LENGTH,
+  bookMetaDescription,
+  hubMetaDescription,
+} from '../src/lib/meta-description.ts';
 
 const booksDir = join(import.meta.dirname, '..', '..', '..', 'books');
 
@@ -55,5 +59,36 @@ describe('bookMetaDescription', () => {
       expect(description.startsWith(`${stops.length} real places`), slug).toBe(true);
     }
     expect(checked).toBeGreaterThan(400);
+  });
+});
+
+describe('hubMetaDescription', () => {
+  it('names the most-read titles after the head', () => {
+    expect(
+      hubMetaDescription(
+        '7 books by Charles Dickens, their real places mapped in narrative order',
+        ['A Christmas Carol', 'Great Expectations', 'Bleak House', 'David Copperfield'],
+      ),
+    ).toBe(
+      '7 books by Charles Dickens, their real places mapped in narrative order: A Christmas Carol, Great Expectations and Bleak House.',
+    );
+  });
+
+  it('sheds titles before it would truncate', () => {
+    const description = hubMetaDescription(
+      '58 books set in the United Kingdom across 30 cities, their real places mapped in narrative order',
+      ['Harry Potter and the Philosopher’s Stone', 'Pride and Prejudice', 'Jane Eyre'],
+    );
+    expect(description.length).toBeLessThanOrEqual(DESCRIPTION_MAX_LENGTH);
+    expect(description).toContain('United Kingdom');
+  });
+
+  it('falls back to the bare head when no title fits', () => {
+    const head =
+      '123 real places from 20 novels set in a very long city name indeed, mapped in the order each story visits them';
+    expect(hubMetaDescription(head, ['A Very Long Title That Will Not Fit At All Here'])).toBe(
+      `${head}.`,
+    );
+    expect(hubMetaDescription(head, [])).toBe(`${head}.`);
   });
 });

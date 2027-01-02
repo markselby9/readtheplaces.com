@@ -47,3 +47,22 @@ export function bookMetaDescription({
   }
   return `${heads[heads.length - 1]!}, mapped in the order the novel visits them.`;
 }
+
+/**
+ * Hub-page meta description: a short head naming the facet, then the
+ * hub's most-read book titles, shedding titles rather than truncating.
+ *
+ * The old hub descriptions named no book at all ("7 books by Charles
+ * Dickens, their real places mapped in the order each story visits
+ * them."), so the snippet carried none of the titles a searcher typed
+ * and left half the displayed room empty. Titles are the page's own,
+ * ranked by the caller (most read first, lib/popularity.ts); nothing
+ * is asserted here that the page itself does not list.
+ */
+export function hubMetaDescription(head: string, titles: string[]): string {
+  for (let count = Math.min(3, titles.length); count >= 1; count--) {
+    const form = `${head}: ${listNames(titles.slice(0, count))}.`;
+    if (form.length <= DESCRIPTION_MAX_LENGTH) return form;
+  }
+  return `${head}.`;
+}
